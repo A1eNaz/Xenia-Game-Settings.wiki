@@ -3,6 +3,6 @@
 # ![](https://cdn2.steamgriddb.com/icon/88a8871c1d2ca3b035772f10bee42950/32/48x48.png) [DRIVER: San Francisco](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DRIVER:-San-Francisco)
 # ![](https://cdn2.steamgriddb.com/icon/bc6f2eace60458e09050dd0dc2e28e17/32/48x48.png) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
 # ![](https://cdn2.steamgriddb.com/icon/7bc92f6201181058e1bcc262894c3d26/32/48x48.png) [Grand Theft Auto V](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Grand-Theft-Auto-V)
-# ![](https://cdn2.steamgriddb.com/icon/ef67f7c2d86352c2c42e19d20f881f53/32/48x48.png) [[Metal Gear Solid HD Collection](https://github.com/A1eNaz/Xenia-Settings/wiki/Metal-Gear-Solid-HD-Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-HD-Collection))
+# ![](https://cdn2.steamgriddb.com/icon/ef67f7c2d86352c2c42e19d20f881f53/32/48x48.png) [Metal Gear Solid HD Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-HD-Collection)
 # ![](https://cdn2.steamgriddb.com/icon/243da4cdb96968e9feec0d79af4a6956/32/48x48.png) [Saints Row 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Saints-Row-2)
 # ![](https://cdn2.steamgriddb.com/icon/b7c2d736a92c7992e5b3accaf9113c36/32/48x48.png) [The Orange Box](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Orange-Box)
