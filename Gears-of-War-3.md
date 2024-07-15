@@ -1,0 +1,25 @@
+![Gears of War 3](https://cdn2.steamgriddb.com/thumb/d89b03b32dd4ab099790a58d58d8491e.jpg)
+<br><br>
+# Patches<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203.patch.toml)<br>
+[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203%20(TU6%20Disc%3B%20TU1%20XBL).patch.toml)<br>
+[Extended FOV](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/GoW3%20Extended%20FOV.zip)
+<br>
+
+# Online Support
+    Can Connect?        Yes
+    Match with others?  Yes
+    Local servers only? No
+    Systemlink Working? With Radmin VPN
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+None afaik
+
+### Recommended Settings
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS)
+
+    protect_zero = false
+    (Stops the game from freezing while matchmaking online)
