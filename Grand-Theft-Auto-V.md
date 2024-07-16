@@ -1,4 +1,4 @@
-![GTA 5](https://cdn2.steamgriddb.com/thumb/c255cc8c8622d97196866fd3fb955dce.jpg)
+![](https://cdn2.steamgriddb.com/thumb/c255cc8c8622d97196866fd3fb955dce.jpg)
 <br><br>
 # Tools<br>
 `PATCHES`<br>
