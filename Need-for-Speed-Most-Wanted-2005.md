@@ -25,4 +25,4 @@ None afaik
     (Fixes audio stuff)
 
     scribble_heap = true
-    (Fixes the gamma ingame)
+    (Fixes the bright bloom)
