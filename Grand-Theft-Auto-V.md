@@ -16,7 +16,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
 * Game crashes randomly during missions<br>
-cannot be fixed unfortunately but maybe old builds of canary don't crash
+cannot be fixed unfortunately but maybe old builds of canary don't crash.
 
 ### Recommended Settings
     Play on Title Update 26
@@ -28,7 +28,7 @@ cannot be fixed unfortunately but maybe old builds of canary don't crash
     (to access the beta version of Online)
 
     query_occlusion_fake_sample_count = -1
-    (Fixes sunlight bleeding from the floor but breaks the phone camera)
+    (Fixes sunlight appearing from the floor but breaks the phone camera)
 
     query_occlusion_fake_sample_count = 1000
-    (Fixes the phone camera but sunlight starts bleeding from the floor)
+    (Fixes the phone camera but sunlight starts appearing from the floor)
