@@ -1,4 +1,4 @@
-![DOA4](https://cdn2.steamgriddb.com/thumb/b56c2d3a321669ec1862fedc372ec521.jpg)
+![](https://cdn2.steamgriddb.com/thumb/b56c2d3a321669ec1862fedc372ec521.jpg)
 <br><br>
 # Tools<br>
 `PATCHES`<br>
