@@ -19,5 +19,8 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
+    texture_cache_memory_limit_soft_lifetime = 5
+    (Helps mitigate the shaders freezing but not fix it)
+
     scribble_heap = true
     (Fixes the bright bloom)
