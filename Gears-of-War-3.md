@@ -1,4 +1,4 @@
-![Gears of War 3](https://cdn2.steamgriddb.com/thumb/d89b03b32dd4ab099790a58d58d8491e.jpg)
+![](https://cdn2.steamgriddb.com/thumb/d89b03b32dd4ab099790a58d58d8491e.jpg)
 <br><br>
 # Tools<br>
 `PATCHES`<br>
