@@ -1,7 +1,9 @@
 ![Orange Box](https://cdn2.steamgriddb.com/thumb/2615acbb027f705d9468b2d5fec8dbe5.jpg)
 <br><br>
 # Patches<br>
-not really necessary but you can [download them here](https://github.com/xenia-canary/game-patches/tree/main/patches)<br>
+`PATCHES`<br>
+not really necessary but you can [download them here](https://github.com/xenia-canary/game-patches/tree/main/patches)<br><br>
+`PLUGINS/TOOLS`<br>
 Build with [Mouse and Keyboard Support](https://github.com/marinesciencedude/xenia-canary-mousehook/releases/tag/jul-8-2024)
 
 # Online Support
