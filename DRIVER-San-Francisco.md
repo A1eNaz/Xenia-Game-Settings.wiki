@@ -1,6 +1,6 @@
 ![DSF](https://cdn2.steamgriddb.com/thumb/1cfef7cfd8d26b1ecb8b0eccca6366ca.jpg)
 <br><br>
-# Patches<br>
+# Patches/Plugins<br>
 None
 
 # Online Support
