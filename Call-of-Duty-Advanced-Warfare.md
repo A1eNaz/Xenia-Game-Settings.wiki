@@ -14,7 +14,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings
-    Play on Title Update 3
+    Play on Title Update 17
 
     d3d12_readback_resolve = true
     (Fixes bloom effects being blown out)
