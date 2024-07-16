@@ -4,7 +4,7 @@
 `PATCHES`<br>
 not really necessary but you can [download them here](https://github.com/xenia-canary/game-patches/tree/main/patches)<br><br>
 `PLUGINS/TOOLS`<br>
-Build with [Mouse and Keyboard Support](https://github.com/marinesciencedude/xenia-canary-mousehook/releases/tag/jul-8-2024)
+Build with [Mouse and Keyboard Support](https://github.com/marinesciencedude/xenia-canary-mousehook/releases/)
 
 # Online Support
     Can Connect?        Yes
