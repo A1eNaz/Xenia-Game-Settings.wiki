@@ -1,4 +1,4 @@
-![Crackdown](https://cdn2.steamgriddb.com/thumb/0d866018f63b5c0f9b822175e2c5d72c.jpg)
+![](https://cdn2.steamgriddb.com/thumb/0d866018f63b5c0f9b822175e2c5d72c.jpg)
 <br><br>
 # Tools<br>
 `PATCHES`<br>
