@@ -1,4 +1,4 @@
-![Orange Box](https://cdn2.steamgriddb.com/thumb/2615acbb027f705d9468b2d5fec8dbe5.jpg)
+![](https://cdn2.steamgriddb.com/thumb/2615acbb027f705d9468b2d5fec8dbe5.jpg)
 <br><br>
 # Patches<br>
 `PATCHES`<br>
