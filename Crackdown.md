@@ -13,7 +13,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-* Bleeding lights throughout the game<br>
+* lights rendering through the walls<br>
 Use the patches for the game
 
 ### Recommended Settings
