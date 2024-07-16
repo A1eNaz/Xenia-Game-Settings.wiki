@@ -1,6 +1,6 @@
 ![GTA 5](https://cdn2.steamgriddb.com/thumb/c255cc8c8622d97196866fd3fb955dce.jpg)
 <br><br>
-# Patches<br>
+# Tools<br>
 `PATCHES`<br>
 [Title Update 26](https://github.com/xenia-canary/game-patches/blob/main/patches/545408A7%20-%20Grand%20Theft%20Auto%20V%20(TU26).patch.toml)<br>
 [Title Update 27](https://github.com/xenia-canary/game-patches/blob/main/patches/545408A7%20-%20Grand%20Theft%20Auto%20V%20(TU27).patch.toml)
