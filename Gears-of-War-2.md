@@ -4,6 +4,8 @@
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53082D%20-%20Gears%20of%20War%202.patch.toml)<br>
 [Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53082D%20-%20Gears%20of%20War%202%20(TU6).patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
+[FOV Guide](https://youtu.be/giOPQDMfiKI)
 
 # Online Support
     Can Connect?        Yes
