@@ -8,6 +8,7 @@
 ## ![](https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/Icons/AW.png?raw=true) [Call of Duty Advanced Warfare](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Advanced-Warfare)
 ## ![](https://cdn2.steamgriddb.com/icon/27f401111d659095fc1de22a7895585f/32/48x48.png) [Call of Duty Modern Warfare 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Modern-Warfare-2)
 ## ![](https://cdn2.steamgriddb.com/icon/0784c218a60686b9f6345f44605bfd8c/32/48x48.png) [Condemned Criminal Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Condemned-Criminal-Origins)
+## ![](https://cdn2.steamgriddb.com/icon/6a1daa960984b0d1b4f1b644e9e6917e/32/48x48.png) [Counter-Strike Global Offensive](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Counter-Strike-Global-Offensive)
 ## ![](https://cdn2.steamgriddb.com/icon/469bb5102adac5e2e718d47cd346cb49/32/48x48.png) [Crackdown](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Crackdown)
 ## ![](https://cdn2.steamgriddb.com/icon/7f55ac7af35fb9a841b0b2cb1423d937/32/48x48.png) [Dead or Alive 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-or-Alive-4)
 ## ![](https://cdn2.steamgriddb.com/icon/722122a6b4ba1d6a821792615d953cea/32/48x48.png) [Dragon Ball Raging Blast 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dragon-Ball-Raging-Blast-2)
