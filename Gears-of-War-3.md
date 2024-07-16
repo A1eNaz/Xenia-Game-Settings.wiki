@@ -1,8 +1,10 @@
 ![Gears of War 3](https://cdn2.steamgriddb.com/thumb/d89b03b32dd4ab099790a58d58d8491e.jpg)
 <br><br>
-# Patches/Plugins<br>
+# Tools<br>
+`PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203.patch.toml)<br>
-[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203%20(TU6%20Disc%3B%20TU1%20XBL).patch.toml)<br>
+[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203%20(TU6%20Disc%3B%20TU1%20XBL).patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
 [Extended FOV](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/GoW3%20Extended%20FOV.zip)
 <br>
 
