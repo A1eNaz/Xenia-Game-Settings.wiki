@@ -14,6 +14,7 @@
 # ![](https://cdn2.steamgriddb.com/icon/5162c8e2f5e54609e7f32ae984efe16a/32/48x48.png) [Lost Odyssey](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Odyssey)
 # ![](https://cdn2.steamgriddb.com/icon/e2baa26aab68689ff0f2eaa57bec64c3/32/48x48.png) [Lost Planet 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Planet-2)
 # ![](https://cdn2.steamgriddb.com/icon/ef67f7c2d86352c2c42e19d20f881f53/32/48x48.png) [Metal Gear Solid HD Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-HD-Collection)
+# ![](https://cdn2.steamgriddb.com/icon/bd3718ad4dd5db3dfa2037ccd7e52309/32/48x48.png) [Need for Speed MW2005](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-for-Speed-Most-Wanted-2005)
 # ![](https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png) [Red Dead Redemption](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Dead-Redemption)
 # ![](https://cdn2.steamgriddb.com/icon/243da4cdb96968e9feec0d79af4a6956/32/48x48.png) [Saints Row 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Saints-Row-2)
 # ![](https://cdn2.steamgriddb.com/icon/b7c2d736a92c7992e5b3accaf9113c36/32/48x48.png) [The Orange Box](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Orange-Box)
