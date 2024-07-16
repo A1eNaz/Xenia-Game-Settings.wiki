@@ -1,0 +1,27 @@
+![](https://cdn2.steamgriddb.com/thumb/aca12b06f42a61a93d00797e5dfa9fff.jpg)
+<br><br>
+# Tools<br>
+`PLUGINS/TOOLS`<br>
+[System Link](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/MW3SystemLink.zip)
+
+# Online Support
+    Can Connect?        Yes
+    Match with others?  Yes
+    Local servers only? No
+    Systemlink Working? With Radmin VPN
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+* Game crashes after a while<br>
+No fixes unfortunately.
+
+### Recommended Settings
+
+    cl = "r_vsync 0"
+    (Unlocks FPS)
+
+    cl = "+r_vsync 0 +r_fullbright 1"
+    (Makes the game horrendous yet gives better performance)
+
+    allow_plugins = true
+    (Allows the systemlink plugin to work for the netplay build)
