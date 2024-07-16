@@ -1,4 +1,4 @@
-![Saints Row 2](https://cdn2.steamgriddb.com/thumb/3360fae0a6ef3bc502064f3d5d17c18b.jpg)
+![](https://cdn2.steamgriddb.com/thumb/3360fae0a6ef3bc502064f3d5d17c18b.jpg)
 <br><br>
 # Tools<br>
 `PATCHES`<br>
