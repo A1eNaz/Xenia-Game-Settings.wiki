@@ -1,0 +1,28 @@
+![](https://cdn2.steamgriddb.com/thumb/a86cc0b404ab003e0badb9ed96b55ace.png)
+<br><br>
+# Tools<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107D9%20-%20Need%20for%20Speed%20Most%20Wanted%20(2005).patch.toml)
+
+# Online Support
+    Can Connect?        No
+    Match with others?  No
+    Local servers only? No
+    Systemlink Working? No
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+None afaik
+
+### Recommended Settings
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS)
+
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes audio stuff)
+
+    scribble_heap = true
+    (Fixes the gamma ingame)
