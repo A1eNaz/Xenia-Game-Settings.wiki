@@ -1,0 +1,24 @@
+![](https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg)
+<br><br>
+# Tools<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53082D%20-%20Gears%20of%20War%202.patch.toml)<br>
+[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53082D%20-%20Gears%20of%20War%202%20(TU6).patch.toml)<br><br>
+
+# Online Support
+    Can Connect?        Yes
+    Match with others?  Yes
+    Local servers only? No
+    Systemlink Working? With Radmin VPN
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+* Characters have odd black shading on them<br>
+Use the patches to fix it.
+
+### Recommended Settings
+    Title Update 6
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS)
