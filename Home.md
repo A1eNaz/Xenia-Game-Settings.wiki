@@ -14,6 +14,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/722122a6b4ba1d6a821792615d953cea/32/48x48.png) [Dragon Ball Raging Blast 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dragon-Ball-Raging-Blast-2)
 ## ![](https://cdn2.steamgriddb.com/icon/88a8871c1d2ca3b035772f10bee42950/32/48x48.png) [DRIVER San Francisco](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DRIVER-San-Francisco)
 ## ![](https://cdn2.steamgriddb.com/icon/bc6f2eace60458e09050dd0dc2e28e17/32/48x48.png) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
+## ![](https://cdn2.steamgriddb.com/icon/8d8818c8e140c64c743113f563cf750f/32/48x48.png) [Grand Theft Auto IV](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Grand-Theft-Auto-IV)
 ## ![](https://cdn2.steamgriddb.com/icon/7bc92f6201181058e1bcc262894c3d26/32/48x48.png) [Grand Theft Auto V](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Grand-Theft-Auto-V)
 ## ![](https://cdn2.steamgriddb.com/icon/5162c8e2f5e54609e7f32ae984efe16a/32/48x48.png) [Lost Odyssey](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Odyssey)
 ## ![](https://cdn2.steamgriddb.com/icon/e2baa26aab68689ff0f2eaa57bec64c3/32/48x48.png) [Lost Planet 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Planet-2)
