@@ -13,7 +13,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-* Game crashing after a few races
+* Game crashing after a few races<br>
 Use the 2022 build but may have a few issues.
 
 ### Recommended Settings
