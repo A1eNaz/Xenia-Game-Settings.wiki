@@ -1,6 +1,6 @@
 ![DOA4](https://cdn2.steamgriddb.com/thumb/b56c2d3a321669ec1862fedc372ec521.jpg)
 <br><br>
-# Patches/Plugins<br>
+# Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/544307D1%20-%20DEAD%20OR%20ALIVE%204.patch.toml)
 
