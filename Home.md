@@ -19,4 +19,5 @@
 ## ![](https://cdn2.steamgriddb.com/icon/bd3718ad4dd5db3dfa2037ccd7e52309/32/48x48.png) [Need for Speed MW2005](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-for-Speed-Most-Wanted-2005)
 ## ![](https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png) [Red Dead Redemption](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Dead-Redemption)
 ## ![](https://cdn2.steamgriddb.com/icon/243da4cdb96968e9feec0d79af4a6956/32/48x48.png) [Saints Row 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Saints-Row-2)
+## ![](https://cdn2.steamgriddb.com/icon/eb3c9620d7cd9b43d91437fc4397453e/32/48x48.png) [Sonic and SEGA All Stars Racing](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Sonic-and-SEGA-All-Stars-Racing)
 ## ![](https://cdn2.steamgriddb.com/icon/b7c2d736a92c7992e5b3accaf9113c36/32/48x48.png) [The Orange Box](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Orange-Box)
