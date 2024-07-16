@@ -13,6 +13,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/7f55ac7af35fb9a841b0b2cb1423d937/32/48x48.png) [Dead or Alive 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-or-Alive-4)
 ## ![](https://cdn2.steamgriddb.com/icon/722122a6b4ba1d6a821792615d953cea/32/48x48.png) [Dragon Ball Raging Blast 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dragon-Ball-Raging-Blast-2)
 ## ![](https://cdn2.steamgriddb.com/icon/88a8871c1d2ca3b035772f10bee42950/32/48x48.png) [DRIVER San Francisco](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DRIVER-San-Francisco)
+## ![](https://cdn2.steamgriddb.com/icon/f78ff70e70cdf2e13ce970fada856eba/32/48x48.png) [Forza Motorsport 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Forza-Motorsport-4)
 ## ![](https://cdn2.steamgriddb.com/icon/8abf3bb568d1c7ba57cd3fff7a22880c/32/48x48.png) [Gears of War](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War)
 ## ![](https://cdn2.steamgriddb.com/icon/821277b37d3d6ac1b891520564c66300/32/48x48.png) [Gears of War 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-2)
 ## ![](https://cdn2.steamgriddb.com/icon/bc6f2eace60458e09050dd0dc2e28e17/32/48x48.png) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
