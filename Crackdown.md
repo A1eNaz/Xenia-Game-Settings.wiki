@@ -1,6 +1,7 @@
 ![Crackdown](https://cdn2.steamgriddb.com/thumb/0d866018f63b5c0f9b822175e2c5d72c.jpg)
 <br><br>
-# Patches/Plugins<br>
+# Tools<br>
+`PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307DC%20-%20Crackdown%20(TU0).patch.toml)<br>
 [Title Update 2](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307DC%20-%20Crackdown%20(TU2).patch.toml)
 <br>
