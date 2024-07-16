@@ -20,7 +20,7 @@ None
     Play on Title Update 3
 
     apu_max_queued_frames = 16
-    (Stops audio delay during Cutscenes)
+    (Stops the audio delay)
 
     protect_zero = false
     (Stops the game from crashing)
