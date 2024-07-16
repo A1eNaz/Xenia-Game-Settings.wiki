@@ -23,7 +23,7 @@ Use the patches for the game.
     (Fixes audio stuff something like that)
 
     d3d12_readback_resolve = true
-    (Fixes bloom effects being blown out)
+    (Fixes the bright bloom)
 
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button after a few seconds)
