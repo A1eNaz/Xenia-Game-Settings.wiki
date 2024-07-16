@@ -14,7 +14,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
 * Game crashes on certain discs<br>
-no fix that i know of unfortunately
+no fix that i know of unfortunately.
 
 ### Recommended Settings
 
