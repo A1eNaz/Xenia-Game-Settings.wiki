@@ -11,7 +11,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-None afaik
+* Some costume colors like the Spartan's doesnn't load properly<br>
+`Pressing F5` works, clear memory doesn't unfortunately
 
 ### Recommended Settings
 
