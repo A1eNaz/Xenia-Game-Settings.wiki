@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
 * Checkpoint Issues<br>
-Checkpoints may break in the game, Restarting the chapter seems to fix it
+Checkpoints may break in the game, Restarting the chapter seems to fix it.
 
 ### Recommended Settings
     vsync = false
