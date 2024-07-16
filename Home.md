@@ -1,10 +1,13 @@
-### work in progress btw
-### FAQ stuff: https://github.com/A1eNaz/Xenia-Settings/wiki
-### Old List: https://github.com/A1eNaz/Xenia-Settings?tab=readme-ov-file#ctrlf-then-search
+### work in progress btw, Thanks to Clippy95 for teaching me this
+### Compatibility List: https://github.com/xenia-project/game-compatibility/issues
+### Netplay Compat List: https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility
+## FAQ stuff: https://github.com/A1eNaz/Xenia-Settings/wiki
+## Old List: https://github.com/A1eNaz/Xenia-Settings?tab=readme-ov-file#ctrlf-then-search
 # PRESS CTRL+F AND SEARCH FOR THE GAME YOU WANT
 # ![](https://cdn2.steamgriddb.com/icon/27f401111d659095fc1de22a7895585f/32/48x48.png) [Call of Duty Modern Warfare 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Modern-Warfare-2)
 # ![](https://cdn2.steamgriddb.com/icon/469bb5102adac5e2e718d47cd346cb49/32/48x48.png) [Crackdown](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Crackdown)
 # ![](https://cdn2.steamgriddb.com/icon/7f55ac7af35fb9a841b0b2cb1423d937/32/48x48.png) [Dead or Alive 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-or-Alive-4)
+# ![](https://cdn2.steamgriddb.com/icon/722122a6b4ba1d6a821792615d953cea/32/48x48.png) [Dragon Ball Raging Blast 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dragon-Ball-Raging-Blast-2)
 # ![](https://cdn2.steamgriddb.com/icon/88a8871c1d2ca3b035772f10bee42950/32/48x48.png) [DRIVER San Francisco](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DRIVER-San-Francisco)
 # ![](https://cdn2.steamgriddb.com/icon/bc6f2eace60458e09050dd0dc2e28e17/32/48x48.png) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
 # ![](https://cdn2.steamgriddb.com/icon/7bc92f6201181058e1bcc262894c3d26/32/48x48.png) [Grand Theft Auto V](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Grand-Theft-Auto-V)
