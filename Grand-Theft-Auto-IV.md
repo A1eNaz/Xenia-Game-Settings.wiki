@@ -14,7 +14,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
 * Not able to get in the helicopter during the `The Final Commission`<br>
-Cap the game to `30FPS` in either `Xenia config` or `RivaTurner`
+Cap the game to `30FPS` in either `Xenia config` or `RivaTurner`.
 
 ### Recommended Settings
     Play on Title Update 8
