@@ -1,6 +1,7 @@
 ### work in progress btw
 ### FAQ stuff: https://github.com/A1eNaz/Xenia-Settings/wiki
 # PRESS CTRL+F AND SEARCH FOR THE GAME YOU WANT
+# ![](https://cdn2.steamgriddb.com/icon/27f401111d659095fc1de22a7895585f/32/48x48.png) [Call of Duty Modern Warfare 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Modern-Warfare-2)
 # ![](https://cdn2.steamgriddb.com/icon/469bb5102adac5e2e718d47cd346cb49/32/48x48.png) [Crackdown](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Crackdown)
 # ![](https://cdn2.steamgriddb.com/icon/7f55ac7af35fb9a841b0b2cb1423d937/32/48x48.png) [Dead or Alive 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-or-Alive-4)
 # ![](https://cdn2.steamgriddb.com/icon/88a8871c1d2ca3b035772f10bee42950/32/48x48.png) [DRIVER San Francisco](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DRIVER-San-Francisco)
