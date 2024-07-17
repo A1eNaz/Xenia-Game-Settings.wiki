@@ -2,7 +2,11 @@
 <br><br>
 # Patches<br>
 `PATCHES`<br>
-not really necessary but you can [download them here](https://github.com/xenia-canary/game-patches/tree/main/patches)<br><br>
+**TF2 stuff**<br>
+[Patch 1](https://github.com/xenia-canary/game-patches/blob/main/patches/4541080F%20-%20The%20Orange%20Box%20(engine_360.dll).patch.toml)<br>
+[Patch 2](https://github.com/xenia-canary/game-patches/blob/main/patches/4541080F%20-%20The%20Orange%20Box%20(tf-bin-Client_360.dll).patch.toml)<br>
+[Patch 3](https://github.com/xenia-canary/game-patches/blob/main/patches/4541080F%20-%20The%20Orange%20Box%20(shaderapidx9_360.dll).patch.toml)<br>
+
 `PLUGINS/TOOLS`<br>
 [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases/)
 
