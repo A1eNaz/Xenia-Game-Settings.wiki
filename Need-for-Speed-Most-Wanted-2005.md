@@ -12,7 +12,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-None afaik
+* Bright bloom issue
+Either turn off post processing with patches or turn on d3d12_readback_resolve
 
 ### Recommended Settings
 
@@ -24,5 +25,5 @@ None afaik
     use_new_decoder = true
     (Fixes audio stuff)
 
-    scribble_heap = true
-    (Fixes the bright bloom)
+    d3d12_readback_resolve = true
+    (Fixes the bright bloom at the cost of performance)
