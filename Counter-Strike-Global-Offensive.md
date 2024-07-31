@@ -20,7 +20,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
-    break_on_unimplemented_instructions = false
+    d3d12_readback_resolve = true
     (Fixes the texts being a garbled mess)
 
     clear_memory_page_state = true
