@@ -21,7 +21,7 @@ No fixes unfortunately.
     (Unlocks FPS)
 
     cl = "+r_vsync 0 +r_fullbright 1"
-    (Makes the game horrendous yet gives better performance)
+    (Makes the game look horrendous but gives better performance)
 
     allow_plugins = true
     (Allows the systemlink plugin to work for the netplay build)
