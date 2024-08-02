@@ -20,7 +20,7 @@ None
     (Unlocks FPS)
 
     cl = "+r_fullbright 1 +r_vsync 0 +com_maxfps 0"
-    (Makes the game horrendous yet gives better performance)
+    (Makes the game look horrendous but gives better performance)
 
     query_occlusion_fake_sample_count = 1000
     (Stops the game from crashing)
