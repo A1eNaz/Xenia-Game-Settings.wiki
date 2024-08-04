@@ -12,7 +12,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-* Bright bloom issue
+* Bright bloom issue<br>
 Either turn off post processing with patches or turn on d3d12_readback_resolve
 
 ### Recommended Settings
