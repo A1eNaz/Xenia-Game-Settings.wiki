@@ -25,3 +25,6 @@ No fixes unfortunately.
 
     allow_plugins = true
     (Allows the systemlink plugin to work for the netplay build)
+
+    query_occlusion_fake_sample_count = 1000
+    (Stops the game from crashing)
