@@ -18,4 +18,4 @@ None afaik
 
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes the crackling audio)
+    (Fixes missing or broken audio)
