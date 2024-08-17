@@ -11,7 +11,7 @@ None
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-None
+None afaik
 
 ### Recommended Settings
 
