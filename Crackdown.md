@@ -20,7 +20,7 @@ Use the `patches` to fix it.
 ### Recommended Settings
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes audio stuff something like that)
+    (Fixes missing or broken audio)
 
     d3d12_readback_resolve = true
     (Fixes the bright bloom)
