@@ -1,0 +1,22 @@
+![](https://cdn2.steamgriddb.com/thumb/39df89088e26527b6113a1bb247ba69a.jpg)
+<br><br>
+# Tools<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/545407F8%20-%20Midnight%20Club%20Los%20Angeles.patch.toml)<br>
+[Complete Edition](https://github.com/xenia-canary/game-patches/blob/main/patches/545407F8%20-%20Midnight%20Club%20Los%20Angeles%20(Complete%20Edition).patch.toml)
+
+# Online Support
+    Can Connect?        Yes
+    Match with others?  Yes
+    Local servers only? No
+    Systemlink Working? With Radmin VPN
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+None afaik
+
+### Recommended Settings
+    Complete Edition recommended
+
+    query_occlusion_fake_sample_count = -1
+    (stops the lights rendering through the walls)
