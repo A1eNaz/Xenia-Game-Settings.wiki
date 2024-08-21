@@ -1,0 +1,26 @@
+![](https://cdn2.steamgriddb.com/thumb/2b67ab7a629c3d1bed214e526b098f87.jpg)
+<br><br>
+# Tools<br>
+`PATCHES`<br>
+[Shading Fix](https://github.com/xenia-canary/game-patches/blob/main/patches/584109C2%20-%20Perfect%20Dark.patch.toml)<br>
+[Shading Fix TU3](https://github.com/xenia-canary/game-patches/blob/main/patches/584109C2%20-%20Perfect%20Dark%20(TU3).patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
+[Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
+
+# Online Support
+    Can Connect?        Yes
+    Match with others?  Yes
+    Local servers only? No
+    Systemlink Working? With Radmin VPN
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+None afaik
+
+### Recommended Settings
+
+    query_occlusion_fake_sample_count = -1
+    (Stops the lights rendering through the walls)
+
+    internal_display_resolution = 16
+    (Renders the game at native 1080p)
