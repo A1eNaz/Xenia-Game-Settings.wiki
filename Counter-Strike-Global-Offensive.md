@@ -21,7 +21,7 @@ None afaik
     (Unlocks FPS)
 
     d3d12_readback_resolve = true
-    (Fixes the texts being a garbled mess)
+    (Fixes the garbled text)
 
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
