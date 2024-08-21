@@ -27,4 +27,4 @@ None afaik
     (Fixes the distorted graphics)
 
     query_occlusion_fake_sample_count = 1000
-    (Stops the game from freezing after a bit)
+    (Stops the game from freezing)
