@@ -23,5 +23,8 @@ None afaik
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
 
+    query_occlusion_fake_sample_count = 1000
+    (Stops the game from freezing)
+
     cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
     (Removes motion blur and uncaps the menu FPS)
