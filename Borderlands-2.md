@@ -14,7 +14,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings
-    GOTY Version recommended
 
     vsync = false
     framerate_limit = 0
