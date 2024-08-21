@@ -18,10 +18,10 @@ None afaik
 ### Recommended Settings
 
     d3d12_readback_resolve = true
-    (Fixes the bright bloom)
+    (Fixes the garbled text)
 
-    controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+    break_on_unimplemented_instructions = false
+    (Stops the game from crashing)
 
     cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
     (Removes motion blur and uncaps the menu FPS)
