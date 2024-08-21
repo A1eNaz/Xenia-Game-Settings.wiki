@@ -31,4 +31,5 @@
 ## ![](https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png) [Red Dead Redemption](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Dead-Redemption)
 ## ![](https://cdn2.steamgriddb.com/icon/243da4cdb96968e9feec0d79af4a6956/32/48x48.png) [Saints Row 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Saints-Row-2)
 ## ![](https://cdn2.steamgriddb.com/icon/eb3c9620d7cd9b43d91437fc4397453e/32/48x48.png) [Sonic and SEGA All Stars Racing](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Sonic-and-SEGA-All-Stars-Racing)
+## ![](https://cdn2.steamgriddb.com/icon/18491156799c51080e55a1cc72ac93fd/32/48x48.png) [TEKKEN 6](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/TEKKEN-6)
 ## ![](https://cdn2.steamgriddb.com/icon/b7c2d736a92c7992e5b3accaf9113c36/32/48x48.png) [The Orange Box](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Orange-Box)
