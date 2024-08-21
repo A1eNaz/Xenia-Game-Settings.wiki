@@ -23,6 +23,9 @@ None afaik
     d3d12_readback_resolve = true
     (Fixes the texts being a garbled mess)
 
+    break_on_unimplemented_instructions = false
+    (Stops the game from crashing)
+
     clear_memory_page_state = true
     (Fixes the distorted graphics)
 
