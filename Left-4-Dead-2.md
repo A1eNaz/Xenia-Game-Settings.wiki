@@ -1,0 +1,27 @@
+![](https://cdn2.steamgriddb.com/thumb/248fc45afe6980b6b520b592ff9de696.jpg)
+<br><br>
+# Tools<br>
+`PLUGINS/TOOLS`<br>
+[Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)<br>
+[Unlock FPS](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/L4D2%20Unlock%20FPS.zip)
+
+# Online Support
+    Can Connect?        Yes
+    Match with others?  Yes
+    Local servers only? No
+    Systemlink Working? With Radmin VPN
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+None afaik
+
+### Recommended Settings
+
+    d3d12_readback_resolve = true
+    (Fixes the bright bloom)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+
+    cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
+    (Removes motion blur and uncaps the menu FPS)
