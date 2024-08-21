@@ -30,4 +30,4 @@ Do the `Spare the Rod` mission first then `save and load your game from your pau
     (Caps the FPS to 60)
 
     query_occlusion_fake_sample_count = -1
-    (stops the lights rendering through the walls)
+    (Stops the lights rendering through the walls)
