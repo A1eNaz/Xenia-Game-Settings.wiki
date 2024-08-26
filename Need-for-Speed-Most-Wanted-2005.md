@@ -21,6 +21,12 @@ Either turn off `post processing with patches` or turn on `d3d12_readback_resolv
     framerate_limit = 0
     (Unlocks FPS)
 
+    enable_host_guest_stack_synchronization = false
+    (+4% FPS increase)
+
+    internal_display_resolution = 2-5
+    (+20% FPS increase)
+
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes audio stuff)
