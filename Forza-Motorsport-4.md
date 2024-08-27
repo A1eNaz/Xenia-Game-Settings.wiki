@@ -3,7 +3,8 @@
 # Tools<br>
 `PLUGINS/TOOLS`<br>
 [2022 Build](https://raw.githubusercontent.com/joever2022/test/main/xenia_canary.exe)<br>
-[Project Forza Plus](https://www.reddit.com/r/ProjectForzaPlus/comments/11a4qus/welcome_to_the_project_forza_plus_sub/)
+[Project Forza Plus](https://www.reddit.com/r/ProjectForzaPlus/comments/11a4qus/welcome_to_the_project_forza_plus_sub/)<br>
+[Shadow Road Fix](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/FM4%20Shadow%20Road%20Fix.zip)
 
 # Online Support
     Can Connect?        No
