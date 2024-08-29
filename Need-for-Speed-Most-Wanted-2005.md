@@ -29,7 +29,7 @@ Either turn off `post processing with patches` or turn on `d3d12_readback_resolv
 
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes audio stuff)
+    (Fixes audio stuff for the most part but not fully)
 
     d3d12_readback_resolve = true
     (Fixes the bright bloom at the cost of performance)
