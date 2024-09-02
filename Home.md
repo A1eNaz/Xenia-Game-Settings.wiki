@@ -25,7 +25,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/f78ff70e70cdf2e13ce970fada856eba/32/48x48.png) [Forza Motorsport 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Forza-Motorsport-4)
 ## ![](https://cdn2.steamgriddb.com/icon/8abf3bb568d1c7ba57cd3fff7a22880c/32/48x48.png) [Gears of War](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War)
 ## ![](https://cdn2.steamgriddb.com/icon/821277b37d3d6ac1b891520564c66300/32/48x48.png) [Gears of War 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-2)
-## ![](https://cdn2.steamgriddb.com/icon/bc6f2eace60458e09050dd0dc2e28e17/32/48x48.png) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/GoW3.jpg) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
 ## ![](https://cdn2.steamgriddb.com/icon/9c046ab62352166627485e062de7a9cf/32/48x48.png) [Geometry Wars Retro Evolved 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-Retro-Evolved-2)
 ## ![](https://cdn2.steamgriddb.com/icon/cdb1b8659398b6fc3d538fb524493d5e/32/48x48.png) [Ghost Recon Advanced Warfighter 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ghost-Recon-Advanced-Warfighter-2)
 ## ![](https://cdn2.steamgriddb.com/icon/69f268fb2ba1068615b3219c6e8f57e8/32/48x48.png) [Goldeneye XBLA](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Goldeneye-XBLA)
