@@ -17,10 +17,16 @@ None afaik
 ### Recommended Settings
 
     cl = "+r_vsync 0 +com_maxfps 0"
-    (Unlocks FPS)
+    (Unlocks FPS +)
+
+    cl = "+bind BUTTON_BACK cg_fovscale 1.3 +r_vsync 0 +com_maxfps 0"
+    (Unlocks FPS + Back button changes FOV)
 
     cl = "+r_fullbright 1 +r_vsync 0 +com_maxfps 0"
-    (Makes the game look horrendous but gives better performance)
+    (Better performance at the cost of quality)
+
+    cl = "+bind BUTTON_BACK cg_fovscale 1.3 +r_vsync 0 +r_fullbright 1 +com_maxfps 0"
+    (Better performance at the cost of quality + Back button changes FOV)
 
     query_occlusion_fake_sample_count = 1000
     (Stops the game from crashing)
