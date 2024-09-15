@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/2615acbb027f705d9468b2d5fec8dbe5.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/2615acbb027f705d9468b2d5fec8dbe5.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/b7c2d736a92c7992e5b3accaf9113c36/32/48x48.png"><br><br>
 # Patches<br>
 `PATCHES`<br>
 **TF2 stuff**<br>
