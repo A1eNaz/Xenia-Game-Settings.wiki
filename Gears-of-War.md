@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/def3135d5a2340a672eaa0528ff2a119.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/def3135d5a2340a672eaa0528ff2a119.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/8abf3bb568d1c7ba57cd3fff7a22880c/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307D5%20-%20Gears%20of%20War.patch.toml)<br>
