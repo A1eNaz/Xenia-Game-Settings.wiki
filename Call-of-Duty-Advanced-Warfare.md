@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/ff365cf2694d71ef4672f36c57ea8530.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/ff365cf2694d71ef4672f36c57ea8530.jpg"><br>
+<img align="left" width="48" height="48" src="https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/Icons/AW.png?raw=true"><br><br>
 # Tools<br>
 None
 
