@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/6757c5d828a29b814e9992332f70b2b7.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/6757c5d828a29b814e9992332f70b2b7.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/98ec5a26e93d3c0e9a96e525be06e014/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307D3%20-%20Perfect%20Dark%20Zero.patch.toml)<br>
