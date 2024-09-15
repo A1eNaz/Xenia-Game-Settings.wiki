@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/c255cc8c8622d97196866fd3fb955dce.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/c255cc8c8622d97196866fd3fb955dce.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/7bc92f6201181058e1bcc262894c3d26/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Title Update 26](https://github.com/xenia-canary/game-patches/blob/main/patches/545408A7%20-%20Grand%20Theft%20Auto%20V%20(TU26).patch.toml)<br>
