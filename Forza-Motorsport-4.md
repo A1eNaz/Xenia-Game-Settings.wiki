@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/9a63f4454e35bdf050ec61f764f2a72d.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/9a63f4454e35bdf050ec61f764f2a72d.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/f78ff70e70cdf2e13ce970fada856eba/32/48x48.png"><br><br>
 # Tools<br>
 `PLUGINS/TOOLS`<br>
 [2022 Build](https://raw.githubusercontent.com/joever2022/test/main/xenia_canary.exe)<br>
