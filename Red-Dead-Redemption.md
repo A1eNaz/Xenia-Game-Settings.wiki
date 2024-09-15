@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/a9f9ef04f6c8bcc449084e0cc4183cf7.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/a9f9ef04f6c8bcc449084e0cc4183cf7.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5454082B%20-%20Red%20Dead%20Redemption%20(Original%2C%20NTSC).patch.toml)<br>
