@@ -1,6 +1,5 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/f843b38155cd45cd93df8b66feaf3492/32/48x48.png"><br>
-<br><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/f843b38155cd45cd93df8b66feaf3492/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare.patch.toml)<br>
