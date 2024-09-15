@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/248fc45afe6980b6b520b592ff9de696.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/248fc45afe6980b6b520b592ff9de696.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/289dd10bbb01640edf7d654f414f8624/32/48x48.png"><br><br>
 # Tools<br>
 `PLUGINS/TOOLS`<br>
 [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)<br>
