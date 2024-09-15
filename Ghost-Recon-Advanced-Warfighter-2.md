@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/cdb1b8659398b6fc3d538fb524493d5e/32/48x48.png"><br><br>
 # Tools<br>
 None
 
