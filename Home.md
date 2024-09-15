@@ -1,7 +1,7 @@
 ### work in progress btw, Thanks to Clippy95 for teaching me this
 ### [Compatibility List](https://github.com/xenia-project/game-compatibility/issues)
 ### [Netplay Compat List](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
-# PRESS CTRL+F AND SEARCH FOR THE GAME YOU WANT
+# PRESS CTRL+F AND SEARCH FOR YOUR GAME.
 ## ![](https://cdn2.steamgriddb.com/icon/c6bcb74c53f3b1fbb7cc951f07923003/32/48x48.png) [BioShock 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/BioShock-2)
 ## ![](https://cdn2.steamgriddb.com/icon/b4a1dbf2668db2f4e1e14a6bd25e28b1/32/48x48.png) [Borderlands 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Borderlands-2)
 ## ![](https://cdn2.steamgriddb.com/icon/f843b38155cd45cd93df8b66feaf3492/32/48x48.png) [Call of Duty 4 Modern Warfare](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-4-Modern-Warfare)
