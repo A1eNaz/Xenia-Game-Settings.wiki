@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/aca12b06f42a61a93d00797e5dfa9fff.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/aca12b06f42a61a93d00797e5dfa9fff.jpg"><br>
+<img align="left" width="48" height="48" src="https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/Icons/MW3.png?raw=true"><br><br>
 # Tools<br>
 `PLUGINS/TOOLS`<br>
 [System Link for Netplay](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/MW3SystemLink.zip)<br>
