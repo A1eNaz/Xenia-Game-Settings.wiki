@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/2db0af3e2768cda7583be9721468ed2f.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/2db0af3e2768cda7583be9721468ed2f.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/27f401111d659095fc1de22a7895585f/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/41560817%20-%20Modern%20Warfare%202%20(TU6).patch.toml)<br><br>
