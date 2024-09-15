@@ -1,4 +1,4 @@
-## [Home](https://github.com/A1eNaz/Xenia-Game-Settings/wiki)
+# [Home](https://github.com/A1eNaz/Xenia-Game-Settings/wiki)
 
 ### **General Stuff**
 * [Xenia Compatibility List](https://github.com/xenia-project/game-compatibility/issues)
