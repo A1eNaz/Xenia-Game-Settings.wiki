@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/6518ad0c59b7e9c7f81c9ac142a1a0e0.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/6518ad0c59b7e9c7f81c9ac142a1a0e0.jpg"><br>
+<img align="left" width="48" height="48" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/Saints%20Row.jpg"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/545107D1%20-%20Saints%20Row.patch.toml)<br>
