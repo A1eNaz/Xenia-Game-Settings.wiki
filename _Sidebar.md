@@ -3,7 +3,7 @@
 ### **General Stuff**
 * [Xenia Compatibility List](https://github.com/xenia-project/game-compatibility/issues)
 * [Netplay Compatibility List](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
-* [Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+* [Mousehook/Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 * [Xenia Manager](https://github.com/xenia-manager/xenia-manager/releases)
 * [Xenia Patch Manager](https://github.com/catneep/xenia-patch-manager/releases)
 * [Xenia Updater](https://github.com/Chopper1337/XeniaUpdater/releases)
