@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/39df89088e26527b6113a1bb247ba69a.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/39df89088e26527b6113a1bb247ba69a.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/06150927fbaa6e3f026901cb1dedaaed/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/545407F8%20-%20Midnight%20Club%20Los%20Angeles.patch.toml)<br>
