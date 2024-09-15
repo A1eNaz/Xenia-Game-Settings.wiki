@@ -10,7 +10,7 @@
 `PLUGINS/TOOLS`<br>
 [Unlocking Social Club Content](https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/RDR1%20Social%20Club.png)<br>
 [Reality Redemption](https://gtaforums.com/topic/989469-rel-wip-rdr-reality-redemption-overhaul-project/)<br>
-[Mouse & Keyboard, Read Comments](https://www.youtube.com/watch?v=2t1xC4YXGRQ)
+[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
 # Online Support
     Can Connect?        Yes
