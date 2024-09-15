@@ -3,7 +3,9 @@
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare.patch.toml)<br>
-[Title Update 4](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare%20(TU%204).patch.toml)
+[Title Update 4](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare%20(TU%204).patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
+[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
 # Online Support
     Can Connect?        Yes
