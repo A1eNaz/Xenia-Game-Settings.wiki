@@ -2,7 +2,9 @@
 <br><br>
 # Tools<br>
 `PATCHES`<br>
-[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/41560817%20-%20Modern%20Warfare%202%20(TU6).patch.toml)
+[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/41560817%20-%20Modern%20Warfare%202%20(TU6).patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
+[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
 # Online Support
     Can Connect?        Yes
@@ -27,6 +29,3 @@ None afaik
 
     cl = "+bind BUTTON_BACK cg_fovscale 1.3 +r_vsync 0 +r_fullbright 1 +com_maxfps 0"
     (Better performance at the cost of quality + Back button changes FOV)
-
-    query_occlusion_fake_sample_count = 1000
-    (Stops the game from crashing)
