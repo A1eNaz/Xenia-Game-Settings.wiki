@@ -1,5 +1,5 @@
-![](https://cdn2.steamgriddb.com/thumb/0d866018f63b5c0f9b822175e2c5d72c.jpg)
-<br><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/0d866018f63b5c0f9b822175e2c5d72c.jpg"><br>
+<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/469bb5102adac5e2e718d47cd346cb49/32/48x48.png"><br><br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307DC%20-%20Crackdown%20(TU0).patch.toml)<br>
