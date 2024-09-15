@@ -2,7 +2,8 @@
 <br><br>
 # Tools<br>
 `PLUGINS/TOOLS`<br>
-[System Link](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/MW3SystemLink.zip)
+[System Link for Netplay](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/MW3SystemLink.zip)<br>
+[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
 # Online Support
     Can Connect?        Yes
