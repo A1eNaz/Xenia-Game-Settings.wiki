@@ -44,6 +44,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/98ec5a26e93d3c0e9a96e525be06e014/32/48x48.png) [Perfect Dark Zero](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Perfect-Dark-Zero)
 ## ![](https://cdn2.steamgriddb.com/icon/2ce1ec32abcc09b95e64b14a9f0450c1/32/48x48.png) [Portal](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Portal)
 ## ![](https://cdn2.steamgriddb.com/icon/b6f3e7f18747593bf763f07ee4e260c0/32/48x48.png) [Portal 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Portal-2)
+## ![](https://cdn2.steamgriddb.com/icon/f9410dc8c8ee4c30eddce993d9ee936f/32/48x48.png) [Project Gotham Racing 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Project-Gotham-Racing-3)
 ## ![](https://cdn2.steamgriddb.com/icon/fd52865dec24ba68bd106c7aa29afa9b/32/48x48.png) [Project Gotham Racing 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Project-Gotham-Racing-4)
 ## ![](https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png) [Red Dead Redemption](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Dead-Redemption)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/Saints%20Row.jpg) [Saints Row](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Saints-Row)
