@@ -35,6 +35,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/06150927fbaa6e3f026901cb1dedaaed/32/48x48.png) [Midnight Club Los Angeles](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Midnight-Club-Los-Angeles)
 ## ![](https://cdn2.steamgriddb.com/icon/add7a048049671970976f3e18f21ade3/32/48x48.png) [Minecraft](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Minecraft)
 ## ![](https://cdn2.steamgriddb.com/icon/bd3718ad4dd5db3dfa2037ccd7e52309/32/48x48.png) [Need for Speed MW2005](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-for-Speed-Most-Wanted-2005)
+## ![](https://cdn2.steamgriddb.com/icon/0a17a8c84fd8debe87250d1a0e44c7e9/32/48x48.png) [Ninja Gaiden II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ninja-Gaiden-II)
 ## ![](https://cdn2.steamgriddb.com/icon/b4fb5bfbd950582c8c18e541406c66e6/32/48x48.png) [Perfect Dark](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Perfect-Dark)
 ## ![](https://cdn2.steamgriddb.com/icon/98ec5a26e93d3c0e9a96e525be06e014/32/48x48.png) [Perfect Dark Zero](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Perfect-Dark-Zero)
 ## ![](https://cdn2.steamgriddb.com/icon/2ce1ec32abcc09b95e64b14a9f0450c1/32/48x48.png) [Portal](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Portal)
