@@ -1,7 +1,10 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/ab3c42259b393fa11e2f4cf0142bab8b.png"><br>
 <img align="left" width="48" height="48" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/FNC.png"><br><br>
 # Tools<br>
-None
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/45410915%20-%20Fight%20Night%20Champion%20(TU0).patch.toml)<br>
+[Title Update 1](https://github.com/xenia-canary/game-patches/blob/main/patches/45410915%20-%20Fight%20Night%20Champion%20(TU1).patch.toml)<br>
+[Title Update 2](https://github.com/xenia-canary/game-patches/blob/main/patches/45410915%20-%20Fight%20Night%20Champion%20(TU2).patch.toml)<br>
 
 # Online Support
     Can Connect?        No
@@ -17,16 +20,16 @@ Having DLC installed with the game fixes this issue.
 ### Recommended Settings
     mount_cache = true
     mount_scratch = true
-    (Stops the game from crashing)
+    (Needed for instant replays)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS with the patch)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game)
 
-    apu_max_queued_frames = 16
+    apu_max_queued_frames = 8
     (Stops the audio delay)
 
     d3d12_readback_resolve = true
