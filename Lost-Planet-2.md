@@ -20,4 +20,4 @@ None afaik
     (Unlocks FPS)
 
     clear_memory_page_state = true
-    (Fixes warped graphics)
+    (Fixes warped graphics in game)
