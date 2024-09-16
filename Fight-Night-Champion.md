@@ -1,0 +1,33 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/ab3c42259b393fa11e2f4cf0142bab8b.png"><br>
+<img align="left" width="48" height="48" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/FNC.png"><br><br>
+# Tools<br>
+None
+
+# Online Support
+    Can Connect?        No
+    Match with others?  No
+    Local servers only? No
+    Systemlink Working? No
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues
+* Game stuck during the EA logo.<br>
+Having DLC installed with the game fixes this issue.
+
+### Recommended Settings
+    mount_cache = true
+    mount_scratch = true
+    (Stops the game from crashing)
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics in game)
+
+    apu_max_queued_frames = 16
+    (Stops the audio delay)
+
+    d3d12_readback_resolve = true
+    (Fixes the textures)
