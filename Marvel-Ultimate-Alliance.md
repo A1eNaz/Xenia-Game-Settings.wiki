@@ -1,5 +1,5 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/e3798cedd56de01caaa3ce86e2e2c32b.png"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/f228bda69952fa13fe74d09b34e4983b.png"><br><br>
+<img align="left" width="48" height="48" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MUA.png"><br><br>
 # Tools<br>
 None
 
