@@ -24,10 +24,9 @@ Set `clear_memory_page_state to true` in the config to fix it.
     (Fixes missing or broken audio)
 
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing, only for Xenia Master)
 
-    texture_cache_memory_limit_soft = 160
-    texture_cache_memory_limit_soft_lifetime = 20
+    texture_cache_memory_limit_soft = 192
     (Help fixes texture cache related errors, works for majority of stuff except item icons.)
 
     clear_memory_page_state = true
