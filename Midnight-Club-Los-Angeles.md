@@ -13,7 +13,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-* Broken Reflections on cars.
+* Broken Reflections on cars.<br>
 You need to have an RTX 3070 or higher.
 
 ### Recommended Settings
