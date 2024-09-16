@@ -15,7 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
-None afaik
+* White Noise on characters.<br>
+Use the `patches` to fix it.
 
 ### Recommended Settings
 
