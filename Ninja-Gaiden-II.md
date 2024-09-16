@@ -26,5 +26,9 @@ Set `clear_memory_page_state to true` in the config to fix it.
     protect_zero = false
     (Stops the game from crashing)
 
+    texture_cache_memory_limit_soft = 160
+    texture_cache_memory_limit_soft_lifetime = 20
+    (Help fixes texture cache related errors, works for majority of stuff except item icons.)
+
     clear_memory_page_state = true
     (Fixes warped graphics in game)
