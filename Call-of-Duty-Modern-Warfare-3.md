@@ -17,13 +17,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings
-
-    cl = "r_vsync 0"
-    (Unlocks FPS)
-
-    cl = "+r_vsync 0 +r_fullbright 1"
-    (Makes the game look horrendous but gives better performance)
-
     allow_plugins = true
     (Allows the systemlink plugin to work for the netplay build)
 
