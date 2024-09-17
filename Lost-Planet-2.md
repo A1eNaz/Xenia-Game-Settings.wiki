@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/fe47498110332fc34338e5ba1f0716a2.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/e2baa26aab68689ff0f2eaa57bec64c3/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**Lost Planet 2 is primarily a third-person shooter with some RPG elements. Many gameplay features from the original Lost Planet return in the sequel. Recurring elements include major boss battles, extreme terrain, and the ability to pilot mechanized armor suits known as Vital Suits (VSs).**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ⚠️ Requires Servers
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     vsync = false
     framerate_limit = 0
