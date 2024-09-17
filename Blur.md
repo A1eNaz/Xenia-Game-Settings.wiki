@@ -1,20 +1,23 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/af7bfda169753ac14f7181f598f57d4e.png"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/4773b356503b0370e3380e03ec73421c/32/48x48.png"><br><br>
+# Description 📄<br>
+**The gameplay in Blur is centered on vehicular combat. The game tracks present eight different powerups that the cars can pick up. Each car can carry a maximum of three powerups at any given time, that they can then switch and activate at will, or discard.**<br>
 # Tools<br>
-None
+⛔
 
-# Online Support
-    Can Connect?        Systemlink Only
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN, also doesn't require servers
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ✅
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅ No servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 * Bright bloom issue<br>
 Turn on `d3d12_readback_resolve.`
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     d3d12_readback_resolve = true
     (Fixes the bright bloom at the cost of performance)
