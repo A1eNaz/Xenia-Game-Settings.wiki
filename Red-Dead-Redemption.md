@@ -1,5 +1,6 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/a9f9ef04f6c8bcc449084e0cc4183cf7.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png"><br><br>
+# Description<br>
+**Red Dead Redemption is set during the decline of the American frontier in the year 1911. It follows John Marston, a former outlaw who, after his wife and son are taken hostage by the government in ransom for his services as a hired gun, sets out to bring three members of his former gang to justice.**<br>
 # Tools<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5454082B%20-%20Red%20Dead%20Redemption%20(Original%2C%20NTSC).patch.toml)<br>
@@ -10,13 +11,15 @@
 `PLUGINS/TOOLS`<br>
 [Unlocking Social Club Content](https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/RDR1%20Social%20Club.png)<br>
 [Reality Redemption](https://gtaforums.com/topic/989469-rel-wip-rdr-reality-redemption-overhaul-project/)<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)<br>
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer
+    Split-Screen?             No
+    Connects Online?          Yes
+    Match with Others?        Yes
+    Works on Public Servers?  Yes
+    Local Servers Only?       No
+    Systemlink Working?       Yes
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
