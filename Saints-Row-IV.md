@@ -1,20 +1,23 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/60f84107a8b3ddfdf8c67365b18e7c5e.png"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/92ca5b52d16fb8dc75da8d84deacf408/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**As the leader of the Saints, a street gang that has become the world's most "powerful and popular" organization, the player is elected President of the United States, receives superpowers, and fends off an alien invasion.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN, also doesn't require servers
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅ No servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
-* Game is very dark.<br>
+# Known issues ⚠️
+* **Game is very dark.**<br>
 Even with the recommended settings, it's still `not worth playing this game on Xenia.`
 
-### Recommended Settings
+### Recommended Settings 🔧
     Play on Title Update 7
 
     protect_zero = false
