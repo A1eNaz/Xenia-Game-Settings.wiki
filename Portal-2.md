@@ -1,20 +1,23 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/24be7c4485d63a3d70e038692172adce.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/b6f3e7f18747593bf763f07ee4e260c0/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**Portal 2 challenges the player to use teleportation to traverse obstacle courses. The player's speed does not change upon passing through portals. In this example, the vertical velocity of the falling character is converted into horizontal velocity by the portal. Portal 2 is a first-person perspective puzzle game.**<br>
+# Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
 [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook)
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅ No servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     d3d12_readback_resolve = true
     (Fixes the garbled text)
