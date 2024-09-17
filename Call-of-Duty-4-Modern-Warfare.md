@@ -1,23 +1,26 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/f843b38155cd45cd93df8b66feaf3492/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**As both a U.S Marine and British S.A.S. soldier fighting through an unfolding story full of twists and turns, players use sophisticated technology, superior firepower and coordinated land and air strikes on a battlefield where speed, accuracy and communication are essential to victory. The epic title also delivers an added depth of multiplayer action providing online fans an all-new community of persistence, addictive and customizable gameplay.**<br>
+# Tools 🔧<br>
 `PATCHES`<br>
 [Base Version](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare.patch.toml)<br>
 [Title Update 4](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare%20(TU%204).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? Yes
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ✅
+    Works on Public Servers?  ⚠️ Use the system link patch.
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅ No servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     cl = "r_vsync 0"
     (Unlocks FPS)
