@@ -16,7 +16,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* Game crashes after a while<br>
+* Game crashes after a while.<br>
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
