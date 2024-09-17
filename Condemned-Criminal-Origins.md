@@ -1,20 +1,23 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/d9e111263d25f48c0dfee85db84cb33f.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/0784c218a60686b9f6345f44605bfd8c/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**What twists the mind of an ordinary human into a serial killer? Assigned to the Serial Crimes Unit, Agent Ethan Thomas must answer this question, and bring the worst of society to justice. His solve rate is the best in the bureau... perhaps too good.**<br>
+# Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
 [Unlocked FPS + Extended FOV](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/Condemned%20FPS%20%2B%20FOV.zip)
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     use_dedicated_xma_thread = false
     use_new_decoder = true
