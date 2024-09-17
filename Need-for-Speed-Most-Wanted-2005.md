@@ -1,21 +1,24 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/a86cc0b404ab003e0badb9ed96b55ace.png"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/bd3718ad4dd5db3dfa2037ccd7e52309/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**In the game, players take part in illegal street races across Most Wanted's setting, utilizing a variety of licensed real-world cars that can be upgraded and customized with new parts while contending with the involvement of the police in their efforts to impede the player.**<br>
+# Tools 🔧<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107D9%20-%20Need%20for%20Speed%20Most%20Wanted%20(2005).patch.toml)
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
-* Bright bloom issue<br>
+# Known issues ⚠️
+* **Bright bloom issue.**<br>
 Either turn off `post processing with patches` or turn on `d3d12_readback_resolve`
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     vsync = false
     framerate_limit = 0
