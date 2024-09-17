@@ -1,7 +1,7 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/a9f9ef04f6c8bcc449084e0cc4183cf7.jpg"><br>
-# Description<br>
+# Description 📄<br>
 **Red Dead Redemption is set during the decline of the American frontier in the year 1911. It follows John Marston, a former outlaw who, after his wife and son are taken hostage by the government in ransom for his services as a hired gun, sets out to bring three members of his former gang to justice.**<br>
-# Tools<br>
+# Tools 🔧<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5454082B%20-%20Red%20Dead%20Redemption%20(Original%2C%20NTSC).patch.toml)<br>
 [Title Update 9](https://github.com/xenia-canary/game-patches/blob/main/patches/5454082B%20-%20Red%20Dead%20Redemption%20(Original%2C%20NTSC%2C%20TU9).patch.toml)<br>
@@ -13,20 +13,20 @@
 [Reality Redemption](https://gtaforums.com/topic/989469-rel-wip-rdr-reality-redemption-overhaul-project/)<br>
 [Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)<br>
 
-# Local/Online Multiplayer
-    Split-Screen?             No
-    Connects Online?          Yes
-    Match with Others?        Yes
-    Works on Public Servers?  Yes
-    Local Servers Only?       No
-    Systemlink Working?       Yes
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 * `You Shall Not Give False Testimony, Except for Profit` mission loading for a while<br>
 Do the `Spare the Rod` mission first then `save and load your game from your pause menu` till the mission loads.
 
-### Recommended Settings
+### Recommended Settings 🔧
     GOTY Version recommended
 
     framerate_limit = 120
