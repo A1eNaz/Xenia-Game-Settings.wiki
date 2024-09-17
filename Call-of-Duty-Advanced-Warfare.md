@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/ff365cf2694d71ef4672f36c57ea8530.jpg"><br>
-<img align="left" width="48" height="48" src="https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/Icons/AW.png?raw=true"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**Call of Duty: Advanced Warfare envisions a powerful future, where both technology and tactics have evolved to usher in a new era of combat for the franchise. Delivering a stunning performance, Academy Award winning actor Kevin Spacey stars as Jonathan Irons - one of the most powerful men in the world - shaping this chilling vision of the future of war, Power Changes Everything.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? Yes
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ✅
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅ No servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
     Play on Title Update 17
 
     d3d12_readback_resolve = true
