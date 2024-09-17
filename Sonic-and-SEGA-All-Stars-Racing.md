@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/b07e8a3bc5b233da34916d294ce7a707.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/eb3c9620d7cd9b43d91437fc4397453e/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**The game is a mascot kart racing game, similar to other games in its genre like Mario Kart, Konami Krazy Racers and Crash Team Racing. Players can choose to race as one of 20 characters from various Sega franchises such as Sonic the Hedgehog, Crazy Taxi, and Fantasy Zone.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     vsync = false
     framerate_limit = 0
