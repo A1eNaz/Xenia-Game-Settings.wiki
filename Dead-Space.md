@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/f07b2a2070f50005d6efbb25b3da1992.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/6403675579f6114559c90de0014cd3d6/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**Set on a mining spaceship overrun by deadly monsters called Necromorphs following the discovery of an artifact called the Marker, the player controls engineer Isaac Clarke as he navigates the spaceship and fights the Necromorphs while struggling with growing psychosis.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     framerate_limit = 120
     (Caps the FPS to 60)
