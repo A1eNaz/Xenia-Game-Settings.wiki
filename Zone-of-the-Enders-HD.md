@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/27cca367711a79a7d83856410c71c6bb.png"><br>
-<img align="left" width="48" height="48" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/ZoE.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**High speed robot action. Experience thrilling high-flying robot combat unlike anything you've felt before. Grab enemies, unleash a whirlwind of blade strikes up close, and fire off guns from a distance, all while spiraling freely in the open air.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
     Copy ZoE1_ProjectFinal.xex to ZoE1's Folder and play it there
     Copy ZoE2_ProjectFinal.xex to ZoE2's Folder and play it there
 
