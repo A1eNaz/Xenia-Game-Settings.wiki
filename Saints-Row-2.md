@@ -1,26 +1,29 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/3360fae0a6ef3bc502064f3d5d17c18b.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/243da4cdb96968e9feec0d79af4a6956/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**Saints Row 2 is an action-adventure video game set in an open world environment, offering the player a large open environment in which to move around. The player's character is capable of maneuvering through the environment, utilizing weaponry and engaging in melee combat warfare.**<br>
+# Tools 🔧<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/545107FC%20-%20Saints%20Row%202.patch.toml)<br>
 [Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/545107FC%20-%20Saints%20Row%202%20(TU1).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? Only for TU3
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ⚠️ Only for TU3
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
     Play on Title Update 3
 
-    apu_max_queued_frames = 16
+    apu_max_queued_frames = 8
     (Stops the audio delay)
 
     protect_zero = false
