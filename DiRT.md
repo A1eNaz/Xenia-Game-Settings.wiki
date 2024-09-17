@@ -1,20 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/c4be91d0adfdc7561f69c90bdf8084f8.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/2db351ad40df79806c20fc4038ae1f38/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**DiRT is the sixth racing game in the Colin McRae Rally series, developed by Codemasters. It features new graphics, audio, physics engine, new vehicles and a new game engine which was co-developed between Codemasters and Sony Computer Entertainment.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅ No servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
-
+### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
