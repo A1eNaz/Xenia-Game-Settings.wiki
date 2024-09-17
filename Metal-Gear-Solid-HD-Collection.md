@@ -1,21 +1,24 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/c1f7c602075971013315f5e32a45b887.jpg"><br>
-<img align="left" width="48" height="48" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MGS%20HD.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**METAL GEAR SOLID 2 HD Edition. The government sends Raiden, a new recruit in the new FOXHOUND, to infiltrate the Big Shell and rescue the US President, who is held hostage inside... METAL GEAR SOLID 3 HD Edition. The origin of the Metal Gear series begins in 1964 at the height of the Cold War. The fate of the world hanging in the balance, Snake is forced to question the true meaning of "loyalty," as he embarks on a lone mission to kill his former mentor.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
-    apu_max_queued_frames = 16
+    apu_max_queued_frames = 8
     (stops audio delay for MGS2)
 
     gpu_allow_invalid_fetch_constants = true
