@@ -1,20 +1,23 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/dcb88e77b00e85321d39b4e4097c1107.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/2ce1ec32abcc09b95e64b14a9f0450c1/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**A test subject wakes up in a scientific facility controlled by artificial intelligence, isolated from humans, and must navigate through various test chambers to escape, with the help of the only instrument she has- a portal gun.**<br>
+# Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
 [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook)
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     cl = "-dvd -game portal"
     (Boots the game)
