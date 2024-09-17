@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/cdb1b8659398b6fc3d538fb524493d5e/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**The game takes place in 2014, immediately after the events of Tom Clancy's Ghost Recon Advanced Warfighter, just south of the Mexico–United States border, and focuses on the conflict between a Mexican rebel group, Mexican loyalists, and the U.S. Army in the span of 72 hours.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? Yes
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ✅
+    Works on Public Servers?  ❌
+    Local Servers Only?       ✅
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
     Play on Title Update 4
 
     vsync = false
