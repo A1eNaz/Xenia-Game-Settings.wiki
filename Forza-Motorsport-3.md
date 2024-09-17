@@ -1,21 +1,24 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/86e58960b38b1b5ca4926e0f92579124/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**This is a racing simulation game in which players can select and customize real-world cars, speed through realistic tracks, and choose racing events to add to their season calendar. By winning races and setting lap records, players increase their "driver level" and earn credits to buy new cars.**<br>
+# Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
 [Project Forza Plus](https://www.reddit.com/r/ProjectForzaPlus/comments/11a4qus/welcome_to_the_project_forza_plus_sub/)<br>
 [Shadow Road Fix](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/FM3%20Shadow%20Road%20Fix.zip)
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     mount_cache = true
     (Stops the game from crashing when starting a race)
