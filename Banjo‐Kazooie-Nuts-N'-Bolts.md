@@ -1,13 +1,18 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/17faa600670ae46a32ff83f76e83806a.png"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/d0827043dbbfc18eb8fb662b0bef026c/32/48x48.png"><br><br>
+# Description<br>
+**Banjo-Kazooie: Nuts & Bolts is an action game set in a whimsical world filled with animals, robots, witches and wacky machines. Players guide a bear and his backpack-bird sidekick through various tasks and mini-games in an effort to undermine an evil witch named Gruntilda.**<br>
 # Tools<br>
-None
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307ED%20-%20Banjo-Kazooie%20Nuts%20%26%20Bolts.patch.toml)<br>
+[Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307ED%20-%20Banjo-Kazooie%20Nuts%20%26%20Bolts%20(TU3).patch.toml)
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer
+    Split-Screen?             Yes
+    Connects Online?          No
+    Match with Others?        No
+    Works on Public Servers?  No
+    Local Servers Only?       No
+    Systemlink Working?       No
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues
