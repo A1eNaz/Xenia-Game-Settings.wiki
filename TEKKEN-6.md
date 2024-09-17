@@ -1,20 +1,23 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/5ac473a513f5ab85e56d4f4efeb85379.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/18491156799c51080e55a1cc72ac93fd/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**Tekken 6 features bigger stages with more interactivity than its predecessors, including walls or floors that can be broken to reveal new fighting areas. The character customization feature has been enhanced, and certain items have implications in some aspects of the gameplay.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? With Radmin VPN
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ✅
+    Match with Others?        ✅ Co-Op is a bit unstable.
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
-* Co-Op doesn't work with Netplay build.<br>
+# Known issues ⚠️
+* **Co-Op doesn't work with Netplay build.**<br>
 no fixes unfortunately.
 
-### Recommended Settings
+### Recommended Settings 🔧
     Play on Title Update 3
 
     clear_memory_page_state = true
