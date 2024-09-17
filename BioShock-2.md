@@ -1,19 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/ec62c3626847b8263ec03f287ade62f2.jpg"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/c6bcb74c53f3b1fbb7cc951f07923003/32/48x48.png"><br><br>
-# Tools<br>
+# Description 📄<br>
+**BioShock 2 is a first-person shooter. The player assumes the character of Subject Delta eight years after the events of the BioShock. The player explores Rapture and fights off Splicers using weapons, environmental hazards, and plasmids.**<br>
+# Tools 🔧<br>
 None
 
-# Online Support
-    Can Connect?        Yes
-    Match with others?  Yes
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ✅
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
+### Recommended Settings 🔧
 
     framerate_limit = 120
     (Caps the FPS to 60)
