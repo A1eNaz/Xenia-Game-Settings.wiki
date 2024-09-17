@@ -1,20 +1,22 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/9aa7669e27dc86596f73a2fbacab9045.png"><br>
-<img align="left" width="48" height="48" src="https://cdn2.steamgriddb.com/icon/4cc7834ab03bd965dfada139f081a458/32/48x48.png"><br><br>
-# Tools<br>
-None
+# Description 📄<br>
+**Skateboarding game in which players can create a custom-design character and move it through the fictional town of San Vanelona to become a top skater. Skateboarding game in which players can create a custom-design character and move it through the fictional town of San Vanelona to become a top skater.**<br>
+# Tools 🔧<br>
+⛔
 
-# Online Support
-    Can Connect?        No
-    Match with others?  No
-    Local servers only? No
-    Systemlink Working? No
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues
+# Known issues ⚠️
 None afaik
 
-### Recommended Settings
-
+### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
