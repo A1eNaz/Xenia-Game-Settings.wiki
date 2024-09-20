@@ -1,0 +1,26 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/425b39bda3156cf22e7ddd3d33e9a496.png"><br>
+# Description 📄<br>
+**As Commander Shepard, you lead an elite squad on a heroic, action-packed adventure throughout the galaxy. Discover the imminent danger from an ancient threat and battle the traitorous Saren and his deadly army to save civilization. The fate of all life depends on your actions!**<br>
+# Tools 🔧<br>
+`PATCHES`<br>
+[Base Version](https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Patches/4D5307E8%20-%20Mass%20Effect.patch.toml)
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+* **Characters have odd black shading on them.**<br>
+Use the `patches` to fix it.
+
+### Recommended Settings 🔧
+    internal_display_resolution = 2-5
+    (Fixes the black tiling)
+
+    use_new_decoder = true
+    (Fixes missing or broken audio)
