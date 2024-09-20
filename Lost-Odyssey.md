@@ -29,4 +29,4 @@ no fix that i know of unfortunately.
     (Stops the audio delay)
 
     render_target_path_d3d12 = "rov"
-    (Stops the black boxes flickering over character models)
+    (Fixes broken character models)
