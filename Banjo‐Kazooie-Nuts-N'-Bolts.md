@@ -7,12 +7,12 @@
 [Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307ED%20-%20Banjo-Kazooie%20Nuts%20%26%20Bolts%20(TU3).patch.toml)
 
 # Local/Online Multiplayer 🎮
-    Split-Screen?             Yes
-    Connects Online?          No
-    Match with Others?        No
-    Works on Public Servers?  No
-    Local Servers Only?       No
-    Systemlink Working?       No
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
