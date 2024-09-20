@@ -30,4 +30,4 @@ None afaik
     (Stops the game from crashing)
 
     query_occlusion_fake_sample_count = -1
-    (stops the lights rendering through the walls)
+    (Stops the lights rendering through the walls)
