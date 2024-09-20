@@ -22,5 +22,8 @@ Use the `patches` to fix it.
     internal_display_resolution = 2-5
     (Fixes the black tiling)
 
+    render_target_path_d3d12 = "rov"
+    (Fixes the 2D decals)
+
     use_new_decoder = true
     (Fixes missing or broken audio)
