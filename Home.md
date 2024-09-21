@@ -1,5 +1,6 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
+## ![](https://cdn2.steamgriddb.com/icon/cbdf0b0d70ec00ff3d9e02bc628c01a4/32/48x48.png) [Alice Madness Returns](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alice-Madness-Returns)
 ## ![](https://cdn2.steamgriddb.com/icon/d0827043dbbfc18eb8fb662b0bef026c/32/48x48.png) [Banjo‐Kazooie Nuts N' Bolts](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Banjo%E2%80%90Kazooie-Nuts-N'-Bolts)
 ## ![](https://cdn2.steamgriddb.com/icon/c6bcb74c53f3b1fbb7cc951f07923003/32/48x48.png) [BioShock 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/BioShock-2)
 ## ![](https://cdn2.steamgriddb.com/icon/4773b356503b0370e3380e03ec73421c/32/48x48.png) [Blur](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Blur)
