@@ -19,8 +19,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
+    framerate_limit = 120
+    (Caps the FPS to 60)
+
     render_target_path_d3d12 = "rov"
-    (Fixes the 2D decals)
+    (Fixes the 2D decals at the cost of performance)
 
     use_new_decoder = true
     (Fixes missing or broken audio)
