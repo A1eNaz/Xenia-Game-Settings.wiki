@@ -17,4 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    none afaik
+    framerate_limit = 120
+    (Caps the FPS to 60)
