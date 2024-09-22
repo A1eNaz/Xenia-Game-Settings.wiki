@@ -18,9 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    vsync = false
-    framerate_limit = 0
-    (Unlocks FPS)
-
     render_target_path_d3d12 = "rov"
     (Fixes the decals)
