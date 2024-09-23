@@ -30,5 +30,11 @@ None afaik
     cl = "r_vsync 0"
     (Unlocks FPS)
 
+    cl = "+bind BUTTON_BACK cg_fovscale 1.3 +r_vsync 0"
+    (Unlocks FPS + Back button changes FOV)
+
     cl = "+r_fullbright 1 +r_vsync 0"
-    (Makes the game look horrendous but gives better performance)
+    (Better performance at the cost of quality)
+
+    cl = "+bind BUTTON_BACK cg_fovscale 1.3 +r_vsync 0 +r_fullbright 1"
+    (Better performance at the cost of quality + Back button changes FOV)
