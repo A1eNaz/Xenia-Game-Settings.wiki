@@ -19,6 +19,12 @@ None afaik
 ### Recommended Settings 🔧
     Play on Title Update 17
 
+    launch_module = "default.xex"
+    (Launches the Single-Player)
+
+    launch_module = "default_mp.xex"
+    (Launches the Multiplayer)
+
     d3d12_readback_resolve = true
     (Fixes bloom effects being blown out)
     
