@@ -1,0 +1,22 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/7c78b12691f2b2a94639b7674eba07e4.png"><br>
+# Description 📄<br>
+**Players assume the role of Deadpool, a mercenary on a mission to hunt down and capture an evil millionaire. As players traverse enemy strongholds, they use an assortment of melee weapons (swords, sais, giant hammers) and firearms (pistols, machine guns, shotguns) to kill human soldiers and mutant enemies.**<br>
+# Tools 🔧<br>
+`PLUGINS/TOOLS`<br>
+[Unlocked FPS and Lens Flare Fix](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Deadpool.zip)
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+* **Game randomly crashes.**<br>
+No fixes i know of unfortunately.
+
+### Recommended Settings 🔧
+    None afaik.
