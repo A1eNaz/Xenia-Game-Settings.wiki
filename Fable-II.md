@@ -18,7 +18,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **The dog model has black shading.**<br>
+* **The dog and character model have black shading.**<br>
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
