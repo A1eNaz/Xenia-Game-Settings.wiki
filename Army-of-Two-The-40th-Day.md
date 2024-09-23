@@ -18,4 +18,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    none afaik.
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS)
