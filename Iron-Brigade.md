@@ -23,4 +23,4 @@ None afaik.
 
     draw_resolution_scale_x = 1
     draw_resolution_scale_y = 1
-    (Fixes the black shading.)
+    (Fixes the black shading at the cost of issues with FMVs and minor flickering in game.)
