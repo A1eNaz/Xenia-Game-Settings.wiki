@@ -20,9 +20,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    launch_module = "default.xex"
+    (Launches the Single-Player)
+
+    launch_module = "default_mp.xex"
+    (Launches the Multiplayer)
 
     cl = "+r_vsync 0 +com_maxfps 0"
-    (Unlocks FPS +)
+    (Unlocks FPS)
 
     cl = "+bind BUTTON_BACK cg_fovscale 1.3 +r_vsync 0 +com_maxfps 0"
     (Unlocks FPS + Back button changes FOV)
