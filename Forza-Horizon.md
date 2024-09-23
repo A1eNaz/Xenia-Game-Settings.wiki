@@ -16,7 +16,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Garage and crowd speed are fast.**
+having high fps breaks it, limiting fps to 30 fixes it
 
 ### Recommended Settings 🔧
     mount_cache = true
