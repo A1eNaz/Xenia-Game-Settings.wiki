@@ -19,5 +19,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
-    allow_plugins = true
-    (Allows the systemlink plugin to work for the netplay build)
+    none afaik
