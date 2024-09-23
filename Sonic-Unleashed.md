@@ -28,6 +28,12 @@ Swap from D3D12 to Vulkan.
     apu_max_queued_frames = 8
     (Stops the audio delay.)
 
+    depth_float24_round to true
+    (Fixes the flashbang when blocking.)
+
+    d3d12_allow_variable_refresh_rate_and_tearing = false
+    (Fixes the screen tearing.)
+
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
 
