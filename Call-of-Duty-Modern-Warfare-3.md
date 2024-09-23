@@ -19,4 +19,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
-    none afaik
+    launch_module = "default.xex"
+    (Launches the Single-Player)
+
+    launch_module = "default_mp.xex"
+    (Launches the Multiplayer)
