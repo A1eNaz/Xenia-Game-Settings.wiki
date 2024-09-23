@@ -21,12 +21,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
     cl = "r_vsync 0"
     (Unlocks FPS)
 
     cl = "+r_fullbright 1 +r_vsync 0"
     (Makes the game look horrendous but gives better performance)
 
-    query_occlusion_fake_sample_count = 1000
-    (Stops the game from crashing)
+    launch_module = "default.xex"
+    (Launches the Single-Player)
+
+    launch_module = "default_mp.xex"
+    (Launches the Multiplayer)
