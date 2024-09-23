@@ -19,11 +19,14 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game randomly crashes after a bit.**<br>
-Swap from D3D12 to Vulkan.
+* **Game audio abruptly breaks.**<br>
+Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.
 
 ### Recommended Settings 🔧
     Play on Title Update 2
+
+    gpu = "vulkan"
+    (Stops the crashing for the most part)
 
     apu_max_queued_frames = 8
     (Stops the audio delay.)
@@ -36,6 +39,3 @@ Swap from D3D12 to Vulkan.
 
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
-
-    gpu = "vulkan"
-    (Stops the crashing for the most part)
