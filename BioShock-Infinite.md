@@ -18,5 +18,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Stops the game softlocking.)
+
     query_occlusion_fake_sample_count = -1
     (Fixes the lights shining through the walls.)
