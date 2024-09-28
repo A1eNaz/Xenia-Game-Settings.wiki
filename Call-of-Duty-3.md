@@ -20,7 +20,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **I CANNOT SEE ANYTHING WITH THE DAMN GRASS IN MY WAY.**<br>
+* **THIS GRASS MAKES ME FEEL LIKE HELEN KELLER.**<br>
 use the `PATCHES`.
 
 ### Recommended Settings 🔧
