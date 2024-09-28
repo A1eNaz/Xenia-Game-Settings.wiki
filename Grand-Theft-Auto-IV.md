@@ -26,4 +26,4 @@ Cap the game to `30FPS` in either `Xenia config` or `RivaTurner`.
     (Use this when the game crashes when using D3D12, Vegetation becomes blocky tho)
 
     apu_max_queued_frames = 8
-    (Stops audio delay)
+    (Stops the audio delay)
