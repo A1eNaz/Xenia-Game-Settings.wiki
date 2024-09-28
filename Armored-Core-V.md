@@ -1,0 +1,28 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/7a0e3bebbea5ea0f097aa61168be7ce3.jpg"><br>
+# Description 📄<br>
+**The game is set in a futuristic post-apocalyptic war in which the Resistance is engaged in an all out war against the so-called "FATHER" and his Corporation. Gameplay and story are featured differently from all the other games in the Armored Core series.**<br>
+# Tools 🔧<br>
+None
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik
+
+### Recommended Settings 🔧
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
+
+    d3d12_readback_resolve = true
+    (Fixes the textures.)
+
+    protect_zero = false
+    (Stops the game from crashing.)
