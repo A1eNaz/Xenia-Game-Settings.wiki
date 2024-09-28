@@ -6,7 +6,7 @@ None
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
-    Connects Online?          ❌
+    Connects Online?          ✅
     Match with Others?        ✅
     Works on Public Servers?  ❌
     Local Servers Only?       ✅
