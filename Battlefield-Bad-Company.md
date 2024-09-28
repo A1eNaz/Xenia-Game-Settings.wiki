@@ -1,0 +1,22 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/c9fd7a90e9a62c6fb2ec4ad91fa9dc1c.jpg"><br>
+# Description 📄<br>
+**You play as a soldier named "Preston Marlow". At the very start, you join up with a squad known as "Bad Company", which is a unit of troubled soldiers who are sent into every battle first to take out what they can, usually left to die.**<br>
+# Tools 🔧<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107F9%20-%20Battlefield%20Bad%20Company.patch.toml)
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik
+
+### Recommended Settings 🔧
+    d3d12_readback_resolve = true
+    (Fixes the textures.)
