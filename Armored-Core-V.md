@@ -2,7 +2,7 @@
 # Description 📄<br>
 **The game is set in a futuristic post-apocalyptic war in which the Resistance is engaged in an all out war against the so-called "FATHER" and his Corporation. Gameplay and story are featured differently from all the other games in the Armored Core series.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
