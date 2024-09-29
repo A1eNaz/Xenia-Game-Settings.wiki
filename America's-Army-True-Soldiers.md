@@ -2,7 +2,7 @@
 # Description 📄<br>
 **True Soldier will feature both single-player and multiplayer modes. Players can expect to assume the role of a rifleman, grenadier, automatic rifleman, and sniper as they progress their careers in the single-player campaign.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
