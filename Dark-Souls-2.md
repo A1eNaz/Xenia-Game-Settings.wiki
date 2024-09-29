@@ -3,7 +3,7 @@
 **DARK SOULS™ II brings the franchise’s renowned obscurity & gripping gameplay innovations to both single and multiplayer experiences.
 Join the dark journey and experience overwhelming enemy encounters, diabolical hazards, and the unrelenting challenge that only FROM SOFTWARE can deliver.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
