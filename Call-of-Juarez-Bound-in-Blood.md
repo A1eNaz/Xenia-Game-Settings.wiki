@@ -2,7 +2,7 @@
 # Description 📄<br>
 **THE OLD WEST, 1864. In order to save their family, the McCall brothers will kill anyone who stands between them and the legendary Gold of Juarez. But when the allure of money and women tests their bond, will the blood they share prove to be thicker than water?**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
