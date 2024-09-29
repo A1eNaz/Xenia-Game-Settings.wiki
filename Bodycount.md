@@ -2,7 +2,7 @@
 # Description 📄<br>
 **Bodycount revolves around Jackson, a former American soldier recruited by the enigmatic "Network", seemingly a private military contractor who resolves international conflicts.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
