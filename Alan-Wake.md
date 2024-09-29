@@ -2,7 +2,7 @@
 # Description 📄<br>
 **When the wife of the best-selling writer Alan Wake disappears on their vacation, his search turns up pages from a thriller he doesn’t even remember writing. A Dark Presence stalks the small town of Bright Falls, pushing Wake to the brink of sanity in his fight to unravel the mystery and save his love.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
