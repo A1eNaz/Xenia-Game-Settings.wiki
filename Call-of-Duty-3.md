@@ -3,10 +3,10 @@
 **Through the eyes of four Allied soldiers, Call of Duty 3 brings players closer than ever to the fury of combat as they fight through the Normandy Breakout, the harrowing offensive that liberated Paris and changed the fate of the world.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/pull/329/files#diff-19babe18078675618c1f575cbd75d8c9b8f64fe4356755c3d7f29f3fb1d80807)<br>
-[Multiplayer](https://github.com/xenia-canary/game-patches/pull/329/files#diff-e52cfa26af9cd12191b4a697fa512a23c3ce43ed50b29bf37fcb504b71e14253)<br>
-[Title Update 3](https://github.com/xenia-canary/game-patches/pull/329/files#diff-26937a6cf5d5510737e6191498dfff9e10f0b9def887e50e52fc5f7e125017fa)<br>
-[Multiplayer Title Update 3](https://github.com/xenia-canary/game-patches/pull/329/files#diff-461885cab76d933c13cf003582c3425618e79b8eded4811c0952e6bfdbbf93f4)<br><br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/415607E1%20-%20Call%20Of%20Duty%203.patch.toml)<br>
+[Multiplayer](https://github.com/xenia-canary/game-patches/blob/main/patches/415607E1%20-%20Call%20Of%20Duty%203%20MP.patch.toml)<br>
+[Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/415607E1%20-%20Call%20Of%20Duty%203%20(TU3).patch.toml)<br>
+[Multiplayer Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/415607E1%20-%20Call%20Of%20Duty%203%20MP%20(TU3).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
 
@@ -20,7 +20,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **THIS GRASS MAKES ME FEEL LIKE HELEN KELLER.**<br>
+* **I CANNOT SEE ANYTHING WITH THE DAMN GRASS IN THE WAY.**<br>
 use the `PATCHES`.
 
 ### Recommended Settings 🔧
