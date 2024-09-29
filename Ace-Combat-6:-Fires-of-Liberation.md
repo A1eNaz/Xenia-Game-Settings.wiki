@@ -2,7 +2,7 @@
 # Description 📄<br>
 **Lead not only aerial combat units but also naval and ground combat units to victory. Massive conflicts unfold on a “living battlefield” integrated by the “Dynamic Operation System” where up to six independent aerial, ground, and naval battles can break out at once as allies and enemies clash in real-time.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
