@@ -24,4 +24,4 @@ None afaik
     (Stops the lights rendering through the walls)
 
     d3d12_readback_resolve = true
-    (Fixes the darker gamma)
+    (Fixes the darker gamma at the cost of performance)
