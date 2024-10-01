@@ -1,4 +1,4 @@
-<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Folders/UNO.png"><br>
+<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/UNO.png"><br>
 # Description 📄<br>
 **UNO is a multi-player card game in which the objective is to be the first player to get rid of all the cards in their hand. Each player is dealt 7 cards and players take turn drawing cards from the deck.**<br>
 # Tools 🔧<br>
