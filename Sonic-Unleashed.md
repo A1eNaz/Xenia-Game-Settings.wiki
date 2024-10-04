@@ -31,9 +31,6 @@ Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.
     apu_max_queued_frames = 8
     (Stops the audio delay.)
 
-    depth_float24_round to true
-    (Fixes the flashbang when blocking.)
-
     d3d12_allow_variable_refresh_rate_and_tearing = false
     (Fixes the screen tearing.)
 
