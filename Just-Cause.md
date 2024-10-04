@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Water rendering is broken.**<br>
+No fixes unfortunately.
 
 ### Recommended Settings 🔧
     framerate_limit = 0
