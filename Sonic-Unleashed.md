@@ -32,7 +32,7 @@ Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.
     (Stops the audio delay.)
 
     d3d12_allow_variable_refresh_rate_and_tearing = false
-    (Fixes the screen tearing.)
+    (Fixes the screen tearing, ONLY IF YOU ARE HAVING ISSUES WITH IT.)
 
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
