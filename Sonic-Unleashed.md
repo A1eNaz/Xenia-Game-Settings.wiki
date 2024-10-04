@@ -1,4 +1,4 @@
-<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/b80c0932cb6f7be27c8d37b4c847a8bd.png"><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/3a5be3468b0063e4938f965e07da530a.png"><br>
 # Description 📄<br>
 **Sonic transforms at night,for double the fun - slick and speedy, or wild and powerful!**<br>
 # Tools 🔧<br>
