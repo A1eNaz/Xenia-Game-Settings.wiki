@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+**Not really an issue but one thing to note is the Install Disk is only required for campaign.**
 
 ### Recommended Settings 🔧
     Play on Title Update 17
