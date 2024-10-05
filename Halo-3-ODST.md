@@ -17,7 +17,9 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game is stuck in a black screen.**<br>
+Set `mount_cache to false.`
 
 ### Recommended Settings 🔧
-    none afaik
+    mount_cache = false
+    (Game will be stuck in a black screen if it's set to true)
