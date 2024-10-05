@@ -15,7 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **Visual bugs with the fur/feathers.**<br>
+It's a rendering issue with xenia which means there are no fixes unfortunately.
 
 ### Recommended Settings 🔧
     clear_memory_page_state = true
