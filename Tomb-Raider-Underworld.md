@@ -19,3 +19,6 @@ None afaik
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
     (Fixes the textures, might be an AMD issue.)
+
+    protect_zero = false
+    (Stops the game from crashing.)
