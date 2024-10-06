@@ -9,7 +9,7 @@
 [GOTY Disc 2](https://github.com/xenia-canary/game-patches/blob/main/patches/5454082B%20-%20Red%20Dead%20Redemption%20(GOTY%2C%20Disc%202).patch.toml)<br>
 [Undead Nightmare](https://github.com/xenia-canary/game-patches/blob/main/patches/5454082B%20-%20Red%20Dead%20Redemption-Undead%20Nightmare%20(Platinum%20Hits).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
-[Unlocking Social Club Content](https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Pics/RDR1%20Social%20Club.png)<br>
+[Unlocking Social Club Content](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/RDR1%20Social%20Club.png)<br>
 [Reality Redemption](https://gtaforums.com/topic/989469-rel-wip-rdr-reality-redemption-overhaul-project/)<br>
 [Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)<br>
 
