@@ -17,7 +17,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Garage and crowd speed are fast.**<br>
-having high fps breaks it, limiting fps to 30 fixes it
+having high fps breaks it, limiting fps to 30 fixes it<br><br>
+* **THIS GAME IS GIVING ME EPILEPSY.**<br>
+Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
 
 ### Recommended Settings 🔧
     mount_cache = true
