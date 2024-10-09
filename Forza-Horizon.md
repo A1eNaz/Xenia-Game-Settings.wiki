@@ -32,6 +32,9 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     use_dedicated_xma_thread = false
     (Fixes audio stuff)
 
+    framerate_limit = 125
+    (Caps the FPS to 60)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
