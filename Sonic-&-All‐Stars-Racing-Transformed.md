@@ -23,4 +23,4 @@ None afaik
     (Unlocks FPS)
 
     render_target_path_d3d12 = "rov"
-    (Fixes something of some sort?)
+    (Fixes the decals of some sort?)
