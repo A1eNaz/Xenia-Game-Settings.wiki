@@ -3,7 +3,7 @@
 **The game pits two teams, Terrorists and Counter-Terrorists, against each other in different objective-based game modes. The most common game modes involve the Terrorists planting a bomb while Counter-Terrorists attempt to stop them, or Counter-Terrorists attempting to rescue hostages that the Terrorists have captured.**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
