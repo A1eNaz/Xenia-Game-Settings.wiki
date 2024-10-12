@@ -11,7 +11,7 @@
 `PLUGINS/TOOLS`<br>
 [Unlocking Social Club Content](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/RDR1%20Social%20Club.png)<br>
 [Reality Redemption](https://gtaforums.com/topic/989469-rel-wip-rdr-reality-redemption-overhaul-project/)<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)<br>
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)<br>
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
