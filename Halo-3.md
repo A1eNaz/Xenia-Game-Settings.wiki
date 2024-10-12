@@ -7,7 +7,7 @@
 [Alpha Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53880C%20-%20Halo%203%20Alpha.patch.toml)<br>
 [Epsilon Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53883A%20-%20Halo%203%20Epsilon%20(Aug%2020th).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
