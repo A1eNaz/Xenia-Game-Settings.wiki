@@ -9,7 +9,7 @@
 [Extended FOV (Improved Performance)](https://github.com/A1eNaz/Xenia-Game-Settings/raw/main/Game%20FIles/GoW3%20Extended%20FOV%20(Improved%20Performance).zip)<br>
 [Improved Performance](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/GoW3%20Improved%20Performance.zip)
 <br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
