@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Your world...Your rules! In Just Cause, you are a Latin field operative and specialist in regime change backed by top secret US government agency who will overthrow the corrupt government of San Esperito. The rogue South American state is suspected of stockpiling Weapons of Mass Destruction, and it's your mission to negate the threat this poses to world peace. It could be to your advantage that the tropical paradise is about to implode as various factions vie for power - it just needs a gentle nudge in the right direction.**<br>
 # Tools 🔧<br>
-⛔
+`PLUGINS/TOOLS`<br>
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
