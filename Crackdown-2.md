@@ -7,7 +7,7 @@
 [Title Update 5](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308BC%20-%20Crackdown%202%20(TU5).patch.toml)<br>
 [Demo Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5388BF%20-%20Crackdown%202%20Demo.patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
