@@ -5,7 +5,7 @@
 `PATCHES`<br>
 [Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/41560817%20-%20Modern%20Warfare%202%20(TU6).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
