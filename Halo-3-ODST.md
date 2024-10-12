@@ -5,7 +5,7 @@
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D530877%20-%20Halo%203%20ODST.patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
