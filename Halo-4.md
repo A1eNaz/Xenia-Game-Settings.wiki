@@ -3,7 +3,7 @@
 **The Master Chief returns to battle an ancient evil bent on vengeance and annihilation. Shipwrecked on a mysterious world, faced with new enemies and deadly technology, the universe will never be the same. Enlist aboard the Infinity to experience Halo’s original multiplayer and Spartan Ops - innovative episodic fiction-based co-op missions.**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
-[Mouse & Keyboard](https://github.com/Clippy95/xenia-canary-mousehook/releases)
+[Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
