@@ -3,7 +3,7 @@
 **Portal 2 challenges the player to use teleportation to traverse obstacle courses. The player's speed does not change upon passing through portals. In this example, the vertical velocity of the falling character is converted into horizontal velocity by the portal. Portal 2 is a first-person perspective puzzle game.**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
-[Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook)
+[Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
