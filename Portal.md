@@ -3,7 +3,7 @@
 **A test subject wakes up in a scientific facility controlled by artificial intelligence, isolated from humans, and must navigate through various test chambers to escape, with the help of the only instrument she has- a portal gun.**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
-[Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook)
+[Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
