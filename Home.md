@@ -157,6 +157,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/7487d340276275f3b02613ae2e9c8e6b/32/48x48.png) [Splinter Cell Double Agent](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Splinter-Cell-Double-Agent)
 ## ![](https://cdn2.steamgriddb.com/icon/18491156799c51080e55a1cc72ac93fd/32/48x48.png) [TEKKEN 6](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/TEKKEN-6)
 ## ![](https://cdn2.steamgriddb.com/icon/a631032a4ca53c968fd251959795ec39/32/48x48.png) [Tenchu Z](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tenchu-Z)
+## ![](https://cdn2.steamgriddb.com/icon/cb6b4bc0dc8ccf45bdf94b13fe7da019/32/48x48.png) [Test Drive Unlimited 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Test-Drive-Unlimited-2)
 ## ![](https://cdn2.steamgriddb.com/icon/308fa1ba116122db3d87cd0da6e145bb/32/48x48.png) [The Darkness](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Darkness)
 ## ![](https://cdn2.steamgriddb.com/icon/b7c2d736a92c7992e5b3accaf9113c36/32/48x48.png) [The Orange Box](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Orange-Box)
 ## ![](https://cdn2.steamgriddb.com/icon/a992fdba69fe794820cb261f31df434d/32/48x48.png) [Tom Clancy's Rainbow Six Vegas 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tom-Clancy's-Rainbow-Six-Vegas-2)
