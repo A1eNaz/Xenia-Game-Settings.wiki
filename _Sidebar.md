@@ -5,6 +5,7 @@
 * [Netplay Compatibility List](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
 * [Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook)
 * [Xenia Manager](https://github.com/xenia-manager/xenia-manager/releases)
-* [Canary Patches](https://github.com/xenia-canary/game-patches/tree/main/patches)
+* [Xenia Canary Patches](https://github.com/xenia-canary/game-patches/tree/main/patches)
 * [Xenia Patch Manager](https://github.com/catneep/xenia-patch-manager/releases)
+* [Xenia Patch Maker](https://github.com/XboxChef/Xenia-Patch-Maker)
 * [Xenia Updater](https://github.com/Chopper1337/XeniaUpdater/releases)
