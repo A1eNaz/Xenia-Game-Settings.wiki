@@ -20,11 +20,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
-    vsync = false
-    framerate_limit = 0
-    (Unlocks FPS)
-
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio)
