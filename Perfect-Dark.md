@@ -23,7 +23,7 @@ Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 0
     (Stops the lights rendering through the walls)
 
     internal_display_resolution = 16
