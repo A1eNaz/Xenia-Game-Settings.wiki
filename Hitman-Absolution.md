@@ -19,6 +19,3 @@ None afaik
 ### Recommended Settings 🔧
     protect_zero = false
     (Stops the game from crashing)
-
-    d3d12_readback_resolve = true
-    (Fixes the darker gamma at the cost of performance)
