@@ -31,8 +31,6 @@ None afaik
     d3d12_readback_resolve = true
     (fixes broken text at the slight cost of performance)
 
-    controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
 
     cl = "-dvd -game hl2"
     (launches Half-Life 2)
