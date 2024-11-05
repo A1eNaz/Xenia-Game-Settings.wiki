@@ -23,5 +23,11 @@ None afaik
     query_occlusion_fake_sample_count = -1
     (Stops the lights rendering through the walls)
 
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
+
+    scribble_heap = true
+    (Stops the freezing when entering the Armory.)
+
     d3d12_readback_resolve = true
     (Fixes the darker gamma at the cost of performance)
