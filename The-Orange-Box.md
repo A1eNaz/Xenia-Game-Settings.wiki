@@ -31,7 +31,6 @@ None afaik
     d3d12_readback_resolve = true
     (fixes broken text at the slight cost of performance)
 
-
     cl = "-dvd -game hl2"
     (launches Half-Life 2)
 
