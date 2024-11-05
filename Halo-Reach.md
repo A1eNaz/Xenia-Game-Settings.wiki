@@ -17,14 +17,12 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Text is corrupted or missing.**<br>
+Press `F5` to fix it.
 
 ### Recommended Settings 🔧
     query_occlusion_fake_sample_count = -1
     (Stops the lights rendering through the walls)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
 
     scribble_heap = true
     (Stops the freezing when entering the Armory.)
