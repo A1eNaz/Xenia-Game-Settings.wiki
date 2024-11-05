@@ -24,8 +24,5 @@ Press `F5` to fix it.
     query_occlusion_fake_sample_count = -1
     (Stops the lights rendering through the walls)
 
-    scribble_heap = true
-    (Stops the freezing when entering the Armory.)
-
     d3d12_readback_resolve = true
     (Fixes the darker gamma at the cost of performance)
