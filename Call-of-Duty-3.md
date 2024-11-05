@@ -26,3 +26,9 @@ use the `PATCHES`.
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
     (Fixes the decals.)
+
+    launch_module = "default.xex"
+    (Launches the Single-Player)
+
+    launch_module = "codmp_xenonf.xex"
+    (Launches the Multiplayer)
