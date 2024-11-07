@@ -18,8 +18,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Warped graphics in game.**<br>
-Set `clear_memory_page_state to true` in the config to fix it.
+* **Chapter 12 crashing.**<br>
+Use the `Skip Chapter 12 patch.` (ONLY USE THE PATCH DURING THAT CHAPTER, NOT OUTSIDE IT.)
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
