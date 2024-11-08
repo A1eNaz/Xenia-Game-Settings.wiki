@@ -5,7 +5,9 @@
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307E6%20-%20Halo%203.patch.toml)<br>
 [Alpha Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53880C%20-%20Halo%203%20Alpha.patch.toml)<br>
-[Epsilon Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53883A%20-%20Halo%203%20Epsilon%20(Aug%2020th).patch.toml)<br><br>
+[Epsilon Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53883A%20-%20Halo%203%20Epsilon%20(Aug%2020th).patch.toml)<br>
+[Netplay Patch](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/4D5307E6%20-%20Halo%203.patch.toml)<br>
+[Mythic Netplay Patch](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/4D5307E6%20-%20Halo%203%20Mythic.patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
