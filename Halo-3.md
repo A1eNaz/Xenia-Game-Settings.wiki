@@ -22,4 +22,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    none afaik
+    protect_zero = false
+    (Possibly fixes crashes of some sort)
