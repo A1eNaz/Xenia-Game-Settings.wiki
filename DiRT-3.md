@@ -20,3 +20,6 @@ None afaik
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    protect_zero = false
+    (Stops the game from crashing.)
