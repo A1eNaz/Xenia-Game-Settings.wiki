@@ -114,7 +114,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MGS%20HD.png) [Metal Gear Solid HD Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-HD-Collection)
 ## ![](https://cdn2.steamgriddb.com/icon/06150927fbaa6e3f026901cb1dedaaed/32/48x48.png) [Midnight Club Los Angeles](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Midnight-Club-Los-Angeles)
 ## ![](https://cdn2.steamgriddb.com/icon/add7a048049671970976f3e18f21ade3/32/48x48.png) [Minecraft](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Minecraft)
-## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/GOT.png) [Mobile Suit Gundam Operation Troy](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mobile-Suit:-Gundam-Operation-Troy)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/GOT.png) [Mobile Suit Gundam Operation Troy](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mobile-Suit-Gundam-Operation-Troy)
 ## ![](https://cdn2.steamgriddb.com/icon/947501a196966253d01a63be8a17e8cd/32/48x48.png) [Naruto Rise OF A Ninja](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Naruto-Rise-Of-A-Ninja)
 ## ![](https://cdn2.steamgriddb.com/icon/9fca30adda6cfcf3fa2d1e0b15e69691/32/48x48.png) [Naruto The Broken Bond](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Naruto-The-Broken-Bond)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/NFS%20Carbon.png) [Need for Speed Carbon](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-for-Speed-Carbon)
