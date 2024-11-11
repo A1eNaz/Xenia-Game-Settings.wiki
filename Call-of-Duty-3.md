@@ -27,6 +27,9 @@ use the `PATCHES`.
     render_target_path_d3d12 = "rov"
     (Fixes the decals.)
 
+    protect_zero = false
+    (Stops the game from crashing.)
+
     launch_module = "default.xex"
     (Launches the Single-Player)
 
