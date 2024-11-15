@@ -20,3 +20,6 @@ None afaik
 ### Recommended Settings 🔧
     internal_display_resolution = 4
     (Fixes the black tiling.)
+
+    disable_context_promotion = true
+    (Workaround for AVX-512 hanging in the legal screens, not tested thoroughly so it could present issues.)
