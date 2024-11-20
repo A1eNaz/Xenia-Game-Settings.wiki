@@ -16,9 +16,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game randomly crashes.**<br>
-No fixes i know of unfortunately.<br><br>
+No fixes i know of unfortunately.<br>
 * **Physics are broken at high FPS.**<br>
-Recommended to cap the game to 60 FPS.<br><br>
+Recommended to cap the game to 60 FPS.<br>
 * **Chests are difficult to open.**<br>
 Cap the FPS to 30 with RivaTuner.
 
