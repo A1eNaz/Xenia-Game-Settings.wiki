@@ -17,8 +17,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
 
 # Known issues ⚠️
-* **Game stuck during the EA logo.**<br>
-Having DLC installed with the game fixes this issue.
+* **Game hangs during the EA logo.**<br>
+Having DLC installed with the game fixes this issue.<br>
+* **Bare Knuckles is missing.**<br>
+Use the `Netplay Build` and set `license_mask to -1.`
 
 ### Recommended Settings 🔧
     mount_cache = true
