@@ -26,7 +26,7 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     (Stops the game from crashing when starting a race)
 
     d3d12_readback_resolve = true
-    (Fixes designs and thumbnails of cars)
+    (Fixes designs and thumbnails of cars at the cost of performance)
 
     use_new_decoder = true
     use_dedicated_xma_thread = false
