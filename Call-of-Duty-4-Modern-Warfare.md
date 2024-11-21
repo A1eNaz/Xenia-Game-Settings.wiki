@@ -3,8 +3,8 @@
 **As both a U.S Marine and British S.A.S. soldier fighting through an unfolding story full of twists and turns, players use sophisticated technology, superior firepower and coordinated land and air strikes on a battlefield where speed, accuracy and communication are essential to victory. The epic title also delivers an added depth of multiplayer action providing online fans an all-new community of persistence, addictive and customizable gameplay.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare.patch.toml)<br>
-[Title Update 4](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare%20(TU%204).patch.toml)<br><br>
+[Netplay Base Version](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare.patch.toml)<br>
+[Netplay Title Update 4](https://github.com/AdrianCassar/Xenia-WebServices/blob/main/patches/415607E6%20-%20Call%20of%20Duty%204%20Modern%20Warfare%20(TU%204).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
