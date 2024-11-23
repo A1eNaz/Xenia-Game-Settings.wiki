@@ -18,6 +18,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Turn on `d3d12_readback_resolve.`
 
 ### Recommended Settings 🔧
-
     d3d12_readback_resolve = true
     (Fixes the bright bloom at the cost of performance)
+
+    framerate_limit = 120
+    (Caps the FPS to 60)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
