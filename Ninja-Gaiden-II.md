@@ -5,7 +5,7 @@
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/544307D5%20-%20Ninja%20Gaiden%20II%20(World).patch.toml)<br>
 [Title Update 2](https://github.com/xenia-canary/game-patches/blob/main/patches/544307D5%20-%20Ninja%20Gaiden%20II%20(World%2C%20TU2).patch.toml)<br>
-[Title Update 3 (Japan)](https://github.com/A1eNaz/Xenia-Game-Settings/blob/main/Patches/544307D5%20-%20Ninja%20Gaiden%20II%20(Japan%2C%20TU3).patch.toml)
+[Title Update 3 (Japan)](https://github.com/xenia-canary/game-patches/blob/main/patches/544307D5%20-%20Ninja%20Gaiden%20II%20(Japan%2C%20TU3).patch.toml)
 <br>
 
 # Local/Online Multiplayer 🎮
