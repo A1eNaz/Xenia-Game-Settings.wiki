@@ -21,7 +21,7 @@ No fixes unfortunately.
     d3d12_readback_resolve = true
     (Fixes the gamma and missing character portrait.)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 100
     (stops the lights rendering through the walls)
 
     use_new_decoder = true
