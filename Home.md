@@ -39,6 +39,8 @@
 ## ![](https://cdn2.steamgriddb.com/icon/1613d4862f2a54d215d260b5080a0289/32/48x48.png) [Crackdown 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Crackdown-2)
 ## ![](https://cdn2.steamgriddb.com/icon/ae0aaad8021d829295f1da3514c712c0/32/48x48.png) [Crash Mind over Mutant](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Crash-Mind-over-Mutant)
 ## ![](https://cdn2.steamgriddb.com/icon/f8aee2c37235d0f679aa23371280367e/32/48x48.png) [Dark Messiah of Night and Magic](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dark-Messiah-of-Might-and-Magic)
+## ![](https://cdn2.steamgriddb.com/icon/785f30e3df4b20d95c52555df7e31b8b/32/48x48.png) [Darksiders](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Darksiders)
+## ![](https://cdn2.steamgriddb.com/icon/44efa1a90546c855bbcb1fb4026d4333/32/48x48.png) [Darksiders II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Darksiders-II)
 ## ![](https://cdn2.steamgriddb.com/icon/317d17f10845da500bcf49780b7f35bf/24/48x48.png) [Dark Souls](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dark-Souls)
 ## ![](https://cdn2.steamgriddb.com/icon/d83a3b7c173b00c655629bc5bde5bb9c/32/48x48.png) [Dark Souls 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dark-Souls-2)
 ## ![](https://cdn2.steamgriddb.com/icon/917fac06d4daae681dabfe964ca8c74e/32/48x48.png) [Dead Island](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Island)
