@@ -1,6 +1,6 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/thumb/5ac473a513f5ab85e56d4f4efeb85379.jpg"><br>
 # Description 📄<br>
-**Tekken 6 features bigger stages with more interactivity than its predecessors, including walls or floors that can be broken to reveal new fighting areas. The character customization feature has been enhanced, and certain items have implications in some aspects of the gameplay.**<br>
+**TEKKEN 6 features bigger stages with more interactivity than its predecessors, including walls or floors that can be broken to reveal new fighting areas. The character customization feature has been enhanced, and certain items have implications in some aspects of the gameplay.**<br>
 # Tools 🔧<br>
 ⛔
 
