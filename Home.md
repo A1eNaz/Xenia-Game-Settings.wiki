@@ -68,7 +68,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/ed087a7d6c3ecbd9ee310830ee8de037/32/48x48.png) [Fable II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fable-II)
 ## ![](https://cdn2.steamgriddb.com/icon/7dd9419b1aa8fa048eac9bb1cfd98f68/32/48x48.png) [Far Cry 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Far-Cry-2)
 ## ![](https://cdn2.steamgriddb.com/icon/a0675cdf2f0553632cab932d02188333/32/48x48.png) [Far Cry 3 Blood Dragon](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Far-Cry-3-Blood-Dragon)
-## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/FNC.png) [Fight Night Champion](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fight-Night-Champion)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FNC.png) [Fight Night Champion](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fight-Night-Champion)
 ## ![](https://cdn2.steamgriddb.com/icon/41c831141b8539bbbfc233928f6bf831/32/48x48.png) [FlatOut Ultimate Carnage](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FlatOut-Ultimate-Carnage)
 ## ![](https://cdn2.steamgriddb.com/icon/639c83a3e92c8214eb47a462844527f8/32/48x48.png) [Forza Horizon](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Forza-Horizon)
 ## ![](https://cdn2.steamgriddb.com/icon/e77eab7961158b39176bdf3e75321810/32/48x48.png) [Forza Horizon 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Forza-Horizon-2)
