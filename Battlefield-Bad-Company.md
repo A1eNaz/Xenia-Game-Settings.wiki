@@ -26,3 +26,6 @@ None afaik
 
     d3d12_readback_resolve = true
     (Fixes the textures.)
+
+    protect_zero = false
+    (Stops the game from crashing.)
