@@ -3,7 +3,9 @@
 **You play as a soldier named "Preston Marlow". At the very start, you join up with a squad known as "Bad Company", which is a unit of troubled soldiers who are sent into every battle first to take out what they can, usually left to die.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107F9%20-%20Battlefield%20Bad%20Company.patch.toml)
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107F9%20-%20Battlefield%20Bad%20Company.patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
+[Skip Intro](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Bad%20Company%20Skip%20Intro.zip)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
