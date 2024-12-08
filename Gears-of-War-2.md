@@ -6,6 +6,7 @@
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53082D%20-%20Gears%20of%20War%202.patch.toml)<br>
 [Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D53082D%20-%20Gears%20of%20War%202%20(TU6).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
+[GOW2 Fixes TU6](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/GOW2%20Fixes.zip)<br>
 [FOV Guide (Base Version)](https://youtu.be/giOPQDMfiKI)<br>
 [Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
