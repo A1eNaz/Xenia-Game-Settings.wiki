@@ -20,7 +20,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game audio abruptly breaks.**<br>
-Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.
+Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.<br>
+* **Visual bugs with the Werehog's furs.**<br>
+It's a rendering issue with xenia which means there are no fixes unfortunately.
 
 ### Recommended Settings 🔧
     Play on Title Update 2
