@@ -15,7 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game is dark.**<br>
+Use the `PATCHES`.
 
 ### Recommended Settings 🔧
 
