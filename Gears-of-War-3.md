@@ -6,9 +6,7 @@
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203.patch.toml)<br>
 [Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5308AB%20-%20Gears%20of%20War%203%20(TU6%20Disc%3B%20TU1%20XBL).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
-[Extended FOV (Improved Performance)](https://github.com/A1eNaz/Xenia-Game-Settings/raw/main/Game%20FIles/GoW3%20Extended%20FOV%20(Improved%20Performance).zip)<br>
-[Improved Performance](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/GoW3%20Improved%20Performance.zip)
-<br>
+[GOW3 Fixes](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/GOW3%20Fixes.zip)<br>
 [Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
