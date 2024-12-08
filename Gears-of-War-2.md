@@ -14,9 +14,9 @@
     Split-Screen?             ✅
     Connects Online?          ✅
     Match with Others?        ✅
-    Works on Public Servers?  ❌
+    Works on Public Servers?  🟡 Requires friends.
     Local Servers Only?       ✅
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
 
 # Known issues ⚠️
