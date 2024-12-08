@@ -24,3 +24,7 @@ You need to have an RTX 3070 or higher.
 
     query_occlusion_fake_sample_count = -1
     (stops the lights rendering through the walls)
+
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
