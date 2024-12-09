@@ -13,7 +13,7 @@
     Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
     
-# Known issues 📄
+# Known issues ⚠️
 **Game might crash for some even with the new xma decoder enabled.**
 
 ### Recommended Settings 🔧
