@@ -60,6 +60,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/722122a6b4ba1d6a821792615d953cea/32/48x48.png) [Dragon Ball Raging Blast 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dragon-Ball-Raging-Blast-2)
 ## ![](https://cdn2.steamgriddb.com/icon/15ba4a985b497db630021097082b4ce2/32/48x48.png) [Dragon Ball Z Burst Limit](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dragon-Ball-Z-Burst-Limit)
 ## ![](https://cdn2.steamgriddb.com/icon/88a8871c1d2ca3b035772f10bee42950/32/48x48.png) [DRIVER San Francisco](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DRIVER-San-Francisco)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DSIII.png) [Dungeon Siege III](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dungeon-Siege-III)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/El%20Shaddai.png) [El Shaddai Ascension of the Metatron](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/El-Shaddai-Ascension-of-the-Metatron)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ESCHATOS.png) [ESCHATOS](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/ESCHATOS)
 ## ![](https://cdn2.steamgriddb.com/icon/788304097fce3e5d98c48cb17ebf155c/32/48x48.png) [F1 2010](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/F1-2010)
