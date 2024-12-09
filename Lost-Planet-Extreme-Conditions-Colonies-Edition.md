@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game crashes alot.**<br>
+Extract the game and `copy nativeXenon\ZZPack2` into `cache folder.`
 
 ### Recommended Settings 🔧
     protect_zero = true
