@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Lights bleeding through the walls.**<br>
-no fix known atm. :(
+Use the `PATCHES.`
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
