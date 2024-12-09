@@ -11,7 +11,7 @@ Captain Martin Walker is sent in as a leader of a three man recon team into a po
     Match with Others?        ✅
     Works on Public Servers?  ❌
     Local Servers Only?       ✅ Only in the same household.
-    Systemlink Working?       ⚠️ Servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
