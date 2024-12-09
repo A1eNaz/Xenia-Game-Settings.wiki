@@ -24,3 +24,6 @@ None afaik
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes the game softlocking when Claptrap speaks in the beginning)
+
+    cl = "-NoStartupMovies"
+    (Skips intro)
