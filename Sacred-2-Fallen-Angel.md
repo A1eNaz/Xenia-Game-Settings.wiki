@@ -1,0 +1,24 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/414bec0a996ed32f9183ce8a86c40e0f.png"><br>
+# Description 📄<br>
+**SACRED 2 - Fallen Angel is a vast and deeply playable Action RPG. Embark upon Light and Shadow campaigns in a seamless game world that blends solo and multiplayer gameplay, and is packed full of quests, characters, adventure and deadly combat.**<br>
+# Tools 🔧<br>
+🚫
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik
+
+### Recommended Settings 🔧
+    internal_display_resolution = 16
+    (Displays the game at 1080p.)
+
+    protect_zero = false
+    (Stops the game from crashing.)
