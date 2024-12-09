@@ -109,7 +109,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/a4e24b3bf1c007d022bf1a5ef3565657/32/48x48.png) [Lollipop Chainsaw](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lollipop-Chainsaw)
 ## ![](https://cdn2.steamgriddb.com/icon/060ddfc14bd2e3937814c157fdb33bc4/32/48x48.png) [Lord of the Rings: The Battle for Middle‐earth](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lord-of-the-Rings:-The-Battle-for-Middle%E2%80%90earth)
 ## ![](https://cdn2.steamgriddb.com/icon/5162c8e2f5e54609e7f32ae984efe16a/32/48x48.png) [Lost Odyssey](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Odyssey)
-## ![](https://cdn2.steamgriddb.com/icon/69b86f4ce0394ef6d54f3033081bd3e1/32/48x48.png) [Lost Planet Extreme Conditions Colonies Edition](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Planet-Extreme-Conditions-Colonies-Edition)
+## ![](https://cdn2.steamgriddb.com/icon/69b86f4ce0394ef6d54f3033081bd3e1/32/48x48.png) [Lost Planet](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Planet)
 ## ![](https://cdn2.steamgriddb.com/icon/e2baa26aab68689ff0f2eaa57bec64c3/32/48x48.png) [Lost Planet 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Planet-2)
 ## ![](https://cdn2.steamgriddb.com/icon/cb0d7d065d3aeb0dbe63ff465dd1be1b/32/48x48.png) [Lost Planet 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Lost-Planet-3)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MUA.png) [Marvel Ultimate Alliance](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Marvel-Ultimate-Alliance)
