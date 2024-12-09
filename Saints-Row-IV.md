@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game is very dark.**<br>
-Even with the recommended settings, it's still `not worth playing this game on Xenia.`
+Even with the recommended settings, it's still `not worth playing this game on Xenia for now.`
 
 ### Recommended Settings 🔧
     Play on Title Update 7
