@@ -15,7 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game randomly crashes.**<br>
+* **Game randomly crashes with the new decoder.**<br>
 No fixes i know of unfortunately.<br>
 * **Physics are broken at high FPS.**<br>
 Recommended to cap the game to 60 FPS.<br>
