@@ -13,6 +13,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/d0827043dbbfc18eb8fb662b0bef026c/32/48x48.png) [Banjo‐Kazooie Nuts N' Bolts](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Banjo%E2%80%90Kazooie-Nuts-N'-Bolts)
 ## ![](https://cdn2.steamgriddb.com/icon/ae87df0045b6f8ddfe587a5e35b075ec/32/48x48.png) [Batman Arkham Asylum](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-Asylum)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Batman%20AC.png) [Batman Arkham City](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-City)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Batman%20AO.png) [Batman Arkham Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-Origins)
 ## ![](https://cdn2.steamgriddb.com/icon/24d1a588657038e90477dff2b56a4d8b/32/48x48.png) [Battlefield Bad Company](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Battlefield-Bad-Company)
 ## ![](https://cdn2.steamgriddb.com/icon/17b3c7061788dbe82de5abe9f6fe22b3/32/48x48.png) [Beyond Good & Evil HD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Beyond-Good-&-Evil-HD)
 ## ![](https://cdn2.steamgriddb.com/icon/c6bcb74c53f3b1fbb7cc951f07923003/32/48x48.png) [BioShock 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/BioShock-2)
