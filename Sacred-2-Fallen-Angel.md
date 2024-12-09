@@ -2,7 +2,7 @@
 # Description 📄<br>
 **SACRED 2 - Fallen Angel is a vast and deeply playable Action RPG. Embark upon Light and Shadow campaigns in a seamless game world that blends solo and multiplayer gameplay, and is packed full of quests, characters, adventure and deadly combat.**<br>
 # Tools 🔧<br>
-🚫
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
