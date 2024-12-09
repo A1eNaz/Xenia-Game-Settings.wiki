@@ -25,5 +25,5 @@ None afaik
     scribble_heap = true
     (Fixes the bright bloom)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 0
     (Stops the lights rendering through the walls.)
