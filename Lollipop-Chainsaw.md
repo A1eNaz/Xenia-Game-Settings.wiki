@@ -1,0 +1,22 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/3505ed69f363c091e2bb6b54a8a27d48.png"><br>
+# Description 📄<br>
+**Bursting with sex, blood, and rock 'n’ roll, Lollipop Chainsaw is the 'un-deadly' story of a sweet and killer zombie hunter and her quest to uncover the root of a colossal zombie outbreak. With her wickedly awesome chainsaw in hand, Juliet slices, dices and splits her way through hordes of the undead, but soon realizes the horde is only the opening act to a festival of zombie rock lords determined to kill the chainsaw wielding cheerleader.**<br>
+# Tools 🔧<br>
+⛔
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik.
+
+### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
