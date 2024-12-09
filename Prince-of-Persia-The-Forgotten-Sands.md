@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Trying to climb some walls glitches prince out.**<br>
-Even with the recommended settings, it's still `not worth playing this game on Xenia for now.`
+No fixes unfortunately.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
