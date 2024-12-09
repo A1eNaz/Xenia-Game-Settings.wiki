@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Fixes the decals.)
+    (Fixes the decals for AMD cards.)
 
     framerate_limit = 120
     (Caps the FPS to 60.)
