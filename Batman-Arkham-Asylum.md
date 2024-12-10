@@ -18,6 +18,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
+
     internal_display_resolution = 4
     (Fixes the black tiling.)
 
