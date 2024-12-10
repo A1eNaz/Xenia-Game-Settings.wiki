@@ -3,7 +3,7 @@
 **Players assume the role of Deadpool, a mercenary on a mission to hunt down and capture an evil millionaire. As players traverse enemy strongholds, they use an assortment of melee weapons (swords, sais, giant hammers) and firearms (pistols, machine guns, shotguns) to kill human soldiers and mutant enemies.**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
-[Unlocked FPS and Lens Flare Fix](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Deadpool.zip)
+[Deadpool Fixes](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Deadpool.zip)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
