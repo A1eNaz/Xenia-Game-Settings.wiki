@@ -4,7 +4,9 @@
 # Tools 🔧<br>
 `PATCHES`<br>
 [GOTY Edition](https://github.com/xenia-canary/game-patches/blob/main/patches/57520802%20-%20Batman%20Arkham%20City%20GOTY.patch.toml)<br>
-[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/57520802%20-%20Batman%20Arkham%20City%20(TU6).patch.toml)
+[Title Update 6](https://github.com/xenia-canary/game-patches/blob/main/patches/57520802%20-%20Batman%20Arkham%20City%20(TU6).patch.toml)<br><br>
+`PLUGINS/TOOLS`<br>
+[Arkham City Fixes](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Arkham%20City%20Fixes.zip)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
