@@ -19,7 +19,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
     d3d12_readback_resolve = true
     (Fixes the garbled text)
 
@@ -28,3 +27,6 @@ None afaik
 
     cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
     (Removes motion blur and uncaps the menu FPS)
+
+    cl = "-novid"
+    (Skips intro)
