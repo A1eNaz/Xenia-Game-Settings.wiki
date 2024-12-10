@@ -28,5 +28,5 @@ None afaik
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 0
     (stops the lights rendering through the walls)
