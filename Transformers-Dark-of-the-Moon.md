@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**Game might crash for some even with the new xma decoder enabled.**
+**Game might crash for some even with the new xma decoder enabled, it may also crash when loading a save file.**
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
