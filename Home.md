@@ -118,7 +118,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MUA.png) [Marvel Ultimate Alliance](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Marvel-Ultimate-Alliance)
 ## ![](https://cdn2.steamgriddb.com/icon/e227a50c6ba35a28e0afe9be9727c6fe/32/48x48.png) [Mass Effect](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ME2.jpg) [Mass Effect 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-2)
-## ![](https://cdn2.steamgriddb.com/icon/96a93ba89a5b5c6c226e49b88973f46e/24/48x48.png) [Mass Effect 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-3)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ME3.png) [Mass Effect 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-3)
 ## ![](https://cdn2.steamgriddb.com/icon/a55703897794aad1d95721677a93c826/32/48x48.png) [METAL GEAR RISING REVENGANCE](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/METAL-GEAR-RISING-REVENGANCE)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MGS%20HD.png) [Metal Gear Solid HD Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-HD-Collection)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/MGSV.png) [Metal Gear Solid V](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-V)
