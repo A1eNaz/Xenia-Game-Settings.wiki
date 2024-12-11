@@ -11,6 +11,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AO2%2040.png) [Army of Two The 40th Day](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Army-of-Two-The-40th-Day)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/BBB.png) [Bakugan Battle Brawlers](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Bakugan-Battle-Brawlers)
 ## ![](https://cdn2.steamgriddb.com/icon/d0827043dbbfc18eb8fb662b0bef026c/32/48x48.png) [Banjo‐Kazooie Nuts N' Bolts](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Banjo%E2%80%90Kazooie-Nuts-N'-Bolts)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Banjo-Tooie.png) [Banjo-Tooie](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Banjo%E2%80%90Tooie)
 ## ![](https://cdn2.steamgriddb.com/icon/ae87df0045b6f8ddfe587a5e35b075ec/32/48x48.png) [Batman Arkham Asylum](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-Asylum)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Batman%20AC.png) [Batman Arkham City](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-City)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Batman%20AO.png) [Batman Arkham Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-Origins)
