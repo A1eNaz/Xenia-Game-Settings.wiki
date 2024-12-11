@@ -9,7 +9,7 @@
     Connects Online?          ❌
     Match with Others?        ✅
     Works on Public Servers?  ❌
-    Local Servers Only?       ✅
+    Local Servers Only?       ❌
     Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
