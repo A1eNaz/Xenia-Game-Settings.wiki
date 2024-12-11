@@ -25,5 +25,6 @@ Use the `patches` to fix it.
     render_target_path_d3d12 = "rov"
     (Fixes the 2D decals at the cost of performance)
 
+    use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio)
