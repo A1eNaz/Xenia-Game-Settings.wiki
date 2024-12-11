@@ -21,7 +21,7 @@ None afaik
     d3d12_readback_resolve = true
     (Fixes the garbled text)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 0
     (stops the lights rendering through the walls)
 
     cl = "-novid"
