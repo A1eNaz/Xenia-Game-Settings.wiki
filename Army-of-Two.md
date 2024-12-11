@@ -26,7 +26,7 @@ None afaik.
     internal_display_resolution = 4
     (Fixes the black shading on characters.)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 0
     (Fixes the lights shining through the walls.)
 
     scribble_heap = true
