@@ -21,7 +21,7 @@ Having high FPS breaks them, limiting the game to 60 or 30 FPS fixes it.
     ac6_ground_fix = true
     (Fixes the ground textures being black.)
 
-    framerate_limit = 0
+    framerate_limit = 120
     (Caps the FPS to 60)
 
     vsync = false
