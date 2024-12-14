@@ -4,6 +4,7 @@
 # Tools 🔧<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/584111F7%20-%20Minecraft%20(XBLA%2C%20TU0).patch.toml)<br>
+[Title Update 75](https://github.com/xenia-canary/game-patches/blob/main/patches/584111F7%20-%20Minecraft%20(XBLA%2C%20TU75).patch.toml)<br>
 <br>
 `PLUGINS/TOOLS`<br>
 [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
