@@ -24,3 +24,6 @@ Set `mount_cache to false.`
 ### Recommended Settings 🔧
     mount_cache = false
     (Game will be stuck in a black screen if it's set to true)
+
+    protect_zero = false
+    (Stops the crashing in the menu.)
