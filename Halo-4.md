@@ -24,5 +24,8 @@ None afaik
     query_occlusion_fake_sample_count = -1
     (Stops the lights rendering through the walls)
 
+    disable_context_promotion = true
+    (Stops the game becoming Australian)
+
     d3d12_readback_resolve = true
     (Fixes the darker gamma at the cost of performance)
