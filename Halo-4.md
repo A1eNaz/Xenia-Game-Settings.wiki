@@ -25,7 +25,7 @@ None afaik
     (Stops the lights rendering through the walls)
 
     disable_context_promotion = true
-    (Stops the game becoming Australian)
+    (Stops the game becoming Australian [Upside down models])
 
     d3d12_readback_resolve = true
     (Fixes the darker gamma at the cost of performance)
