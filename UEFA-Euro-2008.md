@@ -1,0 +1,24 @@
+<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/UEFA%20Euro%202008.png"><br>
+# Description 📄<br>
+**Experience the revolution of football gaming. UEFA EURO 2008™ brings you the most believable recreation of football yet seen for videogames blurring the boundaries between the virtual world and real life. Advanced physics and superlative visuals combine to realise the truest expression of the world's greatest sport.**<br>
+# Tools 🔧<br>
+⛔
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik
+
+### Recommended Settings 🔧
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
+
+    d3d12_readback_resolve = true
+    (Fixes the stadiums daytime lighting but at the cost of performance.)
