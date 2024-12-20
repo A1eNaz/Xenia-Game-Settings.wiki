@@ -25,6 +25,5 @@ None afaik
     use_new_decoder = true
     (Fixes missing or broken audio.)
 
-
     clear_memory_page_state = true
     (Fixes warped graphics in game)
