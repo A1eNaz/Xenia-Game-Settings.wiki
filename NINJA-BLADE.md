@@ -18,7 +18,7 @@ None afaik.
 
 ### Recommended Settings 🔧
     d3d12_readback_resolve = true
-    (Fixes the textures.)
+    (Fixes the textures at the cost of performance.)
 
     use_fuzzy_alpha_epsilon = true
     (Fixes the noise in game.)
