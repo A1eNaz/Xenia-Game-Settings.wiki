@@ -15,7 +15,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game Audio abruptly dies after 30 seconds.**<br>
-there are no fixes for this issue unfortunately, this game is known to be `very unstable on xenia` atm.
+try the new decoder, this game is `very unstable on xenia` atm.
 
 ### Recommended Settings 🔧
-    none afaik
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
+
+    gpu = "vulkan"
+    (Use this when the game crashes when using D3D12.)
