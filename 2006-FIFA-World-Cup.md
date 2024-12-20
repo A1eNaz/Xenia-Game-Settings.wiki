@@ -4,8 +4,8 @@
 # Tools 🔧<br>
 ⛔
 
-# Local/Online Multiplayer 🎮
-    Split-Screen?             ✅
+# Multiplayer 🎮
+    Local Play?               ✅
     Connects Online?          ❌
     Match with Others?        ❌
     Works on Public Servers?  ❌
