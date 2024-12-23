@@ -20,8 +20,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 You need to have an RTX 3070 or higher.
 
 ### Recommended Settings 🔧
-    Complete Edition recommended
-
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio.)
