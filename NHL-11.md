@@ -17,6 +17,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    protect_zero = false
+    disassemble_functions = true
+    (Stops the game from crashing.)
+
     framerate_limit = 120
     (Caps the FPS to 60.)
 
