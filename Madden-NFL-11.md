@@ -18,5 +18,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
+    mount_cache = true
+    (Stops the game from crashing.)
+
     disable_context_promotion = true
     (Fixes animations.)
