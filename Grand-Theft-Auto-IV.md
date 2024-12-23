@@ -20,8 +20,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Cap the game to `30FPS` in either `Xenia config` or `RivaTurner`.
 
 ### Recommended Settings 🔧
-    Play on Title Update 8
-
     gpu = "vulkan"
     (Use this when the game crashes when using D3D12, Vegetation becomes blocky tho)
 
