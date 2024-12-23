@@ -29,8 +29,6 @@ Do the `Spare the Rod` mission first then `save and load your game from your pau
 RESET TO DEFAULT SETTINGS IN NVIDIA CONTROL PANEL.
 
 ### Recommended Settings 🔧
-    GOTY Version recommended
-
     framerate_limit = 120
     (Caps the FPS to 60)
 
