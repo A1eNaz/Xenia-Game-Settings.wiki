@@ -17,4 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 **you probably get a better time playing the Definitive Edition instead.**
 
 ### Recommended Settings 🔧
-    none afaik
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
