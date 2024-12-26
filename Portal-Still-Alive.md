@@ -18,12 +18,17 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
     cl = "-dvd -game portal"
     (Boots the game)
 
+    cl = "-dvd -game portal +fps_max 0"
+    (Boots the game and unlocks the FPS)
+
     d3d12_readback_resolve = true
     (Fixes the garbled text)
+
+    render_target_path_d3d12 = "rov"
+    (Fixes the lighting)
 
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
