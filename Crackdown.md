@@ -14,7 +14,6 @@
     Works on Public Servers?  ❌
     Local Servers Only?       ❌
     Systemlink Working?       ✅ no servers required.
-
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
@@ -27,7 +26,7 @@ Use the `patches` to fix it.
     (Fixes missing or broken audio)
 
     d3d12_readback_resolve = true
-    (Fixes the bright bloom)
+    (Fixes the bright bloom at the cost of performance)
 
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button after a few seconds)
