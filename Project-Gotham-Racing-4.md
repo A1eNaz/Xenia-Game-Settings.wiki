@@ -16,10 +16,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game is dark.**<br>
-Use the `PATCHES`.
+`Use the PATCHES` or `set "render_target_path_d3d12" to "rov" which will reduce performance.`
 
 ### Recommended Settings 🔧
-
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    render_target_path_d3d12 = "rov"
+    (Fixes the game from being dark at the cost of performance.)
