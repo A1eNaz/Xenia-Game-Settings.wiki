@@ -11,7 +11,6 @@
     Works on Public Servers?  ❌
     Local Servers Only?       ❌
     Systemlink Working?       ❌
-
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
