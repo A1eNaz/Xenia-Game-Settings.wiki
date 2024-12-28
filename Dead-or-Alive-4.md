@@ -22,7 +22,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 `Pressing F5` works, clear memory doesn't unfortunately.
 
 ### Recommended Settings 🔧
-
     apu_max_queued_frames = 8
     (Fixes audio delay)
 
@@ -34,7 +33,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     (Fixes warped graphics on characters)
 
     protect_zero = false
-    (Stops crashing when booting into the menu on Netplay Build)
+    (Stops the game from crashing)
 
     framerate_limit = 120
     (Mitigates the slow effect while playing Online with a player far away)
