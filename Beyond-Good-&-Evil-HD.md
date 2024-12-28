@@ -25,4 +25,7 @@ None afaik
     (Stops the lights rendering through the walls.)
 
     d3d12_readback_resolve = true
-    (Fixes the textures.)
+    (generates the save thumbnail at the cost of performance and fixes textures supposedly.)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
