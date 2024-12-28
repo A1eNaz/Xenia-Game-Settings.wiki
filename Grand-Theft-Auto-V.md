@@ -26,8 +26,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 cannot be fixed unfortunately but maybe old builds of canary don't crash.
 
 ### Recommended Settings 🔧
-    Play on Title Update 26
-
     d3d12_readback_resolve = true
     (Fixes broken gamma at the cost of terrible performance)
 
