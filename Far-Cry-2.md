@@ -14,13 +14,23 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Bouncing NPC glitch.**<br>
+FPS higher than 90 causes this, it's recommended to play on 60 instead.
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
 
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    framerate_limit = 120
+    (Caps the FPS to 60)
+
+    d3d12_readback_resolve = true
+    (Fixes the bright bloom and generates the save thumbnail at the cost of performance)
 
     scribble_heap = true
     (Fixes the bright bloom)
