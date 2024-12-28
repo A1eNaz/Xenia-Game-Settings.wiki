@@ -21,6 +21,6 @@ None afaik.
     use_new_decoder = true
     (Fixes missing or broken audio.)
 
-    draw_resolution_scale_x = 1
-    draw_resolution_scale_y = 1
+    draw_resolution_scale_x = 2
+    draw_resolution_scale_y = 2
     (Fixes the black shading at the cost of issues with FMVs and minor flickering in game.)
