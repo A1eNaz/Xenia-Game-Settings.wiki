@@ -24,8 +24,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
-    Title Update 6
-
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
