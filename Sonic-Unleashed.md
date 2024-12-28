@@ -25,8 +25,6 @@ Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.<br>
 It's a rendering issue with xenia which means there are no fixes unfortunately.
 
 ### Recommended Settings 🔧
-    Play on Title Update 2
-
     gpu = "vulkan"
     (Stops the crashing for the most part)
 
