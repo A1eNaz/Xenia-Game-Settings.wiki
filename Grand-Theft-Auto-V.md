@@ -27,7 +27,7 @@ cannot be fixed unfortunately but maybe old builds of canary don't crash.
 
 ### Recommended Settings 🔧
     d3d12_readback_resolve = true
-    (Fixes broken gamma at the cost of terrible performance)
+    (Fixes broken gamma and the waves at the cost of terrible performance)
 
     protect_zero = false
     (to access the beta version of Online)
