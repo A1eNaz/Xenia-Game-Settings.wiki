@@ -32,8 +32,5 @@ cannot be fixed unfortunately but maybe old builds of canary don't crash.
     protect_zero = false
     (to access the beta version of Online)
 
-    query_occlusion_fake_sample_count = -1
-    (Fixes sunlight appearing from the floor but breaks the phone camera)
-
-    query_occlusion_fake_sample_count = 1000
-    (Fixes the phone camera but sunlight starts appearing from the floor)
+    query_occlusion_fake_sample_count = 1
+    (Makes the sunlight invisible for the most part.)
