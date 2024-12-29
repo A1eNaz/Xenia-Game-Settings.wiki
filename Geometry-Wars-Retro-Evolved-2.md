@@ -22,7 +22,8 @@ None afaik
     (Stop audio delay)
 
     use_dedicated_xma_thread = false
-    (Fixes audio stuff something like that)
+    use_new_decoder = true
+    (Fixes missing or broken audio)
 
     internal_display_resolution = 16
     (Renders the game at 1080p natively)
