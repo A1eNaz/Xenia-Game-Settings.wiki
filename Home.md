@@ -36,7 +36,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/27f401111d659095fc1de22a7895585f/32/48x48.png) [Call of Duty Modern Warfare 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Modern-Warfare-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MW3.png) [Call of Duty Modern Warfare 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Modern-Warfare-3)
 ## ![](https://cdn2.steamgriddb.com/icon/af09c809cc3464fe2b9e6eba2e5bd872/32/48x48.png) [Call of Juarez Bound in Blood](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Juarez-Bound-in-Blood)
-## ![](https://cdn2.steamgriddb.com/icon/44ff367971a5ab773c59a0bc640baeb6/32/48x48.png) [Castle Crashers](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Castle-Crashers)
+## ![](https://cdn2.steamgriddb.com/icon/dfd7468ac613286cdbb40872c8ef3b06/32/48x48.png) [Castle Crashers](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Castle-Crashers)
 ## ![](https://cdn2.steamgriddb.com/icon/f2434fc79708299558694ed0f21c6d84/32/48x48.png) [Castlevania Harmony of Despair](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Castlevania-Harmony-of-Despair)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/CF%20PKW.png) [CellFactor Psychokinetic Wars](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/CellFactor-Psychokinetic-Wars)
 ## ![](https://cdn2.steamgriddb.com/icon/0784c218a60686b9f6345f44605bfd8c/32/48x48.png) [Condemned Criminal Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Condemned-Criminal-Origins)
