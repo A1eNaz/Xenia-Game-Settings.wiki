@@ -18,8 +18,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 no fixes unfortunately.
 
 ### Recommended Settings 🔧
-    Play on Title Update 3
-
     clear_memory_page_state = true
     (Fixes warped graphics on characters)
     
