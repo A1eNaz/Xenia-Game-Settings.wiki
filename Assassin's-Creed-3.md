@@ -1,0 +1,24 @@
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/5d032420ce52894fa826e0fea5a60ac5.png"><br>
+# Description 📄<br>
+**set during the American Revolution of 1775, a Native American Assassin fights to protect his land and people, sparking the flames of rebellion. Use a variety of new weapons—guns, bows, tomahawks, and hidden blades—while exploring a stunning, historically inspired world powered by the advanced Ubisoft-AnvilNext engine. Experience immersive combat, lifelike animations, and advanced physics in a revolutionary new take on history.**<br>
+# Tools 🔧<br>
+⛔
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+just play it on pc instead.
+
+### Recommended Settings 🔧
+    launch_module = "scimitar_final.xex"
+    (launches the singleplayer.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
