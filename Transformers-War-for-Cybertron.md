@@ -16,7 +16,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game crashes after a while.**<br>
-even with the new decoder, game will crash eitherway on this emulator. :(
+even with the new decoder, game will crash either way on this emulator. :(
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
