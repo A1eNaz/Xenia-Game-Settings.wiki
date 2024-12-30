@@ -22,4 +22,4 @@ None afaik
     (Unlocks FPS)
 
     d3d12_readback_resolve = true
-    (Fixes brightness and water reflections.)
+    (Fixes brightness and water reflections at the cost of performance.)
