@@ -2,7 +2,7 @@
 # Description 📄<br>
 **Kane and Lynch face the consequences of their actions when a simple job gone wrong finds them on a desperate and frantic struggle to escape. Experience their fight to survive through the back streets and rooftops of Shanghai’s gritty underworld. They can trust no one, not even each other as the cracks begin to appear in Lynch’s sanity and Kane’s stability.**<br>
 # Tools 🔧<br>
-🚫
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
@@ -17,7 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Play on Title Update 1
-
     d3d12_readback_resolve = true
     (Fixes the textures.)
