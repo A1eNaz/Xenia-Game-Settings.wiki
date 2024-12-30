@@ -17,6 +17,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    disable_context_promotion = true
+    (Fixes animations.)
+
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
