@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Bright bloom issue.**<br>
 Either turn off post processing with `patches` or turn on `d3d12_readback_resolve`<br>
 * **Audio cuts on some races.**<br>
-no fixes even with new decoder atm, best way to prevent this for now is disabling SFX and car SFX in the settings of the game.
+no fixes with the new decoder yet, best workaround is to disable SFX and car SFX in the game settings.
 
 ### Recommended Settings 🔧
     vsync = false
