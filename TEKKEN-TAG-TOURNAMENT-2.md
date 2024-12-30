@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Game is unstable.**<br>
 don't bother playing this game on xenia atm.
 
-### Recommended Settings 🔧    
+### Recommended Settings 🔧
     draw_resolution_scale_x = 2
     draw_resolution_scale_y = 2
     (Upscales the game to 1440p)
