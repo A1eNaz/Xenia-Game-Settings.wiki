@@ -103,7 +103,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/821277b37d3d6ac1b891520564c66300/32/48x48.png) [Gears of War 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/GoW3.jpg) [Gears of War 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-3)
 ## ![](https://cdn2.steamgriddb.com/icon/8d1f15fe248cf8a3911eedaa5a006a3e/32/48x48.png) [Gears of War Judgment](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Gears-of-War-Judgment)
-## ![](https://cdn2.steamgriddb.com/icon/3f2e2a6fcb760125f0947e81fd404f13/32/48x48.png) [Geometry Wars 3 Dimensions](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-3-Dimensions)
+## ![](https://cdn2.steamgriddb.com/icon/3f2e2a6fcb760125f0947e81fd404f13/32/48x48.png) [Geometry Wars 3 Dimensions Evolved](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-3-Dimensions-Evolved)
 ## ![](https://cdn2.steamgriddb.com/icon/460c9b5698f98c052062fd25e2b2f6de/32/48x48.png) [Geometry Wars Retro Evolved](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-Retro-Evolved)
 ## ![](https://cdn2.steamgriddb.com/icon/9c046ab62352166627485e062de7a9cf/32/48x48.png) [Geometry Wars Retro Evolved 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-Retro-Evolved-2)
 ## ![](https://cdn2.steamgriddb.com/icon/cdb1b8659398b6fc3d538fb524493d5e/32/48x48.png) [Ghost Recon Advanced Warfighter 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ghost-Recon-Advanced-Warfighter-2)
