@@ -2,7 +2,7 @@
 # Description 📄<br>
 **Hack, slash, and smash your way to victory in this newly updated edition of the insanely popular 2D arcade adventure from The Behemoth! Up to four friends can play locally or online and save your princess, defend your kingdom, and crash some castles!**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
