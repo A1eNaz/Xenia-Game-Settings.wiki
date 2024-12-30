@@ -21,8 +21,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Play on Title Update 2
-
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio.)
