@@ -17,11 +17,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Play on Title Update 1
-
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes missing or broken audio.)
+    (Fixes audio related crashes.)
 
     protect_zero = false
     (Stops the game from crashing.)
