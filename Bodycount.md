@@ -17,5 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    query_occlusion_fake_sample_count = -1
-    (Stops the lights rendering through the walls.)
+    query_occlusion_fake_sample_count = 1
+    (Fixes the broken lens flare.)
