@@ -1,0 +1,27 @@
+<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/FIFA%2019.png"><br>
+# Description 📄<br>
+**EA SPORTS™ FIFA 19 Legacy Edition launches on Xbox 360 on September 28, featuring updated kits, clubs, and squads from top leagues. Gameplay will mirror FIFA 17 and FIFA 18 on Xbox 360, with no new significant features. The game will have a refreshed visual identity with new front-end menus.**<br>
+# Tools 🔧<br>
+⛔
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik
+
+### Recommended Settings 🔧
+    disable_context_promotion = true
+    (Fixes animations.)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
+
+    d3d12_readback_resolve = true
+    (Fixes the stadiums daytime lighting but at the cost of performance.)
