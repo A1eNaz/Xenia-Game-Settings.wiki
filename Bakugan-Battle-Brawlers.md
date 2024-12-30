@@ -2,7 +2,7 @@
 # Description 📄<br>
 **This is a strategy game in which players battle evil forces by using special cards and matching on-screen cues. Players enter "Bakugan Battles" by tossing cards onto a grid to release their cards' special powers.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
