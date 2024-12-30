@@ -18,7 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Play on Title Update 1
-
     render_target_path_d3d12 = "rov"
     (Fixes the decals)
