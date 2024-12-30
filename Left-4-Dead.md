@@ -18,8 +18,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Play on Title Update 7
-
     cl = "-dvd"
     (Boots the game)
 
