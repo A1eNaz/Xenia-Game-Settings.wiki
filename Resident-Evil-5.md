@@ -18,4 +18,4 @@ None afaik
 
 ### Recommended Settings 🔧
     d3d12_readback_resolve = true
-    (Fixes brightness.)
+    (Fixes brightness at the cost of performance.)
