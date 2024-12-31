@@ -2,7 +2,7 @@
 # Description 📄<br>
 **The game opens with Spider-Man on a perquisition for Mary Jane Watson. At the same time, the city of New York is beset with symbiotes. After finding Mary Jane with Luke Cage, Spider-Man is attacked by a mysterious figure.**<br>
 # Tools 🔧<br>
-None.
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
