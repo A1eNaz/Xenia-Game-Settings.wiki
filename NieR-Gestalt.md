@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Square Enix presents an action RPG of epic proportions! An apocalyptic tale set 1300 years in the future, where the human race is embroiled in a grand battle for survival against the mysterious "Shades." Prepare your imagination for an exhilarating saga of adventure, mystery, and human drama!**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/535107E8%20-%20Nier.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
