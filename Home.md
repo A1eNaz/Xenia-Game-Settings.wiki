@@ -64,6 +64,8 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DeathSpank.png) [DeathSpank](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DeathSpank)
 ## ![](https://cdn2.steamgriddb.com/icon/7f55ac7af35fb9a841b0b2cb1423d937/32/48x48.png) [Dead or Alive 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-or-Alive-4)
 ## ![](https://cdn2.steamgriddb.com/icon/6403675579f6114559c90de0014cd3d6/32/48x48.png) [Dead Space](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Space)
+## ![](https://cdn2.steamgriddb.com/icon/00edca0eac577434ebe1b76715e828ec/32/48x48.png) [Dead Space 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Space-2)
+## ![](https://cdn2.steamgriddb.com/icon/0820738ec28ccc2b06a82d833d0ba1e8/32/48x48.png) [Dead Space 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Space-3)
 ## ![](https://cdn2.steamgriddb.com/icon/7d4aa7ea224f048a6c9c129be8136554/32/48x48.png) [Dead Rising](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Rising)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/DR2.png) [Dead Rising 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Rising-2)
 ## ![](https://cdn2.steamgriddb.com/icon/2db351ad40df79806c20fc4038ae1f38/32/48x48.png) [DiRT](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DiRT)
