@@ -18,8 +18,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Even with the recommended settings, it's still `not worth playing this game on Xenia for now.`
 
 ### Recommended Settings 🔧
-    Play on Title Update 7
-
     protect_zero = false
     (Stops the game from crashing)
 
