@@ -19,3 +19,9 @@ None afaik
 ### Recommended Settings 🔧
     protect_zero = false
     (Stops the game from crashing)
+
+    d3d12_readback_resolve = true
+    (Fixes the darkness at the cost of performance)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
