@@ -253,7 +253,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/SW%20FU1.png) [Star Wars the Force Unleashed](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Star-Wars-the-Force-Unleashed)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/SW%20FU2.png) [Star Wars The Force Unleashed II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Star-Wars-The-Force-Unleashed-II)
 ## ![](https://cdn2.steamgriddb.com/icon/533cfabd03d46e4e4e22349f6fdbb46e/32/48x48.png) [State of Decay](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/State-of-Decay)
-## ![](https://cdn2.steamgriddb.com/icon/7c0d291483f96b28bcf34828e67b0404/32/48x48.png) [Super Street Fighter II Turbo HD Remix](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Super-Street-Fighter-II-Turbo-HD-Remix)
+## ![](https://cdn2.steamgriddb.com/icon/7c0d291483f96b28bcf34828e67b0404/32/48x48.png) [Super Street Fighter II THD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Super-Street-Fighter-II-THD)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Supremacy%20MMA.png) [Supremacy MMA](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Supremacy-MMA)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TMNT%201989.png) [Teenage Mutant Ninja Turtles 1989](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Teenage-Mutant-Ninja-Turtles-1989)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TMNT%202013.png) [Teenage Mutant Ninja Turtles 2013](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Teenage-Mutant-Ninja-Turtles-2013)
