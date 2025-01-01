@@ -2,7 +2,7 @@
 # Description 📄<br>
 **a new role-playing game set in a world worth saving. Build the character you've always wanted and continuously evolve it to your style of play with the revolutionary Destiny system. Choose your path and battle through a master-crafted universe featuring some of the most intense, responsive, and customizable RPG combat ever.**<br>
 # Tools 🔧<br>
-🚫
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
