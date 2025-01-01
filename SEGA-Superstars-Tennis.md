@@ -14,12 +14,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game audio dies after a while.**<br>
+even with `new_decoder` enabled, the game audio will die after a while. :(
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes missing or broken audio.)
+    (Fixes missing or broken audio for a bit longer.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
