@@ -19,3 +19,6 @@ None afaik.
 ### Recommended Settings 🔧
     d3d12_readback_resolve = true
     (Fixes the textures.)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
