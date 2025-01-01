@@ -19,7 +19,7 @@ None afaik
 
 ### Recommended Settings 🔧
     d3d12_readback_resolve = true
-    (Fixes warped graphics in game)
+    (Fixes the broken text at the cost of performance.)
 
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
