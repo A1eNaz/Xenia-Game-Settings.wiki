@@ -4,6 +4,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
 ## ![](https://cdn2.steamgriddb.com/icon/a5218f5fe0d71d13cc6a092c36a73e08/32/48x48.png) [Alan Wake](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alan-Wake)
+## ![](https://cdn2.steamgriddb.com/icon/a97daea60dc13322d38f80bb7b58b790/32/48x48.png) [Alan Wake's American Nightmare](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alan-Wake's-American-Nightmare)
 ## ![](https://cdn2.steamgriddb.com/icon/cbdf0b0d70ec00ff3d9e02bc628c01a4/32/48x48.png) [Alice Madness Returns](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alice-Madness-Returns)
 ## ![](https://cdn2.steamgriddb.com/icon/a1b29f925bd5e96d2bb4853e5b015115/32/48x48.png) [Alien Isolation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alien-Isolation)
 ## ![](https://cdn2.steamgriddb.com/icon/f8169d1798f912a4f544390d8a53cb92/32/48x48.png) [Aliens Colonial Marines](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Aliens-Colonial-Marines)
