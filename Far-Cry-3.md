@@ -21,5 +21,14 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
+    clear_memory_page_state = true
+    (Fixes the warped graphics.)
+
+    query_occlusion_fake_sample_count = 0
+    (Fixes the sunflare.)
+
+    d3d12_readback_resolve = true
+    (Fixes the graphics at the cost of performance.)
+
     scribble_heap = true
-    (Fixes the bright bloom)
+    (Can be used as an alternative for performance but some of the graphics aren't accurate.)
