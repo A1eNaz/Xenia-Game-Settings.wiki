@@ -30,10 +30,10 @@ FPS higher than 90 causes this, it's recommended to play on 60 instead.
     (Caps the FPS to 60)
 
     d3d12_readback_resolve = true
-    (Fixes the bright bloom and generates the save thumbnail at the cost of performance)
+    (Fixes the graphics and generates the save thumbnail at the cost of performance)
 
     scribble_heap = true
-    (Fixes the bright bloom)
+    (Fixes the graphics but it's slightly darker)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game)
