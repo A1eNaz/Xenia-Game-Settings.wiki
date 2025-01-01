@@ -22,6 +22,9 @@ None afaik
     use_new_decoder = true
     (Fixes missing or broken audio.)
 
+    framerate_limit = 120
+    (Caps the FPS to 60)
+
     internal_display_resolution = 4
     (Fixes the black tiling.)
 
