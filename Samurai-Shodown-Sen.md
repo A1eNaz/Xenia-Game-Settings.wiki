@@ -2,7 +2,7 @@
 # Description 📄<br>
 **The game takes place between the events of Samurai Shodown 64: Warriors Rage and Samurai Shodown: Warriors Rage.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
