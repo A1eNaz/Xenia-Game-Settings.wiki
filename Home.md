@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`304 Games Supported.`**
+### **`306 Games Supported.`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
