@@ -21,3 +21,6 @@ none afaik
 ### Recommended Settings 🔧
     launch_module = "sp.xex"
     (Launches the Single-Player)
+
+    framerate_limit = 120
+    (Caps the FPS to 60)
