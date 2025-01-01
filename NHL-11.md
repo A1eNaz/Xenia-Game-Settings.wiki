@@ -24,6 +24,9 @@ None afaik
     framerate_limit = 120
     (Caps the FPS to 60.)
 
+    disable_context_promotion = true
+    (Fixes animations.)
+
     d3d12_readback_resolve = true
     (Fixes the player uniforms.)
 
