@@ -15,7 +15,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AO2%2040.png) [Army of Two The 40th Day](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Army-of-Two-The-40th-Day)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ACIII.png) [Assassin's Creed III](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-III)
 ## ![](https://cdn2.steamgriddb.com/icon/356bcc58cb5a7e281c205829357512a4/32/48x48.png) [Assassin’s Creed IV Black Flag](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin%E2%80%99s-Creed-IV-Black-Flag)
-## ![](https://cdn2.steamgriddb.com/icon/86cdc69dedab1cd08a93e76e89632a7d/32/48x48.png) [Assassin's Creed Rogue](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-Rogue)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AC%20Rogue.png) [Assassin's Creed Rogue](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-Rogue)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/BBB.png) [Bakugan Battle Brawlers](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Bakugan-Battle-Brawlers)
 ## ![](https://cdn2.steamgriddb.com/icon/9ae4354e97bce5276f18f0bf879fd211/32/48x48.png) [Banjo-Kazooie](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Banjo%E2%80%90Kazooie)
 ## ![](https://cdn2.steamgriddb.com/icon/d0827043dbbfc18eb8fb662b0bef026c/32/48x48.png) [Banjo‐Kazooie Nuts N' Bolts](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Banjo%E2%80%90Kazooie-Nuts-N'-Bolts)
