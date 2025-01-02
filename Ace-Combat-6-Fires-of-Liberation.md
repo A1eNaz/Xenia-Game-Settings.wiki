@@ -6,9 +6,9 @@
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
-    Connects Online?          ❌
-    Match with Others?        ❌
-    Works on Public Servers?  ❌
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  ⚠️ local only.
     Local Servers Only?       ❌
     Systemlink Working?       ❌
 https://github.com/AdrianCassar/xenia-canary/wiki
@@ -18,6 +18,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Having high FPS breaks them, limiting the game to 60 or 30 FPS fixes it.
 
 ### Recommended Settings 🔧
+    use_new_decoder = true
+    use_dedicated_xma_thread = false
+    (Fixes audio stuff for the most part)
+
     ac6_ground_fix = true
     (Fixes the ground textures being black.)
 
@@ -27,7 +31,3 @@ Having high FPS breaks them, limiting the game to 60 or 30 FPS fixes it.
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
-
-    use_new_decoder = true
-    use_dedicated_xma_thread = false
-    (Fixes audio stuff for the most part)
