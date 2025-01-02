@@ -1,6 +1,6 @@
 <img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/GOT.png"><br>
 # Description 📄<br>
-**A next-generation mechanized shooter that retells the story of the One Year War of Gundam lore with detailed next-gen graphics, a wide array of giant mobile suits, and intense multi-player combat. The story of Operation Troy opens with the space colonists' brutal battle for independence from The Earth Federation.**<br>
+**Overturning what was the norm for "Gundam" games until now, a "realistic arena of war" is portrayed from a solider point of view! Utilize humanoid gigantic weapon "Mobile Suits," tanks, military vehicles, etc. and tear through the battlefield! 3 online battle modes are packed in for voice chat capable multi-player combat excitement!**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
 [English Patch](https://github.com/Eight-Mansions/MSGOT/releases)<br>
