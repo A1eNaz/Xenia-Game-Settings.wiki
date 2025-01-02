@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`323 Games Supported.`**
+### **`324 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
@@ -40,7 +40,8 @@
 ## ![](https://cdn2.steamgriddb.com/icon/7a431ea0a3da0e2b394172ca8aa73d8b/32/48x48.png) [Brothers in Arms Hell's Highway](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Brothers-in-Arms-Hell's-Highway)
 ## ![](https://cdn2.steamgriddb.com/icon/ab924a99f9773d54f250fec3b8ef0132/32/48x48.png) [Bulletstorm](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Bulletstorm)
 ## ![](https://cdn2.steamgriddb.com/icon/c034fd0abafb327e741dd9e317af3998/32/48x48.png) [Burnout Revenge](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Burnout-Revenge)
-## ![](https://cdn2.steamgriddb.com/icon/8402c8d4a177b4e6c0913290cc746382.png) [Call of Duty 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-3)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/CoD2.png) [Call of Duty 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-2)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/CoD3.png) [Call of Duty 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-3)
 ## ![](https://cdn2.steamgriddb.com/icon/f843b38155cd45cd93df8b66feaf3492/32/48x48.png) [Call of Duty 4 Modern Warfare](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-4-Modern-Warfare)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/AW.png) [Call of Duty Advanced Warfare](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Advanced-Warfare)
 ## ![](https://cdn2.steamgriddb.com/icon/27f401111d659095fc1de22a7895585f/32/48x48.png) [Call of Duty Modern Warfare 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Call-of-Duty-Modern-Warfare-2)
