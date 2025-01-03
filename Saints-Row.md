@@ -22,8 +22,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Play on Title Update 1
-
     apu_max_queued_frames = 8
     (Stops the audio delay)
 
