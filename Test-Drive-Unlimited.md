@@ -20,3 +20,9 @@ None afaik
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    query_occlusion_fake_sample_count = 700
+    (Fixes the blinding lights)
+
+    d3d12_readback_memexport = true
+    (Fixes the random texture flickering)
