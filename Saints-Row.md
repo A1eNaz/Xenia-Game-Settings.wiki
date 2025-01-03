@@ -29,4 +29,4 @@ None afaik
     (Stops the game from crashing)
 
     d3d12_submit_on_primary_buffer_end = false
-    (Fixes the blocky shadows on a RTX 4090)
+    (Fixes the blocky shadows if you ever get them)
