@@ -29,3 +29,6 @@ Checkpoints may break in the game, `Restarting the chapter` seems to fix it.
 
     protect_zero = false
     (Stops the game from freezing while matchmaking online)
+
+    cl = "-NoStartupMovies"
+    (Skips intro)
