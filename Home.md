@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`335 Games Supported`**
+### **`336 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
@@ -117,6 +117,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/e092aed5316b555a770029849e06a7de.png) [FIFA 13](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-13)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2014.png) [FIFA 14](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-14)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2015.png) [FIFA 15](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-15)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2016.png) [FIFA 16](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FFIA-16)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2017.png) [FIFA 17](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-17)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2019.png) [FIFA 19](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-19)
 ## ![](https://cdn2.steamgriddb.com/icon/374d383550f673cead5c903caca73d6f/32/48x48.png) [FIFA Street 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-Street-3)
