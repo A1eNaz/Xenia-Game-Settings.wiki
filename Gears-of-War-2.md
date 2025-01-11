@@ -27,3 +27,6 @@ Use the `patches` to fix it.
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    cl = "-NoStartupMovies"
+    (Skips intro)
