@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`336 Games Supported`**
+### **`337 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
@@ -97,6 +97,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DSIII.png) [Dungeon Siege III](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dungeon-Siege-III)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DW%20Gundam%202.png) [Dynasty Warriors Gundam 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dynasty-Warriors-Gundam-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DW%20Gundam%203.png) [Dynasty Warriors Gundam 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dynasty-Warriors-Gundam-3)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Oblivion.png) [Elder Scrolls IV Oblivion](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Elder-Scrolls-IV-Oblivion)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/El%20Shaddai.png) [El Shaddai Ascension of the Metatron](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/El-Shaddai-Ascension-of-the-Metatron)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ESCHATOS.png) [ESCHATOS](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/ESCHATOS)
 ## ![](https://cdn2.steamgriddb.com/icon/788304097fce3e5d98c48cb17ebf155c/32/48x48.png) [F1 2010](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/F1-2010)
