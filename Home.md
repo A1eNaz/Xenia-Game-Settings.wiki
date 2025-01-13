@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`342 Games Supported`**
+### **`343 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
@@ -244,6 +244,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/c24de509a2932ca70c2474f44802a76e/32/48x48.png) [Quake 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Quake-2)
 ## ![](https://cdn2.steamgriddb.com/icon/c151e57162f490550b743e688a9abe1e/32/48x48.png) [Rayman Legends](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-Legends)
 ## ![](https://cdn2.steamgriddb.com/icon/6c27f03d7e05fafe06f225bcbeb42d3a/32/48x48.png) [Rayman Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-Origins)
+## ![](https://cdn2.steamgriddb.com/icon/710eec06bc39ec7c6bd28ddf5f3a5668/32/48x48.png) [Real Steel](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/REAL-STEEL)
 ## ![](https://cdn2.steamgriddb.com/icon/60c8179fad5be6d39b73660ca24c8d65/32/48x48.png) [Red Dead Redemption](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Dead-Redemption)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Red%20Johnson.png) [Red Johnson's Chronicles ‐ One Against All](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Johnson's-Chronicles-%E2%80%90-One-Against-All)
 ## ![](https://cdn2.steamgriddb.com/icon/a997e4d2ca4f1b1c8942ed9055fdbc09/32/48x48.png) [Resident Evil 5](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-5)
