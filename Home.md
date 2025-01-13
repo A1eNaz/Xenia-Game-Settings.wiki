@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`337 Games Supported`**
+### **`338 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
@@ -106,6 +106,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/df3d1ee1216eabb1b772f28ffa71fa54/32/48x48.png) [F1 2013](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/F1-2013)
 ## ![](https://cdn2.steamgriddb.com/icon/f1a1f892c13d3a1dfb7d8f42b3d3c5a0/32/48x48.png) [F1 2014](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/F1-2014)
 ## ![](https://cdn2.steamgriddb.com/icon/ed087a7d6c3ecbd9ee310830ee8de037/32/48x48.png) [Fable II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fable-II)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FO3.png) [Fallout 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fallout-3)
 ## ![](https://cdn2.steamgriddb.com/icon/5751693536add9cb4b813590b0fedbf9/32/48x48.png) [Fallout New Vegas](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fallout-New-Vegas)
 ## ![](https://cdn2.steamgriddb.com/icon/7dd9419b1aa8fa048eac9bb1cfd98f68/32/48x48.png) [Far Cry 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Far-Cry-2)
 ## ![](https://cdn2.steamgriddb.com/icon/64329af3e5dc362feda36f2bb623a515/32/48x48.png) [Far Cry 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Far-Cry-3)
