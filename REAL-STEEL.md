@@ -17,5 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    protect_zero = true
+    protect_zero = false
     (Stops the game from crashing.)
