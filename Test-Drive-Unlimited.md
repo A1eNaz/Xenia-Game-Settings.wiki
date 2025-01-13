@@ -21,6 +21,9 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
+    use_new_decoder = false
+    (Required to hear GPS and Police radio.)
+
     query_occlusion_fake_sample_count = 700
     (Fixes the blinding lights)
 
