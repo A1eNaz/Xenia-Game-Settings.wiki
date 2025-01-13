@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`338 Games Supported`**
+### **`342 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.jpg) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
@@ -14,6 +14,10 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AC%20VD.png) [Armored Core Verdict Day](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Armored-Core-Verdict-Day)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AO2.png) [Army of Two](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Army-of-Two)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AO2%2040.png) [Army of Two The 40th Day](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Army-of-Two-The-40th-Day)
+## ![](https://cdn2.steamgriddb.com/icon/bc70edef40878b9646f229c97300bd58/32/48x48.png) [Assassin's Creed](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin%E2%80%99s-Creed)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ACII.png) [Assassin's Creed II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-II)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ACB.png) [Assassin's Creed Brotherhood](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-Brotherhood)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ACR.png) [Assassin's Creed Revelations](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-Revelations)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ACIII.png) [Assassin's Creed III](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-III)
 ## ![](https://cdn2.steamgriddb.com/icon/356bcc58cb5a7e281c205829357512a4/32/48x48.png) [Assassin’s Creed IV Black Flag](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin%E2%80%99s-Creed-IV-Black-Flag)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AC%20Rogue.png) [Assassin's Creed Rogue](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Assassin's-Creed-Rogue)
