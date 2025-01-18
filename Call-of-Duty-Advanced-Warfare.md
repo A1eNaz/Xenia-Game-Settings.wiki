@@ -25,11 +25,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     launch_module = "default_mp.xex"
     (Launches the Multiplayer)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes bloom effects being blown out)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
     
     protect_zero = false
     (Stops the game from crashing)
-    
-    controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
