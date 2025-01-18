@@ -17,5 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes brightness at the cost of performance.)
