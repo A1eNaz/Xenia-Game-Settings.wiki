@@ -20,7 +20,7 @@ None afaik.
     mount_cache = true
     (Stops the game from crashing.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures at the cost of performance.)
 
     disable_context_promotion = true
