@@ -24,7 +24,7 @@ None afaik
     query_occlusion_fake_sample_count = 0
     (Stops the lights rendering through the walls.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (generates the save thumbnail at the cost of performance and fixes textures supposedly.)
 
     controller_hotkeys = true
