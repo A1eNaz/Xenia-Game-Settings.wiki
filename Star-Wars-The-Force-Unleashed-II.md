@@ -20,5 +20,5 @@ None afaik
     scribble_heap = true
     (Makes the game start.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures at the cost of performance.)
