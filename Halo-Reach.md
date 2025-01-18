@@ -26,7 +26,7 @@ Press `F5` to fix it.
     query_occlusion_fake_sample_count = -1
     (Stops the lights rendering through the walls)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the darker gamma at the cost of performance)
 
     controller_hotkeys = true
