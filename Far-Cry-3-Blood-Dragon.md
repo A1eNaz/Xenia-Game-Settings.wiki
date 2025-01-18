@@ -27,7 +27,7 @@ None afaik
     query_occlusion_fake_sample_count = 0
     (Fixes the sunflare.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the graphics at the cost of performance.)
 
     scribble_heap = true
