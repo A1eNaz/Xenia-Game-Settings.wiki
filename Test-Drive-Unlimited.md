@@ -27,5 +27,5 @@ None afaik
     query_occlusion_fake_sample_count = 700
     (Fixes the blinding lights)
 
-    d3d12_readback_memexport = true
+    readback_memexport = true
     (Fixes the random texture flickering)
