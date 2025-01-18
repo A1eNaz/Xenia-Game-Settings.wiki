@@ -25,7 +25,7 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     mount_cache = true
     (Stops the game from crashing when starting a race)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes designs and thumbnails of cars at the cost of performance)
 
     controller_hotkeys = true
