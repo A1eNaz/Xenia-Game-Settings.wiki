@@ -19,14 +19,13 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
     mount_cache = true
     (Stops the game from crashing when starting a race)
 
     query_occlusion_fake_sample_count = -1
     (stops the lights rendering through the walls)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes road texture and thumbnails of cars)
 
     use_new_decoder = true
