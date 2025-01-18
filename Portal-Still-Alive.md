@@ -27,7 +27,7 @@ None afaik
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the garbled text)
 
     render_target_path_d3d12 = "rov"
