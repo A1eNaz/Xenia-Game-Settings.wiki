@@ -24,5 +24,5 @@ None afaik
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the gamma at the cost of performance.)
