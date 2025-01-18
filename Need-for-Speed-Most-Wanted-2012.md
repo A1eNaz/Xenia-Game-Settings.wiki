@@ -17,8 +17,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    d3d12_readback_memexport = true
+    readback_memexport = true
     (Required to go ingame.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures.)
