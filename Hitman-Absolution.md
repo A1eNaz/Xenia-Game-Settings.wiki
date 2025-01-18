@@ -20,7 +20,7 @@ None afaik
     protect_zero = false
     (Stops the game from crashing)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the darkness at the cost of performance)
 
     controller_hotkeys = true
