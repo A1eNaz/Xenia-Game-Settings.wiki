@@ -23,7 +23,7 @@ None afaik
     disable_context_promotion = true
     (Fixes animations.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the player uniforms.)
 
     clear_memory_page_state = true
