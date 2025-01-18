@@ -17,18 +17,17 @@
     Match with Others?        ✅
     Works on Public Servers?  ✅
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 None afaik
 
 ### Recommended Settings 🔧
-
     query_occlusion_fake_sample_count = -1
     (fixes bleeding lights from the wall)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (fixes broken text at the slight cost of performance)
 
     cl = "-dvd -game hl2"
