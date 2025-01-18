@@ -2,7 +2,7 @@
 # Description 📄<br>
 **Obsessed with teaching his victims the value of life, a deranged, sadistic serial killer abducts the morally wayward. Once captured, they must face impossible choices in a horrific game of survival. The victims must fight to win their lives back or die trying...**<br>
 # Tools 🔧<br>
-🚫
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
