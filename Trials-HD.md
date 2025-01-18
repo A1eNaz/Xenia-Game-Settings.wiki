@@ -18,5 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Using 1 thread on modern CPUs loads the menu then all thread affinity can be restored.
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes brightness at the cost of performance.)
