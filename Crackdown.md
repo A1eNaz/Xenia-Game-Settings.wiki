@@ -25,7 +25,7 @@ Use the `patches` to fix it.
     use_new_decoder = true
     (Fixes missing or broken audio)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the bright bloom at the cost of performance)
 
     controller_hotkeys = true
