@@ -18,5 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Fix here: [Github Comment](https://github.com/xenia-canary/game-compatibility/issues/260#issue-2593952569)
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the stadiums daytime lighting but at the cost of performance.)
