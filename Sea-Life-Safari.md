@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Required for photos to render at the cost of performance.)
 
     controller_hotkeys = true
