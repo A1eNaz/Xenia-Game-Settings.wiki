@@ -17,7 +17,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
     mount_cache = true
     (Stops the game from crashing when starting a race)
 
