@@ -37,5 +37,5 @@ Use the `Netplay Build` and set `license_mask to -1.`
     apu_max_queued_frames = 8
     (Stops the audio delay)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures)
