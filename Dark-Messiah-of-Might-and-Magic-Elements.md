@@ -22,7 +22,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the garbled text)
 
     query_occlusion_fake_sample_count = -1
