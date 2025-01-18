@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the garbled text)
 
     query_occlusion_fake_sample_count = 0
