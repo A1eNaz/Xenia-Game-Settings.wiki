@@ -24,5 +24,5 @@ No fixes unfortunately.
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the stadiums daytime lighting but at the cost of performance.)
