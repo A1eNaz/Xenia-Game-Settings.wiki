@@ -24,5 +24,5 @@ None afaik
     use_new_decoder = false
     (Stops the game from freezing on certain races)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes brightness and water reflections at the cost of performance.)
