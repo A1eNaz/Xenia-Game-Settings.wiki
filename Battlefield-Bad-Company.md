@@ -25,7 +25,7 @@ None afaik
     use_new_decoder = true
     (Fixes missing or broken audio)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures.)
 
     protect_zero = false
