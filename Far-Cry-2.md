@@ -29,7 +29,7 @@ FPS higher than 90 causes this, it's recommended to play on 60 instead.
     framerate_limit = 120
     (Caps the FPS to 60)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the graphics and generates the save thumbnail at the cost of performance)
 
     scribble_heap = true
