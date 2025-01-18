@@ -21,7 +21,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures.)
 
     protect_zero = false
