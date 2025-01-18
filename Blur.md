@@ -15,10 +15,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Bright bloom issue.**<br>
-Turn on `d3d12_readback_resolve.`
+Turn on `readback_resolve.`
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the bright bloom at the cost of performance)
 
     framerate_limit = 120
