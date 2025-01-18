@@ -28,6 +28,9 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     d3d12_readback_resolve = true
     (Fixes designs and thumbnails of cars at the cost of performance)
 
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button when the car thumbnails work.)
+
     use_new_decoder = true
     use_dedicated_xma_thread = false
     (Fixes audio stuff)
