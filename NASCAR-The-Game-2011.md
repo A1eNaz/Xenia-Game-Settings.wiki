@@ -20,7 +20,7 @@ None afaik
     gpu_allow_invalid_fetch_constants = true
     (Renders movies and graphics.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Renders the car livery.)
 
     clear_memory_page_state = true
