@@ -24,7 +24,7 @@ Even with the recommended settings, it's still `not worth playing this game on X
     disable_context_promotion = true
     (Fixes animations.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the textures.)
 
     clear_memory_page_state = true
