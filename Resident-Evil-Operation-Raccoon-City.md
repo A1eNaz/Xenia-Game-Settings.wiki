@@ -24,5 +24,5 @@ None afaik.
     query_occlusion_fake_sample_count = -1
     (Fixes the lights shining through the walls.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the missing textures.)
