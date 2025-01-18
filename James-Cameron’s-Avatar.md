@@ -2,7 +2,7 @@
 # Description 📄<br>
 **When conflict erupts on the planet of Pandora between a space-faring consortium and the Na'vi, gamers will find themselves thrust into a fight for the heart of a planet and the fate of a civilization.**<br>
 # Tools 🔧<br>
-None
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
