@@ -23,5 +23,5 @@ None afaik
     disable_context_promotion = true
     (Fixes animations)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the bright bloom at the cost of performance.)
