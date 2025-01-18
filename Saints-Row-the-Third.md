@@ -21,7 +21,7 @@ Even with the recommended settings, it's still `not worth playing this game on X
     protect_zero = false
     (Stops the game from crashing)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     render_target_path_d3d12 = "rov"
     (Helps make the game more brighter)
 
