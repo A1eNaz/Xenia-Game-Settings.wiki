@@ -24,7 +24,7 @@ You need to have an RTX 3070 or higher.
     use_new_decoder = true
     (Fixes missing or broken audio.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the broken vinyls at the cost of performance.)
 
     controller_hotkeys = true
