@@ -20,7 +20,7 @@ None afaik
     break_on_unimplemented_instructions = false
     (Stops the game from crashing.)
 
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the broken text at the cost of performance.)
 
     scribble_heap = true
