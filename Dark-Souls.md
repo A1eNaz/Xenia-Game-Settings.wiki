@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
-    d3d12_readback_resolve = true
+    readback_resolve = true
     (Fixes the gamma and missing character portrait.)
 
     query_occlusion_fake_sample_count = 100
