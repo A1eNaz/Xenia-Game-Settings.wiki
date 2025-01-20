@@ -20,3 +20,6 @@ None afaik
     framerate_limit = 0
     vsync = false
     (Unlocks FPS.)
+
+    readback_resolve = true
+    (Fixes the textures at the cost of performance.)
