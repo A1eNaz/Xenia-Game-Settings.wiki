@@ -26,6 +26,9 @@ Use the `Skip Chapter 12 patch.` (ONLY USE THE PATCH DURING THAT CHAPTER, NOT OU
     use_new_decoder = true
     (Fixes missing or broken audio)
 
+    apu_max_queued_frames = 4
+    (Stops the audio delay.)
+
     protect_zero = false
     (Stops the game from crashing, only for Xenia Master)
 
