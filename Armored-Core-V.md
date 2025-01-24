@@ -22,7 +22,7 @@ None afaik
     (Unlocks FPS.)
 
     readback_resolve = true
-    (Fixes the textures.)
+    (Fixes the textures at the cost of performance.)
 
     protect_zero = false
     (Stops the game from crashing.)
