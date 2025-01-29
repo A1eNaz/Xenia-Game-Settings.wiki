@@ -24,7 +24,7 @@ Having high FPS breaks it, limiting the game to 60 or 30 FPS fixes it.<br>
 * **Game is blinding white at times.**<br>
 Use `draw_resolution_scale_x = 1` & `draw_resolution_scale_y = 1`.<br>
 * **Visual bugs with the Werehog's furs.**<br>
-It's a rendering issue with xenia which means there are no fixes unfortunately.<br>
+It's a rendering issue with NVIDIA which means there are no fixes unfortunately.<br>
 [unless you use a mod to disable or lower the fur for it.]
 
 ### Recommended Settings 🔧
