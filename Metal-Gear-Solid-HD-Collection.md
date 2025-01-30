@@ -28,3 +28,9 @@ None afaik
 
     launch_module = "MGS3.xex"
     (Launches MGS3)
+
+    readback_resolve = true
+    (Required for photos to render at the cost of performance.)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
