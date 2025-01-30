@@ -194,6 +194,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Madden%20NFL%2013.png) [Madden NFL 13](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Madden-NFL-13)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Madden%20NFL%2025.png) [Madden NFL 25](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Madden-NFL-25)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MUA.png) [Marvel Ultimate Alliance](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Marvel-Ultimate-Alliance)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/MvC3.png) [MARVEL VS. CAPCOM 3 Fate of Two Worlds](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/MARVEL-VS.-CAPCOM-3-Fate-of-Two-Worlds)
 ## ![](https://cdn2.steamgriddb.com/icon/e227a50c6ba35a28e0afe9be9727c6fe/32/48x48.png) [Mass Effect](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ME2.jpg) [Mass Effect 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ME3.png) [Mass Effect 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-3)
