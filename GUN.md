@@ -1,4 +1,4 @@
-<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/1accc1c92278a9bc2bbc6a8002026b25.png"><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/53cafaf8e15be5076296a0d6314e5d05.png"><br>
 # Description 📄<br>
 **When life robs Colton White of all that matters, the only thing left he can trust is his GUN. From award-winning developer, Neversoft, and accomplished screenwriter, Randall Jahnson (The Mask of Zorro, The Doors), GUN follows Colton on his quest for discovery as he seeks to exact vengeful justice on those who have wronged him. GUN is a realistic epic action/adventure that lets gamers experience the brutality of the lawless West.**<br>
 # Tools 🔧<br>
