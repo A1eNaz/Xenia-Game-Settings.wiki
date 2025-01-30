@@ -1,6 +1,6 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/23e7645d0d4c3dbb7a297e9120d6fc09.png"><br>
 # Description 📄<br>
-**Experience the Thrill of the Chase for The NASCAR Sprint Cup™ in the most realistic NASCAR® game ever developed. This is NASCAR Revolutionized! Race with up to 16 players via multiplayer bumper-to-bumper, or engage in high-speed split screen action. Get ready to be blown away with never-before-seen crashes and realistic vehicle damage. Jump into the race action with easy auto-tuning or tweak everything from engine and tires to suspension and pit strategy.**<br>
+**Put your reputation on the line with NASCAR® 09. As the sport’s newest prodigy, NASCAR’s 4-time champion Jeff Gordon takes you under his wing and guides you through some of the key aspects of the game. Use his advice to your advantage when racing in an all-new Career mode or the Sprint Driver Challenges to earn reputation and become a NASCAR® champion yourself. Create your racing credential, design a customized car, and get ready to race for premier contracts as you work your way to the top with NASCAR® 09.**<br>
 # Tools 🔧<br>
 ⛔
 
