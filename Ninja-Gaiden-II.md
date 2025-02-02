@@ -19,7 +19,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Chapter 12 crashing.**<br>
-Use the `Skip Chapter 12 patch.` (ONLY USE THE PATCH DURING THAT CHAPTER, NOT OUTSIDE IT.)
+Use the `Skip Chapter 12 patch.` (ONLY USE THE PATCH DURING THAT CHAPTER, NOT OUTSIDE IT.)<br>
+* **Audio breaks even with new decoder.**<br>
+Unfortunately, there are no fixes for this. For some people, it's a gamble whether it works or not.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
