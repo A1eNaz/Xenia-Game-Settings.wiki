@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Blast through hairpin turns at more than 150 mph as beautiful high-definition graphics and scintillating sounds assault your senses. Ridge Racer™ 6 employs the power of next-generation hardware to deliver exhilarating drift-racing gameplay at even more extreme speeds.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4E4D07D3%20-%20Ridge%20Racer%206.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❔
