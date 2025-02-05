@@ -20,3 +20,6 @@ None afaik
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
