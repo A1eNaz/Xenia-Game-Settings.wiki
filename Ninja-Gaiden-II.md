@@ -21,7 +21,15 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Chapter 12 crashing.**<br>
 Use the `Skip Chapter 12 patch.` (ONLY USE THE PATCH DURING THAT CHAPTER, NOT OUTSIDE IT.)<br>
 * **Audio breaks even with new decoder.**<br>
-Unfortunately, there are no fixes for this. For some people, it's a gamble whether it works or not.
+Unfortunately, there are no fixes for this. For some people, it's a gamble whether it works or not.<br>
+* **Resolution scaling causes artifacts.**<br>
+Upscaling your game is never recommended for majority of games.<br>
+**There's a weird fix for this issue.<br>**
+1. Remove the 720 patch.<br>
+2. Go to audio options and press "test volume" for music.<br>
+3. Let the music play for a few seconds and interrupt it by pressing "back."<br>
+4. Exit options and load your save.<br>
+This needs to be done only once per emulator run, but make sure to do it before loading your save.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
