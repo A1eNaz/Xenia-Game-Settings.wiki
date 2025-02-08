@@ -34,3 +34,6 @@ RESET TO DEFAULT SETTINGS IN NVIDIA CONTROL PANEL.
 
     query_occlusion_fake_sample_count = -1
     (Stops the lights rendering through the walls)
+
+    protect_zero = false
+    (Stops the freezing on netplay builds.)
