@@ -27,10 +27,20 @@ cannot be fixed unfortunately but maybe old builds of canary don't crash.
 
 ### Recommended Settings 🔧
     readback_resolve = true
-    (Fixes broken gamma and the waves at the cost of terrible performance)
+    (Fixes water transparency, preview of phone camera and reduce shading in dark areas at the cost of performance)
 
     protect_zero = false
     (to access the beta version of Online)
 
     query_occlusion_fake_sample_count = 1
     (Makes the sunlight invisible for the most part.)
+
+    gpu = vulkan
+    render_target_path_vulkan = "FSI"
+    (Use Vulkan for missions that have broken thermals, this isn't recommended other than those missions.)
+
+    no_discard_stencil_in_transfer_pipelines
+    (Breaks fog but lowers GPU load and improves FPS by about 5-10% if GPU limited, this won't work on AMD GPUs.)
+
+    emit_source_annotations = true
+    (Prevents vertex explosions when using FPS patches for the most part.)
