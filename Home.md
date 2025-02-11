@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`369 Games Supported`**
+### **`374 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2014%20FIFA%20World%20Cup%20Brazil.png) [2014 FIFA World Cup Brazil](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2014-FIFA-World-Cup-Brazil)
@@ -34,6 +34,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Batman%20AO.png) [Batman Arkham Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Batman-Arkham-Origins)
 ## ![](https://cdn2.steamgriddb.com/icon/24d1a588657038e90477dff2b56a4d8b/32/48x48.png) [Battlefield Bad Company](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Battlefield-Bad-Company)
 ## ![](https://cdn2.steamgriddb.com/icon/f5a05c19630b052f3fb3e434a0a175ea/32/48x48.png) [Battlefield Bad Company 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Battlefield-Bad-Company-2)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/BS%20Midway.png) [Battlestations Midway](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Battlestations-Midway)
 ## ![](https://cdn2.steamgriddb.com/icon/17b3c7061788dbe82de5abe9f6fe22b3/32/48x48.png) [Beyond Good & Evil HD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Beyond-Good-&-Evil-HD)
 ## ![](https://cdn2.steamgriddb.com/icon/c6bcb74c53f3b1fbb7cc951f07923003/32/48x48.png) [BioShock 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/BioShock-2)
 ## ![](https://cdn2.steamgriddb.com/icon/92b1e36cb94cefdb60af51fdd432500b/32/48x48.png) [BioShock Infinite](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/BioShock-Infinite)
@@ -137,6 +138,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%20Street.png) [FIFA Street](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-Street)
 ## ![](https://cdn2.steamgriddb.com/icon/374d383550f673cead5c903caca73d6f/32/48x48.png) [FIFA Street 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-Street-3)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FNC.png) [Fight Night Champion](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fight-Night-Champion)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FoTNS.png) [Fist of The North Star](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fist-of-The-North-Star-Ken's-Rage)
 ## ![](https://cdn2.steamgriddb.com/icon/41c831141b8539bbbfc233928f6bf831/32/48x48.png) [FlatOut Ultimate Carnage](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FlatOut-Ultimate-Carnage)
 ## ![](https://cdn2.steamgriddb.com/icon/639c83a3e92c8214eb47a462844527f8/32/48x48.png) [Forza Horizon](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Forza-Horizon)
 ## ![](https://cdn2.steamgriddb.com/icon/e77eab7961158b39176bdf3e75321810/32/48x48.png) [Forza Horizon 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Forza-Horizon-2)
@@ -154,6 +156,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/460c9b5698f98c052062fd25e2b2f6de/32/48x48.png) [Geometry Wars Retro Evolved](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-Retro-Evolved)
 ## ![](https://cdn2.steamgriddb.com/icon/9c046ab62352166627485e062de7a9cf/32/48x48.png) [Geometry Wars Retro Evolved 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-Retro-Evolved-2)
 ## ![](https://cdn2.steamgriddb.com/icon/3f2e2a6fcb760125f0947e81fd404f13/32/48x48.png) [Geometry Wars 3 Dimensions Evolved](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Geometry-Wars-3-Dimensions-Evolved)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Ghostbusters.png) [Ghostbusters](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ghostbusters)
 ## ![](https://cdn2.steamgriddb.com/icon/cdb1b8659398b6fc3d538fb524493d5e/32/48x48.png) [Ghost Recon Advanced Warfighter 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ghost-Recon-Advanced-Warfighter-2)
 ## ![](https://cdn2.steamgriddb.com/icon/f6c15b2d371681ba5250dd75c528842e/32/48x48.png) [Ghost Recon Future Soldier](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ghost-Recon-Future-Soldier)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/007%20Reloaded.png) [Goldeneye 007 Reloaded](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/GoldenEye-007-Reloaded)
@@ -333,6 +336,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/4360d878e132d5e4f3a622d5edae7d34/32/48x48.png) [Thief](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Thief)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/PGA%20Tour%2008.png) [Tiger Woods PGA Tour 08](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tiger-Woods-PGA-Tour-08)
 ## ![](https://cdn2.steamgriddb.com/icon/ec9e89b3df3be4208b925fbae1f2fdc6/32/48x48.png) [Tiger Woods PGA Tour 09](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tiger-Woods-PGA-Tour-09)
+## ![](https://cdn2.steamgriddb.com/icon/f20fd1e8deb34b1bc57a3146f2511eb2/32/48x48.png) [Tom Clancy's Rainbow Six Vegas](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tom-Clancy's-Rainbow-Six-Vegas)
 ## ![](https://cdn2.steamgriddb.com/icon/a992fdba69fe794820cb261f31df434d/32/48x48.png) [Tom Clancy's Rainbow Six Vegas 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tom-Clancy's-Rainbow-Six-Vegas-2)
 ## ![](https://cdn2.steamgriddb.com/icon/acd8e077df586ebda1fd48dbdf72c552/32/48x48.png) [Tomb Raider](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tomb-Raider)
 ## ![](https://cdn2.steamgriddb.com/icon/73ead3de69a5f3dbe5e6010b87e68727/32/48x48.png) [Tomb Raider Anniversary](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tomb-Raider-Anniversary)
@@ -347,6 +351,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/92ce73519d6ef5260d6786d767e5181c/32/48x48.png) [Transformers War for Cybertron](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Transformers-War-for-Cybertron)
 ## ![](https://cdn2.steamgriddb.com/icon/0383bd4aa37e8dd109be3864bc703eda/32/48x48.png) [Trials HD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Trials-HD)
 ## ![](https://cdn2.steamgriddb.com/icon/dc08c39e669ed03db179f83b5df6ef3d/32/48x48.png) [Tropico 5](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tropico-5)
+## ![](https://cdn2.steamgriddb.com/icon/c319b80e19fefc69d451ad9eae7efdb4/32/48x48.png) [Turok](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Turok)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/UEFA%20Euro%202008.png) [UEFA Euro 2008](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/UEFA-Euro-2008)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/UFC%20UD3.png) [UFC Undisputed 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/UFC-Undisputed-3)
 ## ![](https://cdn2.steamgriddb.com/icon/b1bc40d056bad6ec6949d9bb6fee5e84/32/48x48.png) [ULTIMATE MARVEL VS. CAPCOM 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/ULTIMATE-MARVEL-VS.-CAPCOM-3)
