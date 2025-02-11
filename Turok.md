@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Turok is a story-driven first-person shooter where players control Joseph Turok, a former black ops commando in a special forces squad. The team’s mission is to take down war criminal Roland Kane, Turok’s former mentor. After their ship is shot down over a genetically altered planet, Turok must use his skills to survive Kane’s army and dangerous creatures, including dinosaurs and giant insects.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/425607D3%20-%20Turok.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
