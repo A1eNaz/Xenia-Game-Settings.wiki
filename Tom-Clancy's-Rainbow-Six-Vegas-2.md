@@ -18,10 +18,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 no fixes unfortunately
 
 ### Recommended Settings 🔧
-
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
 
     clear_memory_page_state = true
-    (Fixes broken weapon models)
+    (Fixes broken textures.)
