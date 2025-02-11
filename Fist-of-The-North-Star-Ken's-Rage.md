@@ -1,4 +1,4 @@
-<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/FotNS.png"><br>
+<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/FoTNS.png"><br>
 # Description 📄<br>
 **"Fist of the North Star", the standard-bearer for martial arts manga, is reborn in the modern era as an all-new video game.**<br>
 # Tools 🔧<br>
