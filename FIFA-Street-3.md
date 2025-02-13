@@ -19,3 +19,6 @@ None afaik
 ### Recommended Settings 🔧
     internal_display_resolution = 16
     (Displays the game at 1080p.)
+
+    gpu = "vulkan"
+    (Fixes textures on player models but black shading on them.)
