@@ -23,3 +23,6 @@ None afaik
 
     readback_resolve = true
     (Fixes the textures at the cost of performance)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
