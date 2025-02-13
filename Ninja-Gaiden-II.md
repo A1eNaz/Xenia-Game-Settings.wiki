@@ -19,7 +19,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Chapter 12 crashing.**<br>
-Use the `Skip Chapter 12 Crash Workaround patch.` (ONLY USE THE PATCH DURING THAT CHAPTER.)<br>
+Use the `Skip Chapter 12 Crash Workaround patch.`<br>
+**(ONLY USE THE PATCH DURING THAT CHAPTER.)**<br>
 * **Audio breaks even with new decoder.**<br>
 Unfortunately, there are no fixes for this. For some people, it's a gamble whether it works or not.<br>
 * **Resolution scaling causes artifacts in chapter 1 & 3.**<br>
