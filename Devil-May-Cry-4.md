@@ -18,4 +18,4 @@ None afaik
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Fixes the brightness at the cost of performance.)
+    (Fixes the dark brightness of the game but performance could be terrible.)
