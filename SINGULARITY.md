@@ -18,7 +18,7 @@ None afaik.
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Makes the game bright.)
+    (Fixes the dark brightness of the game but performance could be terrible.)
 
     cl = "-nostartupmovies"
     (Skips intro)
