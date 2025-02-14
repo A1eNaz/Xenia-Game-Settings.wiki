@@ -21,4 +21,4 @@ None afaik
     (Displays the game at 1080p.)
 
     gpu = "vulkan"
-    (Fixes textures on player models but black shading on them.)
+    (Fixes textures on player models.)
