@@ -26,4 +26,4 @@ None afaik.
     (Fixes warped graphics in game.)
 
     time_scalar = 4
-    (Stops the game from crashing from timing issues.)
+    (Prevents the game from crashing due to timing issues.)
