@@ -18,4 +18,4 @@ None afaik
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Fixes the decals)
+    (Fixes the brightness.)
