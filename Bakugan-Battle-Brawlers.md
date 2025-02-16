@@ -19,3 +19,6 @@ None afaik.
 ### Recommended Settings 🔧
     use_fuzzy_alpha_epsilon = true
     (Fixes flickering and characters.)
+
+    readback_resolve = true
+    (Fixes the missing character portrait.)
