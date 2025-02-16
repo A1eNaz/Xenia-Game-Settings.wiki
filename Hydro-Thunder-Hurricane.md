@@ -19,3 +19,7 @@ None afaik.
 ### Recommended Settings 🔧
     readback_resolve = true
     (Fixes the bright bloom at the cost of performance.)
+
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
