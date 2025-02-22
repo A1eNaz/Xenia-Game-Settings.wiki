@@ -15,7 +15,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Stuck on loading screen.**<br>
-No fixes i know of unfortunately. (you can try limiting the FPS to 30 and see if it works.)<br>
+No fixes i know of unfortunately.<br>
+**(you can try limiting the FPS to 30 and see if it works.)**<br>
 * **Stuck on loading screen for the Kingpin mission.**<br>
 Limit your FPS to 30.
 
