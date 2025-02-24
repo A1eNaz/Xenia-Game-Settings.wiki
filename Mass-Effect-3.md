@@ -17,9 +17,15 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    framerate_limit = 120
-    (Caps the FPS to 60)
-
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio)
+
+    framerate_limit = 120
+    (Caps the FPS to 60)
+
+    gpu_allow_invalid_fetch_constants = true
+    (Renders FMVs and Shepard's face.)
+
+    render_target_path_d3d12 = "rov"
+    (Fixes missing textures/decals at the cost of performance.)
