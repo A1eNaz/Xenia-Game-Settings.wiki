@@ -5,12 +5,12 @@
 ⛔
 
 # Local/Online Multiplayer 🎮
-    Split-Screen?             ❔
-    Connects Online?          ❌
-    Match with Others?        ❌
-    Works on Public Servers?  ❌
+    Split-Screen?             ✅
+    Connects Online?          ✅
+    Match with Others?        ✅
+    Works on Public Servers?  🟠 tested locally.
     Local Servers Only?       ❌
-    Systemlink Working?       ❌
+    Systemlink Working?       ⚠️ servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
