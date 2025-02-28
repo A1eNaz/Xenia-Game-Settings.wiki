@@ -19,3 +19,7 @@ None afaik
 ### Recommended Settings 🔧
     internal_display_resolution = 16
     (Displays the game at 1080p.)
+
+    gpu = "vulkan"
+    render_target_path_vulkan = "FSI"
+    (Fixes bright player textures, HUD will be broken unless you use FSI which will take performance.)
