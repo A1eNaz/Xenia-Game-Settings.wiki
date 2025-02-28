@@ -25,4 +25,10 @@ None afaik
 
 ### Recommended Settings 🔧
     protect_zero = false
-    (Possibly fixes crashes of some sort)
+    (Possibly fixes crashes of some sort.)
+
+    readback_resolve = true
+    (Fixes gamma.)
+
+    mount_cache = false
+    (Stops the failed boot screen.)
