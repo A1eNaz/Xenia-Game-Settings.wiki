@@ -15,9 +15,19 @@ Captain Martin Walker is sent in as a leader of a three man recon team into a po
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+**Game is very dark.**<br>
+Unless you `use NVIDIA Driver 522.25`, it is not recommended to play this game atm.
 
 ### Recommended Settings 🔧
     framerate_limit = 0
     vsync = false
     (Unlocks FPS.)
+
+    render_target_path_d3d12 = "rov"
+    (Fixes the dark brightness but HORRIBLE shader compilation.)
+
+    query_occlusion_fake_sample_count = 100
+    (Hides the sun occluding.)
+
+    cl = "-nostartupmovies"
+    (Skips intros.)
