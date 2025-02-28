@@ -25,6 +25,9 @@ don't bother playing this game on xenia atm.
     time_scalar = 4
     (Makes the game start.)
 
+    readback_resolve = true
+    (Fixes the black clothing on characters.)
+
     protect_zero = false
     (Stops the game from crashing.)
 
