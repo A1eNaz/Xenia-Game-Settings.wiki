@@ -19,3 +19,7 @@ None afaik
 ### Recommended Settings 🔧
     readback_resolve = true
     (Fixes the textures.)
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
