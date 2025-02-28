@@ -3,7 +3,7 @@
 **Set in modern day Dubai, massive sandstorms have buried the city. As Capt. Martin Walker, you're sent in to find any survivors and learn what happened to the original rescue and evacuation team led by Lt. Colonel John Konrad.
 Captain Martin Walker is sent in as a leader of a three man recon team into a post disaster Dubai. Upon entering the city Walker and his men embark on a sanity breaking odyssey dealing with a local rebellion led by the FBI and a rogue faction of the US military both desperately fighting over what remains of the disaster torn city.**<br>
 # Tools 🔧<br>
-🚫
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
