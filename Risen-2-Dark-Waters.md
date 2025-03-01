@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 **it's not recommended to play this game on Xenia atm.**<br>
-* **Bame has horrible performance.**<br>
+* **Game has horrible performance.**<br>
 No fixes unfortunately.<br>
 
 ### Recommended Settings 🔧
