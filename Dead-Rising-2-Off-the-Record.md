@@ -14,9 +14,9 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**Cutscenes get stuck eventually and begin to loop.**<br>
+* **Cutscenes get stuck eventually and begin to loop.**<br>
 Decoder could help but not with longer cutscenes, no fixes atm.<br>
-**Game says it saved, but files don’t appear.**<br>
+* **Game says it saved, but files don’t appear.**<br>
 No fixes atm.
 
 ### Recommended Settings 🔧
