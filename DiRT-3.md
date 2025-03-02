@@ -21,5 +21,8 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
+    clear_memory_page_state = true
+    (Fixes warped graphics ingame.)
+
     protect_zero = false
     (Stops the game from crashing.)
