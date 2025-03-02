@@ -19,7 +19,7 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Uncaps the FPS to 100.)
 
     query_occlusion_fake_sample_count = -1
     (Fixes the lights shining through the walls.)
