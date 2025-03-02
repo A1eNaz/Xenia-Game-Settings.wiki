@@ -2,7 +2,7 @@
 # Description 📄<br>
 **As fearless adventurer Lara Croft explore exotic locations around the world, each designed with an incredible attention to detail resulting in breathtaking high-definition visual fidelity that creates a truly believable world and delivers a new level of challenge and choice.**<br>
 # Tools 🔧<br>
-🚫
+⛔
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Fixes the textures, might be an AMD issue.)
+    (Fixes the broken textures.)
 
     protect_zero = false
     (Stops the game from crashing.)
