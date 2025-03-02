@@ -25,3 +25,6 @@ It's `not worth playing this game on Xenia for now.`
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes music not playing in the background.)
+
+    readback_resolve = true
+    (fixes the broken lighting, yet to confirm.)
