@@ -19,4 +19,8 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Delays cutscenes from getting stuck.)
