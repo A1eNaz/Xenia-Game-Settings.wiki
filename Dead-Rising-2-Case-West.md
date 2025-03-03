@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Cutscenes get stuck eventually and begin to loop.**<br>
+Decoder could help but not with longer cutscenes, no fixes atm.
 
 ### Recommended Settings 🔧
     vsync = false
@@ -23,4 +24,4 @@ None afaik
 
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Delays cutscenes from getting stuck.)
+    (Delays cutscenes from getting stuck but not entirely.)
