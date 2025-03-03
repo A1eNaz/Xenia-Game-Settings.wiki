@@ -19,3 +19,6 @@ None afaik.
 ### Recommended Settings 🔧
     readback_resolve = true
     (Fixes the broken HUD.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
