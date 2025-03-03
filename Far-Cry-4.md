@@ -32,3 +32,6 @@ None afaik
 
     scribble_heap = true
     (Can be used as an alternative for performance but some of the graphics aren't accurate.)
+
+    cl = "-skipintro"
+    (Skips intro.)
