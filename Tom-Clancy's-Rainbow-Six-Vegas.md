@@ -26,5 +26,8 @@ It's `not worth playing this game on Xenia for now.`
     use_new_decoder = true
     (Fixes music not playing in the background.)
 
+    clear_memory_page_state = true
+    (fixes warped graphics ingame.)
+
     readback_resolve = true
     (fixes the broken lighting, yet to confirm.)
