@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Fight through Mordor and uncover the truth of the spirit that compels you, discover the origins of the Rings of Power, build your legend and ultimately confront the evil of Sauron in this new chronicle of Middle-earth.**<br>
 # Tools 🔧<br>
-⛔
+`PLUGINS/TOOLS`<br>
+[60 FPS](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Shadow%20of%20Mordor%2060%20FPS.zip)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
