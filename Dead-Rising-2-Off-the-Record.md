@@ -26,4 +26,4 @@ No fixes atm.
 
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Delays cutscenes from getting stuck.)
+    (Delays cutscenes from getting stuck but not entirely.)
