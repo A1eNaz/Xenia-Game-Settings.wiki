@@ -19,4 +19,7 @@ None afaik
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes softlocking)
+    (Fixes softlocking.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
