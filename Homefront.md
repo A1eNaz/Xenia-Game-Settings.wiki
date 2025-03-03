@@ -1,0 +1,21 @@
+<img align="right" width="267" height="400" src="https://cdn.cloudflare.steamstatic.com/steam/apps/55100/library_600x900_2x.jpg?t=1562076864"><br>
+# Description 📄<br>
+**2027. America has fallen to a savage military occupation. Join the Resistance and fight for freedom in this gripping, cinematic first person shooter.**<br>
+# Tools 🔧<br>
+⛔
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ❌
+    Connects Online?          ❌
+    Match with Others?        ✅
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ✅
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+None afaik.
+
+### Recommended Settings 🔧
+    framerate_limit = 120
+    (Caps the FPS to 60.)
