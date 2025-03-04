@@ -20,6 +20,10 @@ None afaik
     render_target_path_d3d12 = "rov"
     (Fixes the broken textures.)
 
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Stops audio from looping.)
+
     protect_zero = false
     (Stops the game from crashing.)
 
