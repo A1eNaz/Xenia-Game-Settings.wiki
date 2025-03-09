@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`448 Games Supported`**
+### **`451 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2014%20FIFA%20World%20Cup%20Brazil.png) [2014 FIFA World Cup Brazil](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2014-FIFA-World-Cup-Brazil)
@@ -210,6 +210,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/007%20Blood%20Stone.png) [James Bond 007 Blood Stone](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/James-Bond-007-Blood-Stone)
 ## ![](https://cdn2.steamgriddb.com/icon/cd7a3678e92f33f1affad511486f68da/32/48x48.png) [James Cameron's Avatar](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/James-Cameron%E2%80%99s-Avatar)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Jetpac.png) [Jetpac Refuelled](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Jetpac-Refuelled)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Jumper.png) [Jumper Griffin's Story](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Jumper-Griffin's-Story)
 ## ![](https://cdn2.steamgriddb.com/icon/119653373afcc8c8f089832cb7eeb57e/32/48x48.png) [Just Cause](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Just-Cause)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Kameo.png) [Kameo Elements of Power](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Kameo-Elements-of-Power)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/K%26L.png) [Kane & Lynch Dead Men](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Kane-&-Lynch-Dead-Men)
@@ -241,6 +242,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ME2.jpg) [Mass Effect 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ME3.png) [Mass Effect 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mass-Effect-3)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Max%20TCoB.png) [Max The Curse of Brotherhood](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Max-The-Curse-of-Brotherhood)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/MoH%202010.png) [Medal of Honor](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Medal-of-Honor)
 ## ![](https://cdn2.steamgriddb.com/icon/a55703897794aad1d95721677a93c826/32/48x48.png) [METAL GEAR RISING REVENGANCE](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/METAL-GEAR-RISING-REVENGANCE)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Pics/Icons/MGS%20HD.png) [Metal Gear Solid HD Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-HD-Collection)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/MGSV.png) [Metal Gear Solid V](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Metal-Gear-Solid-V)
@@ -276,6 +278,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/MW2005.jpg) [Need For Speed Most Wanted 2005](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-For-Speed-Most-Wanted-2005)
 ## ![](https://cdn2.steamgriddb.com/icon/225e499f257f0f6909c7a81fa7594fec/32/48x48.png) [Need For Speed Most Wanted 2012](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-For-Speed-Most-Wanted-2012)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/NFS%20ProStreet.png) [Need For Speed ProStreet](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-For-Speed-ProStreet)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/NFS%20Undercover.png) [Need For Speed Undercover](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Need-For-Speed-Undercover)
 ## ![](https://cdn2.steamgriddb.com/icon/5ec8b136da1b014682313777cb7a82ee/32/48x48.png) [NeverDead](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/NeverDead)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/NHL%2008.png) [NHL 08](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/NHL-08)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/NHL%2009.png) [NHL 09](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/NHL-09)
