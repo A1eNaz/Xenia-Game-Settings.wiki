@@ -1,6 +1,6 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/5b930f83e29136645ed00d965fd28219.png"><br>
 # Description 📄<br>
-**In the game, players take part in illegal street races across Most Wanted's setting, utilizing a variety of licensed real-world cars that can be upgraded and customized with new parts while contending with the involvement of the police in their efforts to impede the player.**<br>
+**You never thought it would turn out like this: an all-out chase where you're the hunted - and the hunter! Get behind the wheel and risk everything to infiltrate a ruthless international crime syndicate. It will take all of your experience - and every ounce of skill - to outrun the law, take down the enemy and unlock the truth that puts an end to this chase once and for all.**<br>
 # Tools 🔧<br>
 ⛔
 
