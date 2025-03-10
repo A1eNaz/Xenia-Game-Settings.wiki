@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Operating under the National Command Authority, a select group of warriors, known as Tier 1 Operators, are chosen for missions that cannot fail. With only a few hundred in number, they are experts in precision warfare, above even the most elite Special Operations Forces. The new Medal of Honor™ is developed with these Operators, placing players in their boots to fight a new enemy in the harsh conditions of present-day Afghanistan.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454108F7%20-%20Medal%20of%20Honor.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
