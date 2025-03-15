@@ -25,3 +25,6 @@ None afaik
 
     framerate_limit = 120
     (Caps the FPS to 60.)
+
+    query_occlusion_fake_sample_count = 1
+    (Makes lens flares nearly invisible.)
