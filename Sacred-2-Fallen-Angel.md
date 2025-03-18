@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game doesn't launch.**<br>
+Launching it on Netplay Builds works fine.
 
 ### Recommended Settings 🔧
     internal_display_resolution = 16
