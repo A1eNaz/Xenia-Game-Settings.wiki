@@ -23,7 +23,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game crashes randomly during missions.**<br>
-cannot be fixed unfortunately but maybe old builds of canary don't crash.
+cannot be fixed unfortunately but maybe old builds of canary don't crash.<br>
+* **Game keeps crashing at prologue.**<br>
+have a `TU installed.`
 
 ### Recommended Settings 🔧
     readback_resolve = true
