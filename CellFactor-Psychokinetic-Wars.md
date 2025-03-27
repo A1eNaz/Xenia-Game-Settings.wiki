@@ -2,7 +2,8 @@
 # Description 📄<br>
 **CellFactor: Psychokinetic Wars is a science fiction first-person shooter. The player can choose between three classes, each with their own strengths and weaknesses. The Guardian is specialized in guns only and the Bishop is specialized in using telekinetic superpowers, while the Black-op is balanced in both.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/58410921%20-%20CellFactor%20PW.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
@@ -10,11 +11,12 @@
     Match with Others?        ✅
     Works on Public Servers?  ❌
     Local Servers Only?       ✅
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided.
 
 ### Recommended Settings 🔧
     framerate_limit = 0
