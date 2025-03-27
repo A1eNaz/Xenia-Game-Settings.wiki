@@ -16,7 +16,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Black Shading issues.**<br>
-Use the `PATCHES` provided.
+Use the `PATCHES` provided.<br>
+* **UI/Menus too fast.**<br>
+Having Unlocked FPS causes this issue.
 
 ### Recommended Settings 🔧
     vsync = false
