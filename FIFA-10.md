@@ -18,6 +18,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
+
     disable_context_promotion = true
     (Fixes animations.)
 
