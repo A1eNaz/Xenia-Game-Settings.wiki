@@ -15,7 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Black Shading issue.**<br>
+ Use the `PATCHES` provided.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
