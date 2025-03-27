@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`451 Games Supported`**
+### **`454 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2014%20FIFA%20World%20Cup%20Brazil.png) [2014 FIFA World Cup Brazil](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2014-FIFA-World-Cup-Brazil)
