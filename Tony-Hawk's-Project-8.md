@@ -21,4 +21,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes missing or broken audio.)
+    (Prevents the game from softlocking.)
