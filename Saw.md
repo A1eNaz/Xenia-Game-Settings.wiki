@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Obsessed with teaching his victims the value of life, a deranged, sadistic serial killer abducts the morally wayward. Once captured, they must face impossible choices in a horrific game of survival. The victims must fight to win their lives back or die trying...**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4B4E0802%20-%20Saw.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
@@ -14,7 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-none afaik
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
