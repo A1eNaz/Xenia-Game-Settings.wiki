@@ -2,7 +2,9 @@
 # Description 📄<br>
 **At speeds of more than 500mph, gravity-defying machines blast through harsh environments with little room for error. Using unique weapons never seen before, racers battle to stay alive in the most intense racing competition ever experienced. Fatal Inertia delivers a glimpse into the future of racing.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4B4F07D7%20-%20Fatal%20Inertia.patch.toml)<br>
+[Title Update 1](https://github.com/xenia-canary/game-patches/blob/main/patches/4B4F07D7%20-%20Fatal%20Inertia%20(TU1).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❔
@@ -14,7 +16,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Black Shading issue.**<br>
+ Use the `PATCHES` provided.
 
 ### Recommended Settings 🔧
     disassemble_functions = true
