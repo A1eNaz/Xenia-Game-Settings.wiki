@@ -17,6 +17,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
+
     internal_display_resolution = 16
     (Displays the game at 1080p.)
 
