@@ -17,16 +17,13 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    framerate_limit = 120
-    (Caps the FPS to 60)
-
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
 
     internal_display_resolution = 4
     (Fixes the black shading on characters.)
 
-    query_occlusion_fake_sample_count = 0
+    query_occlusion_fake_sample_count = 1
     (Fixes the lights shining through the walls.)
 
     scribble_heap = true
