@@ -14,12 +14,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-none afaik.
+* **menus and HUD speed tied to FPS.**<br>
+Either use RivaTuner to cap the FPS or play it on default FPS.
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_fake_sample_count = 0
     (Fixes the lighting.)
