@@ -20,3 +20,6 @@ None afaik
 ### Recommended Settings 🔧
     readback_resolve = true
     (Fixes the textures.)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics ingame.)
