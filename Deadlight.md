@@ -2,7 +2,9 @@
 # Description 📄<br>
 **The world has ended. There is no hope. No new beginning. Only the survivors. DEADLIGHT follows the journey of Randall Wayne, a man searching for his family across Seattle during the aftermath of a 1980s event that has decimated life on earth. This visually stunning Cinematic Survival Platformer will challenge you to run, jump, climb, and struggle for your life as you look for answers and the ones you love.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/58410B8D%20-%20Deadlight.patch.toml)<br>
+[Title Update 2](https://github.com/xenia-canary/game-patches/blob/main/patches/58410B8D%20-%20Deadlight%20(TU1).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
@@ -14,9 +16,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
 
 # Known issues ⚠️
-* **broken depth of field.**<br>
-* **lens flare from helicopter light is not occluded.**<br>
-no fixes atm.
+* **broken depth of field and lens flare from helicopter light is not occluded.**<br>
+no fixes atm.<br>
+* **Black Shading issue.**<br>
+Use the `PATCHES` provided.
 
 ### Recommended Settings 🔧
     vsync = false
