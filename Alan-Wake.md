@@ -20,6 +20,12 @@ None afaik
     readback_resolve = true
     (Fixes the textures.)
 
+    render_target_path_d3d12 = "rov"
+    (Fixes blurriness when aiming/dodging.)
+
+    query_occlusion_fake_sample_count = 1
+    (Makes lens flares nearly invisible.)
+
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio.)
