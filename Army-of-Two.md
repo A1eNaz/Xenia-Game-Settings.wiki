@@ -31,5 +31,5 @@ Use the `PATCHES` provided.
     query_occlusion_fake_sample_count = 1
     (Fixes the lights shining through the walls.)
 
-    scribble_heap = true
-    (Fixes the bright bloom.)
+    readback_resolve = true
+    (Fixes the bright bloom at the cost of performance.)
