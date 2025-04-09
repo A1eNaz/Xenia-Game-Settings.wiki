@@ -25,9 +25,6 @@ Use the `PATCHES` provided.
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
 
-    internal_display_resolution = 4
-    (Fixes the black shading on characters.)
-
     query_occlusion_fake_sample_count = 1
     (Fixes the lights shining through the walls.)
 
