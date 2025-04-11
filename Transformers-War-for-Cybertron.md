@@ -3,7 +3,8 @@
 **Join the Autobots and the Decepticons in the ultimate War for Cybertron. Play two completely unique campaigns solo or co-op with friends as well as take the fight online for intense multiplayer battles.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4156084C%20-%20Transformers%20War%20for%20Cybertron.patch.toml)
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4156084C%20-%20Transformers%20War%20for%20Cybertron.patch.toml)<br>
+[Title Update 1](https://github.com/xenia-canary/game-patches/blob/main/patches/4156084C%20-%20Transformers%20War%20for%20Cybertron%20(TU1).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
