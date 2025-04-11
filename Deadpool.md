@@ -2,6 +2,8 @@
 # Description 📄<br>
 **Players assume the role of Deadpool, a mercenary on a mission to hunt down and capture an evil millionaire. As players traverse enemy strongholds, they use an assortment of melee weapons (swords, sais, giant hammers) and firearms (pistols, machine guns, shotguns) to kill human soldiers and mutant enemies.**<br>
 # Tools 🔧<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/415608EC%20-%20Deadpool.patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Deadpool Fixes](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Deadpool%20Fixes.zip)
 
