@@ -2,7 +2,10 @@
 # Description 📄<br>
 **TRANSFORMERS: Fall of Cybertron transports you to the final days of the planet Cybertron where you will experience the darkest hours of the apocalyptic war between the Autobots and Decepticons. Embark on an adrenaline-fueled journey through a wide range of missions and massive environments designed around each character's unique abilities.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4156089C%20-%20Transformers%20Fall%20of%20Cybertron.patch.toml)<br>
+[Title Update 1](https://github.com/xenia-canary/game-patches/blob/main/patches/4156089C%20-%20Transformers%20Fall%20of%20Cybertron%20(TU1).patch.toml)<br>
+[Title Update 2](https://github.com/xenia-canary/game-patches/blob/main/patches/4156089C%20-%20Transformers%20Fall%20of%20Cybertron%20(TU2).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
