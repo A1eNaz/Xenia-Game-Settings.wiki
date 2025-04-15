@@ -21,7 +21,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Audio breaks even with new decoder.**<br>
 Unfortunately, there are no fixes for this. For some people, it's a gamble whether it works or not.<br>
 * **Resolution scaling causes artifacts in chapter 1 & 3.**<br>
-Upscaling your game is never recommended for majority of games.<br>
+Upscaling on xenia is never recommended for majority of games.<br>
 **There's a weird fix for this issue.<br>**
 1. Remove or disable the 720 patch.<br>
 2. Go to audio options and press "test volume" for music.<br>
