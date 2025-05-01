@@ -19,5 +19,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    scribble_heap = true
-    (Fixes something? not sure what it does.)
+    readback_resolve = true
+    (Fixes the textures at the cost of performance.)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button once everything loaded properly.)
