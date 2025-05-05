@@ -20,7 +20,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Characters have odd black shading on them.**<br>
+* **Black Shading issue.**<br>
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
