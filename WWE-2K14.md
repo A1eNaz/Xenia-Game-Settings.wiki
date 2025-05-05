@@ -14,9 +14,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
+* **Wrestlers are invisible during certain parts.**<br>
+could be an issue with vulkan afaik.<br>
 * **Game has corrupt text.**<br>
 `clear_memory_page_state = true` doesn't fix this issue, you have to keep `pressing F5` everytime.
 
 ### Recommended Settings 🔧
+    gpu = "vulkan"
     ignore_offset_for_ranged_allocations = true
-    (Stops the game from crashing.)
+    (Prevents the game from crashing.)
+
+    gpu_allow_invalid_fetch_constants = true
+    (Fixes transparency effects.)
