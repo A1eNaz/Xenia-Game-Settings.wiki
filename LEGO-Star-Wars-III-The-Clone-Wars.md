@@ -3,6 +3,8 @@
 **Laugh your way through an all-new story that takes you through 16 different systems and experience brand new features like massive ground battles, boss fights, and multi-layered space combat.<br><br>
 Expanded Force abilities, brand new weapons, characters, environments, and over 20 story-based missions make this the most action-packed LEGO game to date!**<br>
 # Tools 🔧<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4C4107F3%20-%20LEGO%20Star%20Wars%20III%20The%20Clone%20Wars.patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Bypass Cutscene Freezing](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/LEGO%20Star%20Wars%20III%20Cutscene%20Fix.zip)
 
