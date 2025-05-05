@@ -4,10 +4,10 @@
 Expanded Force abilities, brand new weapons, characters, environments, and over 20 story-based missions make this the most action-packed LEGO game to date!**<br>
 # Tools 🔧<br>
 `PLUGINS/TOOLS`<br>
-[Bypass Cutscene Freezing](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/LEGO%20Star%20Wars%20III%20Cutscene%20fix.zip)
+[Bypass Cutscene Freezing](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/LEGO%20Star%20Wars%20III%20Cutscene%20Fix.zip)
 
 # Local/Online Multiplayer 🎮
-    Split-Screen?             ❌
+    Split-Screen?             ✅
     Connects Online?          ❌
     Match with Others?        ❌
     Works on Public Servers?  ❌
