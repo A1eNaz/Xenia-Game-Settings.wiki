@@ -21,7 +21,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Black Shading issue.**<br>
-Use the `patches` to fix it.
+Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
     vsync = false
