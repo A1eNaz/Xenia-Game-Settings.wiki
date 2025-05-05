@@ -6,7 +6,7 @@
 [Bypass Cutscene Freezing](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/LEGO%20Harry%20Potter%20Years%205-7%20Cutscene%20Fix.zip)
 
 # Local/Online Multiplayer 🎮
-    Split-Screen?             ❌
+    Split-Screen?             ✅
     Connects Online?          ❌
     Match with Others?        ❌
     Works on Public Servers?  ❌
