@@ -2,7 +2,9 @@
 # Description 📄<br>
 **Step into the boots of Grayson Hunt after a crash landing on an abandoned resort planet forces him to make a hard choice: survival or revenge. An exiled member of the elite assassin group Dead Echo, Grayson’s blind desire for vengeance finds his crew stranded on Stygia where he can finally confront the commander behind his betrayal—or get his team off the planet alive.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454108EF%20-%20Bulletstorm.patch.toml)<br>
+[Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/454108EF%20-%20Bulletstorm%20(TU3).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
