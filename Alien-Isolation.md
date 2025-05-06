@@ -2,7 +2,9 @@
 # Description 📄<br>
 **Fifteen years after the events of Alien, Ellen Ripley’s daughter, Amanda enters a desperate battle for survival, on a mission to unravel the truth behind her mother's disappearance.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5345085E%20-%20Alien%20Isolation.patch.toml)<br>
+[Title Update 2](https://github.com/xenia-canary/game-patches/blob/main/patches/5345085E%20-%20Alien%20Isolation%20(TU2).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
