@@ -3,7 +3,9 @@
 **As Commander Shepard, you lead an elite squad on a heroic, action-packed adventure throughout the galaxy. Discover the imminent danger from an ancient threat and battle the traitorous Saren and his deadly army to save civilization. The fate of all life depends on your actions!**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307E8%20-%20Mass%20Effect.patch.toml)
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307E8%20-%20Mass%20Effect.patch.toml)<br>
+[Base Version (Japan)](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307E8%20-%20Mass%20Effect%20(Japan).patch.toml)<br>
+[USA Rev 1](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5307E8%20-%20Mass%20Effect%20(USA%20Rev%201).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
