@@ -2,6 +2,9 @@
 # Description 📄<br>
 **What twists the mind of an ordinary human into a serial killer? Assigned to the Serial Crimes Unit, Agent Ethan Thomas must answer this question, and bring the worst of society to justice. His solve rate is the best in the bureau... perhaps too good.**<br>
 # Tools 🔧<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/534507D2%20-%20Condemned.patch.toml)<br>
+
 `PLUGINS/TOOLS`<br>
 [Unlocked FPS + Extended FOV](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/main/Game%20FIles/Condemned%20FPS%20%2B%20FOV.zip)
 
