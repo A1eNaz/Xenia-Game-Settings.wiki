@@ -2,7 +2,9 @@
 # Description 📄<br>
 **With its addictive action, frantic first-person shooter combat, massive arsenal of weaponry, RPG elements and four-player co-op, Borderlands is a breakthrough experience that challenges all the conventions of modern shooters. Borderlands places you in the role of a mercenary on the lawless and desolate planet of Pandora, hell-bent on finding a legendary stockpile of powerful alien technology known as The Vault.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/545407E7%20-%20Borderlands.patch.toml)<br>
+[Title Update 5](https://github.com/xenia-canary/game-patches/blob/main/patches/545407E7%20-%20Borderlands%20(TU5).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
