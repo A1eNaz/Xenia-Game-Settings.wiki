@@ -4,6 +4,7 @@
 # Tools 🔧<br>
 `PATCHES`<br>
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5309C9%20-%20Forza%20Horizon.patch.toml)<br>
+[Title Update 4](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5309C9%20-%20Forza%20Horizon%20(TU4).patch.toml)<br>
 [E3 Demo](https://github.com/xenia-canary/game-patches/blob/main/patches/4D5309C9%20-%20Forza%20Horizon%20(E3%20Demo).patch.toml)
 
 # Local/Online Multiplayer 🎮
