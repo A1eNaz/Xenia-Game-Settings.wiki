@@ -2,7 +2,9 @@
 # Description 📄<br>
 **2027. America has fallen to a savage military occupation. Join the Resistance and fight for freedom in this gripping, cinematic first person shooter.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/54510846%20-%20Homefront.patch.toml)<br>
+[Title Update 4](https://github.com/xenia-canary/game-patches/blob/main/patches/54510846%20-%20Homefront%20(TU4).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
