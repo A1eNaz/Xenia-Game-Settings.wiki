@@ -2,7 +2,9 @@
 # Description 📄<br>
 **Discover the story behind Borderlands 2 villain, Handsome Jack, and his rise to power. Taking place between the original Borderlands and Borderlands 2, the Pre-Sequel gives you a whole lotta new gameplay featuring the genre blending fusion of shooter and RPG mechanics that players have come to love.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/545408B4%20-%20Borderlands%20The%20Pre-Sequel!.patch.toml)<br>
+[Title Update 9](https://github.com/xenia-canary/game-patches/blob/main/patches/545408B4%20-%20Borderlands%20The%20Pre-Sequel!%20(TU9).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
