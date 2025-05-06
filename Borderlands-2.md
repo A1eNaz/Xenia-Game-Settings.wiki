@@ -2,7 +2,9 @@
 # Description 📄<br>
 **Borderlands 2 follows a new group of Vault Hunters who must ally with the Crimson Raiders, a resistance group made up of civilian survivors and guerrilla fighters, to defeat the tyrannical Handsome Jack before he can unlock the power of a new Vault.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5454087C%20-%20Borderlands%202.patch.toml)<br>
+[Title Update 14](https://github.com/xenia-canary/game-patches/blob/main/patches/5454087C%20-%20Borderlands%202%20(TU14).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
