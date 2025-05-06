@@ -3,7 +3,8 @@
 **Lost Planet 3 introduces Jim Peyton, a rig pilot who leaves Earth to take on a hazardous but lucrative contract on E.D.N. III. Working for Neo-Venus Construction (NEVEC) who are preparing the planet for colonisation, Jim joins his fellow pioneers at the Coronis base and begins surveying the uncharted terrain and obtaining samples of the planet’s energy supply – Thermal Energy.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/43430830%20-%20Lost%20Planet%203.patch.toml)
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/43430830%20-%20Lost%20Planet%203.patch.toml)<br>
+[Title Update 1](https://github.com/xenia-canary/game-patches/blob/main/patches/43430830%20-%20Lost%20Planet%203%20(TU1).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
