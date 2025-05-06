@@ -3,7 +3,8 @@
 **Indebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia. Forced to trust one another, Booker and Elizabeth form a powerful bond during their daring escape. Together, they learn to harness an expanding arsenal of weapons and abilities, as they fight on zeppelins in the clouds, along high-speed Sky-Lines, and down in the streets of Columbia, all while surviving the threats of the air-city and uncovering its dark secret.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5454085D%20-%20Bioshock%20Infinite.patch.toml)
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/5454085D%20-%20Bioshock%20Infinite.patch.toml)<br>
+[Title Update 7](https://github.com/xenia-canary/game-patches/blob/main/patches/5454085D%20-%20Bioshock%20Infinite%20(TU7).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
