@@ -2,6 +2,10 @@
 # Description 📄<br>
 **What starts off as a routine mission to locate a corrupt executive turns into a non-stop struggle to survive as Sgt. Michael Becket comes face to face with Alma, a vengeful force growing ever more powerful.**<br>
 # Tools 🔧<br>
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/575207D3%20-%20F.E.A.R.%202%20Project%20Origin.patch.toml)<br>
+[Title Update 3](https://github.com/xenia-canary/game-patches/blob/main/patches/575207D3%20-%20F.E.A.R.%202%20Project%20Origin%20(TU3).patch.toml)<br>
+
 `PLUGINS/TOOLS`<br>
 [60 FPS + Extended FOV](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/FEAR%202%20FPS%20%2B%20FOV.zip)
 
