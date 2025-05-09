@@ -18,7 +18,10 @@ Expanded Force abilities, brand new weapons, characters, environments, and over 
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Broken audio.**<br>
+Even when using new decoder, audio inevitably dies.
 
 ### Recommended Settings 🔧
-    none afaik
+    readback_memexport = true
+    readback_resolve = true
+    (Fixes broken graphics at the cost of performance.)
