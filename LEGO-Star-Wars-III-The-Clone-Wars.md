@@ -22,5 +22,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Even when using new decoder, audio inevitably dies.
 
 ### Recommended Settings 🔧
+    readback_memexport = true
     readback_resolve = true
     (Fixes broken graphics at the cost of performance.)
