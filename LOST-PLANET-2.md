@@ -27,3 +27,6 @@ None afaik
 
     clear_memory_page_state = true
     (Fixes warped graphics in game)
+
+    protect_zero = false
+    (Stops the freezing on netplay builds.)
