@@ -24,7 +24,7 @@ None afaik
     clear_memory_page_state = true
     (Fixes the warped graphics.)
 
-    query_occlusion_fake_sample_count = 0
+    query_occlusion_sample_lower_threshold = 0
     (Fixes the sunflare.)
 
     readback_resolve = true
