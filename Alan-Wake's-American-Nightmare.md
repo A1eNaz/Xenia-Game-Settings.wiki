@@ -20,5 +20,5 @@ None afaik
     readback_resolve = true
     (Fixes the textures.)
 
-    query_occlusion_fake_sample_count = 1
+    query_occlusion_sample_lower_threshold = 1
     (gets rid of the annoying lens flare)
