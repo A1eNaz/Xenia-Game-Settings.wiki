@@ -22,4 +22,5 @@ None afaik
     (Displays the game at 1080p.)
 
     query_occlusion_sample_lower_threshold = 0
+    query_occlusion_sample_upper_threshold = 0
     (Stops the lights rendering through the walls.)
