@@ -21,5 +21,5 @@ None afaik
     framerate_limit = 0
     (Uncaps the FPS to 100.)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (Fixes the lights shining through the walls.)
