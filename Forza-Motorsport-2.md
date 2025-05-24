@@ -20,7 +20,7 @@ None afaik
     mount_cache = true
     (Stops the game from crashing when starting a race)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (stops the lights rendering through the walls)
 
     vsync = false
