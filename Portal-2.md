@@ -22,6 +22,7 @@ None afaik
     (Fixes the garbled text)
 
     query_occlusion_sample_lower_threshold = 0
+    query_occlusion_sample_upper_threshold = 0
     (stops the lights rendering through the walls)
 
     cl = "-novid"
