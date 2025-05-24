@@ -32,7 +32,7 @@ RESET TO DEFAULT SETTINGS IN NVIDIA CONTROL PANEL.
     framerate_limit = 120
     (Caps the FPS to 60)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (Stops the lights rendering through the walls)
 
     protect_zero = false
