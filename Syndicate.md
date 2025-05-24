@@ -21,8 +21,8 @@ None afaik.
     framerate_limit = 0
     (Unlocks FPS.)
 
-    query_occlusion_fake_sample_count = 352
+    query_occlusion_sample_lower_threshold = 352
     (Fixes the bloom.)
 
-    query_occlusion_fake_sample_count = 353
+    query_occlusion_sample_lower_threshold = 353
     (Disables the bloom.)
