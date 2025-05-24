@@ -25,5 +25,5 @@ None afaik
     readback_resolve = true
     (Fixes the garbled text)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (stops the lights rendering through the walls)
