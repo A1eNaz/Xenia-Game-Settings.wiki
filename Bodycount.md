@@ -17,5 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    query_occlusion_fake_sample_count = 1
+    query_occlusion_sample_lower_threshold = 1
     (Fixes the broken lens flare.)
