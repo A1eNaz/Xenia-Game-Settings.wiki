@@ -30,5 +30,5 @@ no fixes atm.
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button when the vinyl works.)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (stops the lights rendering through the walls)
