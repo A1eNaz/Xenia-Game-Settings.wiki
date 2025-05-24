@@ -21,5 +21,5 @@ None afaik
     use_new_decoder = true
     (Fixes missing or broken audio)
 
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (stops the lights rendering through the walls)
