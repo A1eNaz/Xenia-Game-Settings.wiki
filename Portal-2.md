@@ -11,7 +11,7 @@
     Match with Others?        ✅
     Works on Public Servers?  ✅
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
@@ -21,7 +21,7 @@ None afaik
     readback_resolve = true
     (Fixes the garbled text)
 
-    query_occlusion_fake_sample_count = 0
+    query_occlusion_sample_lower_threshold = 0
     (stops the lights rendering through the walls)
 
     cl = "-novid"
