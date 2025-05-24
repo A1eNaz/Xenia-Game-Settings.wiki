@@ -24,7 +24,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (fixes bleeding lights from the wall)
 
     readback_resolve = true
