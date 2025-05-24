@@ -17,5 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    query_occlusion_fake_sample_count = 0
+    query_occlusion_sample_lower_threshold = 0
     (Stops the lights rendering through the walls.)
