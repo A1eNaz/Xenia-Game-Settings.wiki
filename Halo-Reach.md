@@ -23,7 +23,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Press `F5` to fix it.
 
 ### Recommended Settings 🔧
-    query_occlusion_fake_sample_count = -1
+    query_occlusion_sample_lower_threshold = -1
     (Stops the lights rendering through the walls)
 
     readback_resolve = true
