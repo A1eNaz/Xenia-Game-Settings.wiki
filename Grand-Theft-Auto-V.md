@@ -34,7 +34,7 @@ you need to have a `TU installed.`
     protect_zero = false
     (to access the beta version of Online)
 
-    query_occlusion_fake_sample_count = 1
+    query_occlusion_sample_lower_threshold = 1
     (Makes the sunlight invisible for the most part.)
 
     gpu = vulkan
