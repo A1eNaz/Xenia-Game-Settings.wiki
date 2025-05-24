@@ -25,7 +25,7 @@ Use the `PATCHES` provided.
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
 
-    query_occlusion_fake_sample_count = 1
+    query_occlusion_sample_lower_threshold = 1
     (Fixes the lights shining through the walls.)
 
     readback_resolve = true
