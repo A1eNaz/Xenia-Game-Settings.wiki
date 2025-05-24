@@ -28,4 +28,5 @@ None afaik
     (Stops the game from crashing)
 
     query_occlusion_sample_lower_threshold = 0
+    query_occlusion_sample_upper_threshold = 0
     (stops the lights rendering through the walls)
