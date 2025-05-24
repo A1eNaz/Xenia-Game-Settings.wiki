@@ -21,7 +21,7 @@ None afaik
     draw_resolution_scale_y = 2
     (Upscales the game to 1440p.)
 
-    query_occlusion_fake_sample_count = 0
+    query_occlusion_sample_lower_threshold = 0
     (Stops the lights rendering through the walls.)
 
     readback_resolve = true
