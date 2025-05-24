@@ -24,7 +24,7 @@ None afaik
     use_new_decoder = false
     (Required to hear GPS and Police radio.)
 
-    query_occlusion_fake_sample_count = 700
+    query_occlusion_sample_lower_threshold = 700
     (Fixes the blinding lights)
 
     readback_memexport = true
