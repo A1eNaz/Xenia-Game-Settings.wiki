@@ -16,8 +16,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **Lens Flare bug.**<br>
+Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
     (Caps the FPS to 60.)
+
+    cl = "-nostartupmovies"
+    (Skips intro.)
+
+    gpu_allow_invalid_fetch_constants = true
+    (Renders FMVs.)
