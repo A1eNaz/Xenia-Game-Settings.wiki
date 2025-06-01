@@ -20,3 +20,9 @@ None afaik
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
+
+    readback_resolve = true
+    (Fixes car livery at the cost of performance.)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
