@@ -22,3 +22,13 @@ None afaik
 
     readback_resolve = true
     (Fixes the textures at the cost of performance.)
+
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
+
+    render_target_path_d3d12 = "rov"
+    (Removes the dark tint at the bottom of the screen.)
+
+    query_occlusion_sample_lower_threshold = -1
+    (Stops rendering lens flares, requires further testing.)
