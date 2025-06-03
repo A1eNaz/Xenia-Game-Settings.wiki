@@ -26,3 +26,6 @@ None afaik.
 
     readback_resolve = true
     (Fixes the missing textures.)
+
+    protect_zero = false
+    (Stops the freezing on netplay builds.)
