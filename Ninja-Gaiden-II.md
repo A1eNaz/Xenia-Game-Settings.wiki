@@ -31,7 +31,7 @@ This needs to be done only once per emulator run, but make sure to do it before 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     use_new_decoder = true
-    (Fixes missing or broken audio)
+    (Fixes missing or broken audio for a bit.)
 
     apu_max_queued_frames = 4
     (Stops the audio delay.)
