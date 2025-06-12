@@ -1,0 +1,22 @@
+<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/SHIFT%202%20UNLEASHED.png"><br>
+# Description 📄<br>
+**The critically acclaimed SHIFT franchise returns to the track with SHIFT 2 UNLEASHED™. The most immersive racing experience to date brings the True Driver’s Experience to life with all the intensity and exhilaration of being behind the wheel and competing in the Driver’s Battle. From the all-new helmet cam to night racing to frighteningly real physics and crashes, SHIFT 2 UNLEASHED delivers all the violence and excitement of race day in a groundbreaking authentic racing experience.**<br>
+# Tools 🔧<br>
+⛔
+
+# Local/Online Multiplayer 🎮
+    Split-Screen?             ✅
+    Connects Online?          ❌
+    Match with Others?        ❌
+    Works on Public Servers?  ❌
+    Local Servers Only?       ❌
+    Systemlink Working?       ❌
+https://github.com/AdrianCassar/xenia-canary/wiki
+    
+# Known issues ⚠️
+* **Graphics are missing.**<br>
+No fixes atm.
+
+### Recommended Settings 🔧
+    render_target_path_d3d12 = "rov"
+    (Renders the HUD.)
