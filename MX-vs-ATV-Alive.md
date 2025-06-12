@@ -23,3 +23,6 @@ None afaik.
 
     readback_resolve = true
     (Fixes the textures at the cost of performance.)
+
+    query_occlusion_sample_lower_threshold = -1
+    (Fixes brightness.)
