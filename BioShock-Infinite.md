@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **lights rendering through the walls.**<br>
-Use the `patches` to fix it.
+Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
