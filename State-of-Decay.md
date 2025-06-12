@@ -19,3 +19,7 @@ None afaik.
 ### Recommended Settings 🔧
     protect_zero = false
     (Stops the game from crashing.)
+
+    query_occlusion_sample_lower_threshold = 80
+    query_occlusion_sample_upper_threshold = 100
+    (Fixes missing textures.)
