@@ -15,7 +15,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Cutscenes get stuck eventually and begin to loop.**<br>
-Decoder could help but not with longer cutscenes, no fixes atm.
+Decoder could help but not with longer cutscenes, no fixes atm.<br>
+* **Audio in cutscenes are distant.**<br>
+no fixes even with new decoder.
 
 ### Recommended Settings 🔧
     vsync = false
