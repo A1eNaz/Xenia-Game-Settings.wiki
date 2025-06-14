@@ -18,6 +18,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Decoder could help but not with longer cutscenes, no fixes atm.<br>
 * **Game says it saved, but files don’t appear.**<br>
 No fixes atm.
+* **Audio in cutscenes are distant.**<br>
+no fixes even with new decoder.
 
 ### Recommended Settings 🔧
     vsync = false
