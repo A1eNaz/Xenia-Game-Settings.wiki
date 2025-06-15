@@ -17,6 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    readback_memexport = true
     readback_resolve = true
     (Fixes broken graphics at the cost of performance.)
