@@ -19,4 +19,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes for this atm, use the classic graphics instead.
 
 ### Recommended Settings 🔧
-    none afaik.
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
