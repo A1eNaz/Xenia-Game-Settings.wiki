@@ -18,7 +18,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **lights rendering through the walls.**<br>
-Use the `patches` to fix it.
+Use the `patches` to fix it.<br>
+* **Music is broken.**<br>
+Even with new decoder, music isn't fixed.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
