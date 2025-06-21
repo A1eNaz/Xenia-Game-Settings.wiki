@@ -15,7 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+**Game is too dark even with `readback_resolve`.**
 
 ### Recommended Settings 🔧
     cl = "-dvd"
