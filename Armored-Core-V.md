@@ -24,5 +24,8 @@ None afaik
     readback_resolve = true
     (Fixes the textures at the cost of performance.)
 
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+
     protect_zero = false
     (Stops the game from crashing.)
