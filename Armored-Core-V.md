@@ -17,6 +17,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    protect_zero = false
+    (Stops the game from crashing.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
@@ -26,6 +31,3 @@ None afaik
 
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button after a few seconds)
-
-    protect_zero = false
-    (Stops the game from crashing.)
