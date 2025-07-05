@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game has corrupt text.**<br>
+`clear_memory_page_state = true` doesn't fix this issue, you have to keep `pressing F5` everytime.
 
 ### Recommended Settings 🔧
     vsync = false
@@ -24,11 +25,5 @@ None afaik
     disable_context_promotion = true
     (Fixes animations.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     readback_resolve = true
     (Fixes the stadiums daytime lighting but at the cost of performance.)
-
-    protect_zero = false
-    (Stops the game from crashing.)
