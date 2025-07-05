@@ -6,7 +6,6 @@
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107F9%20-%20Battlefield%20Bad%20Company.patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
 [Skip Intro](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/Bad%20Company%20Skip%20Intro.zip)<br>
-[Extended FOV + No Blur TEST](https://www.mediafire.com/file/41n5zxbeuphm1n7/Extended_FOV_%252B_No_Motion_Blur_TEST.zip/file)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
