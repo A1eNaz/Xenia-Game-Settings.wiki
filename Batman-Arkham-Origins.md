@@ -24,3 +24,6 @@ none afaik
 
     framerate_limit = 120
     (Caps the FPS to 60)
+
+    readback_resolve = true
+    (Fixes colorful artifacts at the cost of performance.)
