@@ -21,11 +21,14 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
+    framerate_limit = 120
+    (Caps the FPS to 60)
+
     clear_memory_page_state = true
     (Fixes the warped graphics.)
 
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
+    query_occlusion_sample_lower_threshold = 80
+    query_occlusion_sample_upper_threshold = 200
     (Fixes the sunflare.)
 
     readback_resolve = true
