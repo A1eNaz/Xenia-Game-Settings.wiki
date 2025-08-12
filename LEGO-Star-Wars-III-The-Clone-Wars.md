@@ -19,7 +19,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Broken audio.**<br>
-Even when using new decoder, audio inevitably dies.
+Even when using new decoder, audio inevitably dies. (You can use a save to reach gameplay.)
 
 ### Recommended Settings 🔧
     readback_resolve = true
