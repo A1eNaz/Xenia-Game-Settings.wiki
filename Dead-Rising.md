@@ -14,7 +14,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Graphics are broken.**<br>
+Even with `clear_memory_page_state = true`, It'll break either way.<br>
+* **Broken audio.**<br>
+Even when using new decoder, audio inevitably dies.
 
 ### Recommended Settings 🔧
 
