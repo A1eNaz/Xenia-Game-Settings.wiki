@@ -20,3 +20,6 @@ None afaik
     framerate_limit = 0
     vsync = false
     (Unlocks FPS.)
+
+    cl = "-nologos"
+    (Skips intro.)
