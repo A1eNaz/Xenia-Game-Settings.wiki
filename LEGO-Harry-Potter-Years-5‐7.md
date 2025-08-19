@@ -18,7 +18,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Game freezes during first cutscene.**<br>
 Use the `Bypass Cutscene Freezing` file.<br>
 * **Broken audio.**<br>
-Even when using new decoder, audio inevitably dies.
+Even when using new decoder, audio inevitably dies.<br>
+* **Graphics are missing.**<br>
+Even with `readback_resolve`, graphics are still broken.
 
 ### Recommended Settings 🔧
     none afaik
