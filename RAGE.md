@@ -19,3 +19,12 @@ None afaik.
 ### Recommended Settings 🔧
     readback_resolve = true
     (Fixes broken graphics at the cost of performance.)
+
+    cl = "+com_skipIntroVideo 1"
+    (Skips intro.)
+
+    +r_skipglare 1
+    (Disables post-processing.)
+
+    +g_fov X
+    (Changes FOV to set number.)
