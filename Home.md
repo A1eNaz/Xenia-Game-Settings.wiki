@@ -436,7 +436,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Bureau%20XCOM%20Declassified.png) [The Bureau XCOM Declassified](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Bureau-XCOM-Declassified)
 ## ![](https://cdn2.steamgriddb.com/icon/e84cb7cbad2a4a01372580399d53816e/32/48x48.png) [The Club](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Club)
 ## ![](https://cdn2.steamgriddb.com/icon/308fa1ba116122db3d87cd0da6e145bb/32/48x48.png) [The Darkness](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Darkness)
-## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Escapists.png) [The Escapists 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Escapists)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Escapists.png) [The Escapists](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Escapists)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TE2.png) [The Expendables 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Expendables-2)
 ## ![](https://cdn2.steamgriddb.com/icon/f39ae9ff3a81f499230c4126e01f421b/8/48x48.png) [The Last Remnant](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Last-Remnant)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TLoK.png) [The Legend of Korra](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Legend-of-Korra)
