@@ -10,13 +10,17 @@
     Match with Others?        ✅
     Works on Public Servers?  ❌
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes missing or broken audio.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
