@@ -1,10 +1,11 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`496 Games Supported`**
+### **`500 Games Supported`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2014%20FIFA%20World%20Cup%20Brazil.png) [2014 FIFA World Cup Brazil](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2014-FIFA-World-Cup-Brazil)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/50%20Cent.png) [50 Cent Blood on the Sand](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/50-Cent-Blood-on-the-Sand)
 ## ![](https://cdn2.steamgriddb.com/icon/d5355e263584a35e4343c071127b8d2d/32/48x48.png) [Ace Combat 6 Fires of Liberation](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ace-Combat-6-Fires-of-Liberation)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Adventure%20Time%20TSoTNK.png) [Adventure Time The Secret of the Nameless Kingdom](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Adventure-Time-The-Secret-of-the-Nameless-Kingdom)
 ## ![](https://cdn2.steamgriddb.com/icon/a5218f5fe0d71d13cc6a092c36a73e08/32/48x48.png) [Alan Wake](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alan-Wake)
 ## ![](https://cdn2.steamgriddb.com/icon/a97daea60dc13322d38f80bb7b58b790/32/48x48.png) [Alan Wake's American Nightmare](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alan-Wake's-American-Nightmare)
 ## ![](https://cdn2.steamgriddb.com/icon/cbdf0b0d70ec00ff3d9e02bc628c01a4/32/48x48.png) [Alice Madness Returns](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alice-Madness-Returns)
@@ -111,6 +112,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DAYTONA%20USA.png) [DAYTONA USA](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DAYTONA-USA)
 ## ![](https://cdn2.steamgriddb.com/icon/6cd3f3cfef62c9dbf52ea6645d16fb6b/32/48x48.png) [Deadlight](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Deadlight)
 ## ![](https://cdn2.steamgriddb.com/icon/917fac06d4daae681dabfe964ca8c74e/32/48x48.png) [Dead Island](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Island)
+## ![](https://cdn2.steamgriddb.com/icon/2e5cbd954b383fc43f19deb0e2d1e3da/32/48x48.png) [Dead Island Riptide](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Island-Riptide)
 ## ![](https://cdn2.steamgriddb.com/icon/c1f20c831ba9760a4b533bbe22baa9c5/32/48x48.png) [Deadpool](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Deadpool)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DeathSpank.png) [DeathSpank](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DeathSpank)
 ## ![](https://cdn2.steamgriddb.com/icon/7f55ac7af35fb9a841b0b2cb1423d937/32/48x48.png) [Dead or Alive 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-or-Alive-4)
@@ -237,6 +239,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/4ac686be58f2df517e217d10c200b5fb/32/48x48.png) [Left 4 Dead](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Left-4-Dead)
 ## ![](https://cdn2.steamgriddb.com/icon/289dd10bbb01640edf7d654f414f8624/32/48x48.png) [Left 4 Dead 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Left-4-Dead-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20Batman%202%20DC%20Super%20Heroes.png) [LEGO Batman 2 DC Super Heroes](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Batman-2-DC-Super-Heroes)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20Batman%203%20Beyond%20Gotham.png) [LEGO Batman 3 Beyond Gotham](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Batman-3-Beyond-Gotham)
 ## ![](https://cdn2.steamgriddb.com/icon/a4ec5ed84d4b6512476aa2ab5dc1feb3/32/48x48.png) [LEGO Harry Potter Years 5‐7](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Harry-Potter-Years-5%E2%80%907)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20Star%20Wars%20III.png) [LEGO Star Wars III The Clone Wars](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Star-Wars-III-The-Clone-Wars)
 ## ![](https://cdn2.steamgriddb.com/icon/c721af033e9cb9e718f1ce3ca2c4e09c/32/48x48.png) [LEGO Star Wars The Complete Saga](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Star-Wars-The-Complete-Saga)
@@ -433,6 +436,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Bureau%20XCOM%20Declassified.png) [The Bureau XCOM Declassified](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Bureau-XCOM-Declassified)
 ## ![](https://cdn2.steamgriddb.com/icon/e84cb7cbad2a4a01372580399d53816e/32/48x48.png) [The Club](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Club)
 ## ![](https://cdn2.steamgriddb.com/icon/308fa1ba116122db3d87cd0da6e145bb/32/48x48.png) [The Darkness](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Darkness)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Escapists.png) [The Escapists 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Escapists)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TE2.png) [The Expendables 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Expendables-2)
 ## ![](https://cdn2.steamgriddb.com/icon/f39ae9ff3a81f499230c4126e01f421b/8/48x48.png) [The Last Remnant](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Last-Remnant)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TLoK.png) [The Legend of Korra](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Legend-of-Korra)
