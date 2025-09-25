@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`500 Games Supported`**
+### **`501 Games on the list.`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2014%20FIFA%20World%20Cup%20Brazil.png) [2014 FIFA World Cup Brazil](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2014-FIFA-World-Cup-Brazil)
@@ -241,6 +241,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20Batman%202%20DC%20Super%20Heroes.png) [LEGO Batman 2 DC Super Heroes](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Batman-2-DC-Super-Heroes)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20Batman%203%20Beyond%20Gotham.png) [LEGO Batman 3 Beyond Gotham](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Batman-3-Beyond-Gotham)
 ## ![](https://cdn2.steamgriddb.com/icon/a4ec5ed84d4b6512476aa2ab5dc1feb3/32/48x48.png) [LEGO Harry Potter Years 5‐7](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Harry-Potter-Years-5%E2%80%907)
+## ![](https://cdn2.steamgriddb.com/icon/95246a657d6744e50516f72ac978a24a/32/48x48.png) [LEGO Pirates of the Caribbean](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Pirates-of-the-Caribbean)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20Star%20Wars%20III.png) [LEGO Star Wars III The Clone Wars](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Star-Wars-III-The-Clone-Wars)
 ## ![](https://cdn2.steamgriddb.com/icon/c721af033e9cb9e718f1ce3ca2c4e09c/32/48x48.png) [LEGO Star Wars The Complete Saga](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-Star-Wars-The-Complete-Saga)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/LEGO%20The%20Lord%20of%20the%20Rings.png) [LEGO The Lord of the Rings](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/LEGO-The-Lord-of-the-Rings)
