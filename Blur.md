@@ -10,7 +10,7 @@
     Match with Others?        ✅
     Works on Public Servers?  ❌
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
@@ -18,11 +18,15 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Turn on `readback_resolve.`
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    use_new_decoder = true
+    (Fixes the missing music but results in buzzing instead.)
+
     readback_resolve = true
-    (Fixes the bright bloom at the cost of performance)
+    (Fixes the bright bloom and pictures from photo mode at the cost of performance.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds.)
