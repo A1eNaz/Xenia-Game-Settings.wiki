@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Random crashes.**<br>
-no fixes for this atm.
+no fixes for this atm, the crashing varies from minutes to hours.
 
 ### Recommended Settings 🔧
     vsync = false
