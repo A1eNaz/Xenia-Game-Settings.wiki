@@ -19,4 +19,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use `PATCHES.`
 
 ### Recommended Settings 🔧
-    none afaik
+    gpu = "vulkan"
+    (If the game starts crashing with AMD, use this.)
