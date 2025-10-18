@@ -18,6 +18,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Press F5 to fix it.
 
 ### Recommended Settings 🔧
+    disable_context_promotion = true
+    (Stops the game from crashing.)
+
     framerate_limit = 120
     (Caps the FPS to 60.)
 
