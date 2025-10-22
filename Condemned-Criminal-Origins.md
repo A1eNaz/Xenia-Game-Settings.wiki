@@ -18,10 +18,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Music cuts off early.**<br>
+Even with new decoder it'll be silent but every other sound is fine.
 
 ### Recommended Settings 🔧
-
     use_dedicated_xma_thread = false
     use_new_decoder = true
     (Fixes missing or broken audio)
