@@ -39,8 +39,5 @@ This needs to be done only once per emulator run, but make sure to do it before 
     protect_zero = false
     (Stops the game from crashing, only for Xenia Master)
 
-    texture_cache_memory_limit_soft = 192
-    (Help fixes texture cache related errors, works for majority of stuff except item icons.)
-
     clear_memory_page_state = true
     (Fixes warped graphics in game)
