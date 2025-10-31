@@ -19,13 +19,14 @@ None afaik
 ### Recommended Settings 🔧
     draw_resolution_scale_x = 2
     draw_resolution_scale_y = 2
-    (Upscales the game to 1440p.)
+    (Upscales the game to 1440p, however readback_resolve won't work.)
 
     query_occlusion_sample_lower_threshold = 0
+    query_occlusion_sample_upper_threshold = 0
     (Stops the lights rendering through the walls.)
 
     readback_resolve = true
-    (generates the save thumbnail at the cost of performance and fixes textures supposedly.)
+    (generates the save thumbnail, must be enabled before saving for the picture to appear.)
 
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button after a few seconds)
