@@ -25,7 +25,3 @@ None afaik
 
     query_occlusion_sample_lower_threshold = 1
     (Makes lens flares nearly invisible.)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes missing or broken audio.)
