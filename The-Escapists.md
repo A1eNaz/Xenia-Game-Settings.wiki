@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Infinite loading when starting a new game.**<br>
-No fixes atm.
+none afaik.
 
 ### Recommended Settings 🔧
     protect_zero = false
