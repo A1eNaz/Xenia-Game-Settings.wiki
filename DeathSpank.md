@@ -17,5 +17,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    internal_display_resolution = 16
+    (Displays the game at 1080p.)
+
     protect_zero = false
     (Stops the game from crashing.)
