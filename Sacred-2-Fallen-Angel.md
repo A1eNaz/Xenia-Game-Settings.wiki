@@ -21,5 +21,8 @@ Launching it on Netplay Builds works fine.
     internal_display_resolution = 16
     (Displays the game at 1080p.)
 
+    gpu = "vulkan"
+    (Fixes the lighting for the character models in the menu.)
+
     protect_zero = false
     (Stops the game from crashing.)
