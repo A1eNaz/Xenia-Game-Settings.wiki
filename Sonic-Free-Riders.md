@@ -19,4 +19,7 @@ None afaik
 
 ### Recommended Settings 🔧
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
+
+    gpu_allow_invalid_fetch_constants = true
+    (fixes transparency effects.)
