@@ -19,3 +19,10 @@ None afaik
 ### Recommended Settings 🔧
     readback_resolve = true
     (Fixes the brightness at the cost of performance.)
+
+    scribble_heap = true
+    (Can be used as an alternative for performance but some of the graphics may not be accurate.)
+
+    query_occlusion_sample_lower_threshold = 1
+    query_occlusion_sample_upper_threshold = 1
+    (Makes the flares barely visible.)
