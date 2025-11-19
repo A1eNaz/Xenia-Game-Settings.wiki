@@ -20,3 +20,6 @@ None afaik
     protect_zero = false
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
+
+    readback_resolve = true
+    (Fixes the lighting/shadows.)
