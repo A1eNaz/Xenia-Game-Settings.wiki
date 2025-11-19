@@ -17,5 +17,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
+    break_on_unimplemented_instructions = false
     protect_zero = false
     (Stops the game from crashing.)
