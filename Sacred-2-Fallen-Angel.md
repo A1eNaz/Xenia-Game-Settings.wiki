@@ -15,7 +15,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game doesn't launch.**<br>
-Launching it on Netplay Builds works fine.
+Launching it on Netplay Builds works fine.<br>
+* **something is wrong with lighting, most areas are unlit.**<br>
+readbacks are ineffective.<br>
+* **ground textures black out in some parts of the map.**<br>
+* **walking and running animations get interrupted by t-poses once in a while.**<br>
+No fixes for both atm.
 
 ### Recommended Settings 🔧
     internal_display_resolution = 16
