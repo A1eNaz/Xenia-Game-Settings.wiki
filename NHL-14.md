@@ -18,14 +18,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Press F5 to fix it.
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Stops the game from crashing.)
-
     framerate_limit = 120
     (Caps the FPS to 60.)
 
     disable_context_promotion = true
-    (Fixes animations.)
+    (Fixes animations and stops the game from crashing.)
 
     readback_resolve = true
     (Fixes the player uniforms.)
