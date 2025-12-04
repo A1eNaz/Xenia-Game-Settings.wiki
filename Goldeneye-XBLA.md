@@ -21,5 +21,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    gpu = "vulkan"
-    (Fixes the game breaking when using an AMD GPU)
+    none afaik.
