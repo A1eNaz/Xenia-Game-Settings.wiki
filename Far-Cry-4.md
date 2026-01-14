@@ -27,7 +27,7 @@ None afaik
     clear_memory_page_state = true
     (Fixes the warped graphics.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the graphics at the cost of performance.)
 
     scribble_heap = true
