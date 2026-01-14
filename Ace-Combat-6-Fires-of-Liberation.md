@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Having high FPS breaks them, limiting the game to 60 or 30 FPS fixes it.
 
 ### Recommended Settings 🔧
-    use_new_decoder = true
+    use_new_decoder = "new"
     use_dedicated_xma_thread = false
     (Fixes audio stuff for the most part)
 
