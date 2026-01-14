@@ -20,21 +20,21 @@ None afaik
 
 ### Recommended Settings 🔧
     mount_cache = true
-    (Stops the game from crashing when starting a race)
+    (Stops the game from crashing when starting a race.)
 
     query_occlusion_sample_lower_threshold = -1
-    (stops the lights rendering through the walls)
+    (stops the lights rendering through the walls.)
 
-    readback_resolve = true
-    (Fixes road texture and thumbnails of cars)
+    readback_resolve = "full"
+    (Fixes road texture and thumbnails of cars.)
 
-    use_new_decoder = true
     use_dedicated_xma_thread = false
-    (Fixes audio stuff)
+    use_new_decoder = "new"
+    (Fixes audio stuff.)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     gpu_allow_invalid_fetch_constants = true
-    (Fixes missing mirrors)
+    (Fixes missing mirrors.)
