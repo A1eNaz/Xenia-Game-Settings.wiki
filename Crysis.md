@@ -24,7 +24,7 @@ Even with the recommended settings, it's still `not worth playing this game on X
     disable_context_promotion = true
     (Fixes animations.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures.)
 
     clear_memory_page_state = true
