@@ -24,27 +24,27 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
 
 ### Recommended Settings 🔧
     mount_cache = true
-    (Stops the game from crashing when starting a race)
+    (Stops the game from crashing when starting a race.)
 
-    readback_resolve = true
-    (Fixes designs and thumbnails of cars at the cost of performance)
+    readback_resolve = "full"
+    (Fixes designs and thumbnails of cars at the cost of performance.)
 
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button when the car thumbnails work.)
 
-    use_new_decoder = true
     use_dedicated_xma_thread = false
-    (Fixes audio stuff)
+    use_new_decoder = "new"
+    (Fixes audio stuff.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     gpu_allow_invalid_fetch_constants = true
-    (Fixes missing mirrors)
+    (Fixes missing mirrors.)
