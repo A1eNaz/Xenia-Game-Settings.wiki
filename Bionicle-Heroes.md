@@ -15,9 +15,9 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Something Obstructing the screen.**<br>
+* **Something obstructing the screen.**<br>
 no fixes for this atm.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (fixes Depth of Field in menu and gameplay.)
