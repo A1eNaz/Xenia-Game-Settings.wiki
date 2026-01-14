@@ -24,5 +24,5 @@ None afaik
     disable_context_promotion = true
     (Fixes animations.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the stadiums daytime lighting but at the cost of performance.)
