@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 disable `disable_context_promotion` or delete the `cache_host` folder.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the save data image, could reduce performance but not thoroughly tested.)
 
     disable_context_promotion = true
