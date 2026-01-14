@@ -24,7 +24,7 @@ None afaik
     use_new_decoder = true
     (Fixes missing or broken audio)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the textures.)
 
     protect_zero = false
