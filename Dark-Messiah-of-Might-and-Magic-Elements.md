@@ -22,7 +22,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the garbled text)
 
     query_occlusion_sample_lower_threshold = -1
