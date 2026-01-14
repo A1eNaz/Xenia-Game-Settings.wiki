@@ -17,15 +17,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p, however readback_resolve won't work.)
-
     query_occlusion_sample_lower_threshold = 0
     query_occlusion_sample_upper_threshold = 0
     (Stops the lights rendering through the walls.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (generates the save thumbnail, must be enabled before saving for the picture to appear.)
 
     controller_hotkeys = true
