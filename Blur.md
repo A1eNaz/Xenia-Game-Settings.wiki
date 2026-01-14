@@ -15,14 +15,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Bright bloom issue.**<br>
-Turn on `readback_resolve.`
+set `readback_resolve` to `"fast"`.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes the missing music but results in buzzing instead.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the bright bloom and pictures from photo mode at the cost of performance.)
 
     framerate_limit = 120
