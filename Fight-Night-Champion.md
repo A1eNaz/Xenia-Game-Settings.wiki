@@ -25,17 +25,17 @@ Use the `Netplay Build` and set `license_mask to -1.`
 ### Recommended Settings 🔧
     mount_cache = true
     mount_scratch = true
-    (Needed for instant replays)
+    (Needed for instant replays.)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS with the patch)
+    (Unlocks FPS with the patch.)
 
     clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    (Fixes warped graphics ingame.)
 
     apu_max_queued_frames = 8
-    (Stops the audio delay)
+    (Stops the audio delay.)
 
-    readback_resolve = true
-    (Fixes the textures)
+    readback_resolve = "full"
+    (Fixes the textures.)
