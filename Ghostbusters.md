@@ -22,5 +22,5 @@ None afaik.
     (Unlocks FPS but speeds up the Cutscenes.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Prevents audio from going quiet.)
