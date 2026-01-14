@@ -20,4 +20,3 @@ None afaik.
     protect_zero = false
     scribble_heap = true
     (Makes the game boot for Xenia Master.)
-    [quite rare to see me add settings for master right?]
