@@ -19,9 +19,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes unfortunately.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the gamma and missing character portrait.)
 
-    use_new_decoder = true
     use_dedicated_xma_thread = false
-    (Fixes audio stuff)
+    use_new_decoder = "new"
+    (Fixes audio stuff.)
