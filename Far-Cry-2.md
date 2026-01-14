@@ -19,7 +19,7 @@ FPS higher than 90 causes this, it's recommended to play on 60 instead.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio.)
 
     vsync = false
@@ -29,7 +29,7 @@ FPS higher than 90 causes this, it's recommended to play on 60 instead.
     framerate_limit = 120
     (Caps the FPS to 60)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the graphics and generates the save thumbnail at the cost of performance)
 
     scribble_heap = true
