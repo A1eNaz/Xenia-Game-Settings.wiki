@@ -20,7 +20,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **I CANNOT SEE ANYTHING WITH THE DAMN GRASS IN THE WAY.**<br>
+* **Broken grass.**<br>
 use the `PATCHES`.
 
 ### Recommended Settings 🔧
