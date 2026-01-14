@@ -24,10 +24,10 @@ Even with new decoder, music isn't fixed.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the bright bloom at the cost of performance)
 
     controller_hotkeys = true
