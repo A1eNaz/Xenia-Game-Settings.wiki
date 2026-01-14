@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the textures.)
 
     render_target_path_d3d12 = "rov"
