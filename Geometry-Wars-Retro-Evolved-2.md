@@ -17,12 +17,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-
     apu_max_queued_frames = 8
     (Stop audio delay)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio)
 
     internal_display_resolution = 16
