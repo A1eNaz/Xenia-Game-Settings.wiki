@@ -24,7 +24,7 @@ None afaik
     disable_context_promotion = true
     (Fixes animations.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the textures at the cost of performance.)
 
     clear_memory_page_state = true
