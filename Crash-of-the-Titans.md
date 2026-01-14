@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes infinite loading but broken dialogue audio remains.)
 
     vsync = false
