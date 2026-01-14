@@ -1,4 +1,4 @@
-<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/7a0e3bebbea5ea0f097aa61168be7ce3.jpg"><br>
+<img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/085f926d9cf7937c90aea0d2c8173054.png"><br>
 # Description 📄<br>
 **Pilot the fully-customizable mechs known as Armored Cores in this military action title. Combine any of several hundred high-tech parts into a war machine all your own, then take it into the high-speed battlefields of Armored Core 4.**<br>
 # Tools 🔧<br>
