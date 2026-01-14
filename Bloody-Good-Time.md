@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the broken text at the cost of performance.)
 
     break_on_unimplemented_instructions = false
