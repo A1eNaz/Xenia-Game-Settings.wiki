@@ -36,7 +36,7 @@ None afaik
     (Both on 185/185 fixes tagging.)
     (Both on 0/0 removes flares.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the graphics at the cost of performance.)
 
     scribble_heap = true
