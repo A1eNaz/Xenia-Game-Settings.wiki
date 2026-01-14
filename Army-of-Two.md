@@ -28,5 +28,5 @@ Use the `PATCHES` provided.
     query_occlusion_sample_lower_threshold = 1
     (Fixes the lights shining through the walls.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the bright bloom at the cost of performance.)
