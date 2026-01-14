@@ -10,22 +10,20 @@
     Match with Others?        ✅
     Works on Public Servers?  ❌
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 **Not really an issue but one thing to note is the Install Disk is only required for campaign.**
 
 ### Recommended Settings 🔧
-    Play on Title Update 17
-
     launch_module = "default.xex"
     (Launches the Single-Player)
 
     launch_module = "default_mp.xex"
     (Launches the Multiplayer)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes bloom effects being blown out)
 
     controller_hotkeys = true
