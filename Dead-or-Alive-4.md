@@ -23,24 +23,20 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 
 ### Recommended Settings 🔧
     apu_max_queued_frames = 8
-    (Fixes audio delay)
+    (Fixes audio delay.)
 
-    use_new_decoder = true
     use_dedicated_xma_thread = false
-    (Fixes music not playing in the background)
+    use_new_decoder = "new"
+    (Fixes music not playing in the background.)
 
     clear_memory_page_state = true
-    (Fixes warped graphics on characters)
+    (Fixes warped graphics on characters.)
 
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
     framerate_limit = 120
-    (Mitigates the slow effect while playing Online with a player far away)
+    (Mitigates the slow effect while playing Online with a player far away.)
 
     gpu_allow_invalid_fetch_constants = true
-    (Fixes transparency stuff)
-
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p)
+    (Fixes transparency stuff.)
