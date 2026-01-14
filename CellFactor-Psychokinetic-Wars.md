@@ -22,7 +22,3 @@ Use the `PATCHES` provided.
     framerate_limit = 0
     vsync = false
     (Unlocks FPS.)
-
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p.)
