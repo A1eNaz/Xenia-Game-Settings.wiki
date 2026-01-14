@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the brightness and ground textures at the cost of performance.)
 
     framerate_limit = 120
