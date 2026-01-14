@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "fast"
     (Renders the field and spectators at the cost of performance.)
 
     scribble_heap = true
