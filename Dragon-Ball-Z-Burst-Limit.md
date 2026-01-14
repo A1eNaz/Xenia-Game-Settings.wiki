@@ -21,7 +21,3 @@ None afaik
 ### Recommended Settings 🔧
     Internal_display_resolution = 16
     (Displays the game at 1080p.)
-
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p)
