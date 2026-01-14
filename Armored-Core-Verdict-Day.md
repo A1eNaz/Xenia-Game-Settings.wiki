@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     protect_zero = false
     (Stops the game from crashing.)
 
@@ -26,7 +26,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
 
     controller_hotkeys = true
