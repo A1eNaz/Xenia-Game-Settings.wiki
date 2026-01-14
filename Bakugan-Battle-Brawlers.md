@@ -20,5 +20,5 @@ None afaik.
     use_fuzzy_alpha_epsilon = true
     (Fixes flickering and characters.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the missing character portrait.)
