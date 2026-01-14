@@ -21,8 +21,8 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
-    use_new_decoder = false
+    use_new_decoder = "master"
     (Stops the game from freezing on certain races)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes brightness and water reflections at the cost of performance.)
