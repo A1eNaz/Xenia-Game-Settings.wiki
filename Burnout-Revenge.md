@@ -14,9 +14,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Bright Bloom and obnoxious blur.**<br>
+Use this [PATCH](https://raw.githubusercontent.com/goldislead/game-patches/c31a23a10749cf28839ec63a8e6f3f94ac26c435/patches/454107DC%20-%20Burnout%20Revenge.patch.toml) as of now.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio.)
