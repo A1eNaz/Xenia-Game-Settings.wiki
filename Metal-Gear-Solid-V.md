@@ -17,9 +17,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
-    (Fixes gamma.)
+    readback_resolve = "full"
+    (Fixes gamma, not tested as of now.)
 
-    vsync = false
-    framerate_limit = 0
-    (Unlocks FPS.)
+    framerate_limit = 120
+    (Caps FPS to 60.)
