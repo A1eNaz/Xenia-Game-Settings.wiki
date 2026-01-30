@@ -19,7 +19,7 @@ None afaik
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio.)
 
     clear_memory_page_state = true
