@@ -22,5 +22,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Even when using new decoder, audio inevitably dies. (You can use a save to reach gameplay.)
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes broken graphics at the cost of performance.)
