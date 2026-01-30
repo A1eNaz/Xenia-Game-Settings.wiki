@@ -19,12 +19,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes missing or broken audio.)
+
     framerate_limit = 120
     (Caps the FPS to 60)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = "new"
-    (Fixes missing or broken audio.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
