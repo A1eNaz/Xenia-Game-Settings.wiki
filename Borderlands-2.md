@@ -19,13 +19,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes the game softlocking when Claptrap speaks in the beginning.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = "new"
-    (Fixes the game softlocking when Claptrap speaks in the beginning)
+    (Caps the FPS to 60.)
 
     cl = "-NoStartupMovies"
-    (Skips intro)
+    (Skips intro.)
