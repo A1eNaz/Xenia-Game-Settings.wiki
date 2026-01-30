@@ -20,5 +20,5 @@ None afaik
     readback_memexport = true
     (Required to go ingame.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures.)
