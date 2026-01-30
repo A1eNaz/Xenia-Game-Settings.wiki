@@ -24,5 +24,5 @@ Press F5 to fix it.
     disable_context_promotion = true
     (Fixes animations and stops the game from crashing.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the player uniforms.)
