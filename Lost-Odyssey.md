@@ -20,11 +20,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 no fix that i know of unfortunately.
 
 ### Recommended Settings 🔧
-
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p)
-
     apu_max_queued_frames = 8
     (Stops the audio delay)
 
