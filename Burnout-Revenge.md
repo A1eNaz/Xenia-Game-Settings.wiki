@@ -19,5 +19,5 @@ Use this [PATCH](https://raw.githubusercontent.com/goldislead/game-patches/c31a2
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
