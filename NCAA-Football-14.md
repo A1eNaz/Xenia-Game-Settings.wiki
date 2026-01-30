@@ -20,5 +20,5 @@ None afaik
     disable_context_promotion = true
     (Fixes animations.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures.)
