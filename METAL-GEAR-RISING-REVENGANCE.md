@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio)
 
     query_occlusion_sample_lower_threshold = -1
