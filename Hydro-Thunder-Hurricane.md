@@ -17,9 +17,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the bright bloom at the cost of performance.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio.)
