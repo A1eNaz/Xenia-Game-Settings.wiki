@@ -21,5 +21,5 @@ Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Stops the game softlocking.)
