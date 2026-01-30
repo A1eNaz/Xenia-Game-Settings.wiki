@@ -21,7 +21,7 @@ None afaik.
     framerate_limit = 0
     (Unlocks FPS.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
 
     query_occlusion_sample_lower_threshold = -1
