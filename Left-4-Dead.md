@@ -21,12 +21,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     cl = "-dvd"
     (Boots the game)
 
-    readback_resolve = true
-    (Fixes the garbled text)
+    readback_resolve = "full"
+    (Fixes the garbled text.)
 
     break_on_unimplemented_instructions = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
     query_occlusion_sample_lower_threshold = 0
     query_occlusion_sample_upper_threshold = 0
-    (stops the lights rendering through the walls)
+    (stops the lights rendering through the walls.)
