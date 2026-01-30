@@ -27,5 +27,5 @@ Use the `patches` to fix it.
     (Fixes the 2D decals at the cost of performance)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes missing or broken audio)
