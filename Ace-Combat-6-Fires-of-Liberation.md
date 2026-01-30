@@ -18,16 +18,16 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Having high FPS breaks them, limiting the game to 60 or 30 FPS fixes it.
 
 ### Recommended Settings 🔧
-    use_new_decoder = "new"
     use_dedicated_xma_thread = false
-    (Fixes audio stuff for the most part)
+    xma_decoder = "new"
+    (Fixes audio stuff for the most part.)
 
     ac6_ground_fix = true
     (Fixes the ground textures being black.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
