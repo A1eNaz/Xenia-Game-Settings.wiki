@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the brightness of Forge Towers.)
 
     clear_memory_page_state = true
