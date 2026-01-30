@@ -20,7 +20,7 @@ None afaik
     framerate_limit = 120
     (Caps the FPS to 60.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the player uniforms.)
 
     clear_memory_page_state = true
