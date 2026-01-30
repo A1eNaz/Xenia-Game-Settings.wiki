@@ -17,14 +17,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Broken Reflections on cars.**<br>
-no fixes atm.
+no fixes atm on Canary but fixed on [Edge](https://github.com/has207/xenia-edge/releases).<br>
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    use_new_decoder = "new"
     (Fixes duplicating audio.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the broken vinyls at the cost of performance.)
 
     controller_hotkeys = true
