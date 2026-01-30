@@ -20,5 +20,5 @@ None afaik.
     gpu_allow_invalid_fetch_constants = true
     (Fixes transparency effects.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
