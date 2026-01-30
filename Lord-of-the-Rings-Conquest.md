@@ -21,5 +21,5 @@ None afaik.
     framerate_limit = 0
     (Unlocks FPS.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the brightness at the cost of performance.)
