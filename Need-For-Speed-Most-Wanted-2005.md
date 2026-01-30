@@ -23,17 +23,11 @@ No fix for the new decoder yet, best workaround is to disable SFX and car SFX th
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
-
-    enable_host_guest_stack_synchronization = false
-    (+4% FPS increase)
-
-    internal_display_resolution = 2-5
-    (+20% FPS increase)
+    (Unlocks FPS.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes audio stuff for the most part but not fully)
+    use_new_decoder = "new"
+    (Fixes audio stuff for the most part but not fully.)
 
-    readback_resolve = true
-    (Fixes the bright bloom at the cost of performance)
+    readback_resolve = "fast"
+    (Fixes the bright bloom.)
