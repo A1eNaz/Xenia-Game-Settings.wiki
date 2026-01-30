@@ -19,7 +19,7 @@ set `readback_resolve` to `"fast"`.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes the missing music but results in buzzing instead.)
 
     readback_resolve = "fast"
