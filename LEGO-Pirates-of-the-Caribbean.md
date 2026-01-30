@@ -20,5 +20,5 @@ Even when using new decoder, audio inevitably dies.<br>
 Save file is needed to go ingame.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the graphics from exploding at the cost of performance.)
