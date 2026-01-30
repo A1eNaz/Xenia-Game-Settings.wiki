@@ -27,7 +27,7 @@ None afaik
     protect_zero = false
     (Possibly fixes crashes of some sort.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes gamma.)
 
     mount_cache = false
