@@ -20,7 +20,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
     framerate_limit = 120
