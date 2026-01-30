@@ -21,5 +21,5 @@ None afaik
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the lighting/shadows.)
