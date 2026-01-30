@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
 
     use_fuzzy_alpha_epsilon = true
