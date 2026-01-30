@@ -26,7 +26,7 @@ Press `F5` to fix it.
     query_occlusion_sample_lower_threshold = -1
     (Stops the lights rendering through the walls)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the darker gamma at the cost of performance)
 
     controller_hotkeys = true
