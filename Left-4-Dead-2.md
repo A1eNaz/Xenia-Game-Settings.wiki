@@ -12,21 +12,21 @@
     Match with Others?        ✅
     Works on Public Servers?  ✅
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
-    (Fixes the garbled text)
+    readback_resolve = "full"
+    (Fixes the garbled text.)
 
     break_on_unimplemented_instructions = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
     cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
-    (Removes motion blur and uncaps the menu FPS)
+    (Removes motion blur and uncaps the menu FPS.)
 
     cl = "-novid"
-    (Skips intro)
+    (Skips intro.)
