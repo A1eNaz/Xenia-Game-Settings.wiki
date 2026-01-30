@@ -27,5 +27,5 @@ None afaik
     disable_context_promotion = true
     (Stops the game becoming Australian [Upside down models])
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the darker gamma at the cost of performance)
