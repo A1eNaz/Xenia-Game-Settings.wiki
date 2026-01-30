@@ -36,7 +36,7 @@ This needs to be done only once per emulator run, but make sure to do it before 
     apu_max_queued_frames = 4
     (Stops the audio delay.)
 
-    readback_resolve = "none"
+    readback_resolve = "fast"
     (improves performance.)
 
     protect_zero = false
