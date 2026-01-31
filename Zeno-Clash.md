@@ -1,4 +1,4 @@
-<img align="right" width="267" height="400" src="https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Covers/Zeno%20Clash%20UE.png"><br>
+<img align="right" width="267" height="400" src="https://shared.steamstatic.com/store_item_assets/steam/apps/22200/library_600x900_2x.jpg?t=1632407730"><br>
 # Description 📄<br>
 **In the land of Zenozoik, the city of Halstedom is ruled by a powerful clan, one which Ghat has betrayed by killing Father-Mother, the clan's leader. As Ghat, you'll have to face your brothers and sisters, insane anarchists and other enemies, in order to escape in this unique first-person puncher. The bare-knuckled brawl to reach the truth has just begun.**<br>
 # Tools 🔧<br>
@@ -20,7 +20,7 @@ None afaik
     break_on_unimplemented_instructions = false
     (Stops the game from crashing.)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (Fixes the broken text at the cost of performance.)
 
     scribble_heap = true
