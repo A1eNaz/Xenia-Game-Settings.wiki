@@ -21,5 +21,5 @@ None afaik
     readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
 
-    protect_zero = false
+    disassemble_functions = true
     (Stops the game from crashing.)
