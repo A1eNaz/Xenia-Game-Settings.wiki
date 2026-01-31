@@ -25,5 +25,5 @@ Recommended to cap the game to 60 or 30 FPS.<br>
     framerate_limit = 120
     (Caps the FPS to 60.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the gamma at the cost of performance.)
