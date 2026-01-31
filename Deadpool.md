@@ -26,5 +26,5 @@ Cap the FPS to 30 with RivaTuner.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes missing or broken audio)
