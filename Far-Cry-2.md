@@ -19,7 +19,7 @@ FPS higher than 90 causes this, it's recommended to play on 60 instead.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
     vsync = false
