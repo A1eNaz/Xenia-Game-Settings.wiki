@@ -20,9 +20,5 @@ None afaik
     Copy ZoE1_ProjectFinal.xex to ZoE1's Folder and play it there
     Copy ZoE2_ProjectFinal.xex to ZoE2's Folder and play it there
 
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p)
-
     clear_memory_page_state = true
     (Fixes warped graphics in game)
