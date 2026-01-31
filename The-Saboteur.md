@@ -17,12 +17,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes missing or broken audio.)
+
     depth_float24_convert_in_pixel_shader = true
     (Fixes the dark areas.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes missing or broken audio.)
