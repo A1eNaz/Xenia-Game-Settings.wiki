@@ -19,7 +19,7 @@ even with `new_decoder` enabled, the game audio will die after a while. :(
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    xma_decoder = "new"
     (Fixes missing or broken audio for a bit longer.)
 
     clear_memory_page_state = true
