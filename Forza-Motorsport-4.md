@@ -29,7 +29,7 @@ None afaik
     (Fixes road texture and thumbnails of cars.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes audio stuff.)
 
     vsync = false
