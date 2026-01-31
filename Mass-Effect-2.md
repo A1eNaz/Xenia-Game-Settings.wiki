@@ -20,12 +20,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes missing or broken audio)
+
     framerate_limit = 120
     (Caps the FPS to 60)
 
     render_target_path_d3d12 = "rov"
     (Fixes the 2D decals at the cost of performance)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = "new"
-    (Fixes missing or broken audio)
