@@ -21,5 +21,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
