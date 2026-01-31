@@ -21,5 +21,5 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
-    use_new_decoder = false
+    xma_decoder = "old"
     (Stops the game from freezing.)
