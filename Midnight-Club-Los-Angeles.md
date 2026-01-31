@@ -21,7 +21,7 @@ no fixes atm on Canary but fixed on [Edge](https://github.com/has207/xenia-edge/
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes duplicating audio.)
 
     readback_resolve = "fast"
