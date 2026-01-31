@@ -21,7 +21,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
-    use_new_decoder = false
+    xma_decoder = "old"
     (Required to hear GPS and Police radio.)
 
     query_occlusion_sample_lower_threshold = 700
