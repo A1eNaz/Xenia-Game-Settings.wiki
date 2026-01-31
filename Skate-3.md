@@ -18,6 +18,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "old"
+    (Stops the audio from cutting. Untested)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
