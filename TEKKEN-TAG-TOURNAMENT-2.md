@@ -18,15 +18,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 don't bother playing this game on xenia atm.
 
 ### Recommended Settings 🔧
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p)
-
     time_scalar = 4
     (Makes the game start.)
 
-    readback_resolve = true
-    (Fixes the black clothing on characters.)
+    readback_resolve = "full"
+    (Fixes the black clothing on characters but performance will be reduced.)
 
     protect_zero = false
     (Stops the game from crashing.)
