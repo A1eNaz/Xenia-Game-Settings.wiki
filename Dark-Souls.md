@@ -22,5 +22,5 @@ No fixes unfortunately.
     (Fixes the gamma and missing character portrait.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes audio stuff.)
