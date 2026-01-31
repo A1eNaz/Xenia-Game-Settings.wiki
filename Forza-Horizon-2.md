@@ -29,7 +29,7 @@ having high fps breaks it, limiting fps to 30 fixes it
     (Turn off Readback_Resolve with A + Guide Button when the car thumbnails work.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes audio stuff.)
 
     vsync = false
