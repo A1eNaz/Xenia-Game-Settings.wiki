@@ -21,7 +21,7 @@ use `Netplay Builds`.<br>
     disable_context_promotion = true
     (Fixes broken collisions.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the brightness at the cost of performance.)
 
     scribble_heap = true
