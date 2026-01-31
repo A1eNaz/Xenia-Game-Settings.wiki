@@ -14,9 +14,16 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Upscaling results in broken graphics.**<br>
+Can be fixed by quitting and restarting the area.<br>
+* **Aim sensitivity and video volume sliders go back to full when restarting Xenia.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "fake"
+    (Fixes the Tiamat bossfight and possibly other areas that require sticky bombs to be attached to enemies.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
