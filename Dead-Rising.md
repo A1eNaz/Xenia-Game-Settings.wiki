@@ -21,7 +21,7 @@ Even when using new decoder, audio inevitably dies.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes missing or broken audio)
 
     render_target_path_d3d12 = "rov"
