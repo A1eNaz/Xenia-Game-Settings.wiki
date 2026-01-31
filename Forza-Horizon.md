@@ -33,7 +33,7 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     (Turn off Readback_Resolve with A + Guide Button when the car thumbnails work.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes audio stuff.)
 
     clear_memory_page_state = true
