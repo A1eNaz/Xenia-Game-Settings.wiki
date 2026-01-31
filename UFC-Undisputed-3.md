@@ -18,8 +18,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = true
-    (Fixes the textures.)
+    readback_resolve = "full"
+    (Fixes CAF textures afaik.)
 
     clear_memory_page_state = true
     (Fixes warped graphics ingame.)
