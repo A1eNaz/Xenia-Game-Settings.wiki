@@ -13,16 +13,16 @@
     Match with Others?        ✅
     Works on Public Servers?  ✅
     Local Servers Only?       ❌
-    Systemlink Working?       ✅ No servers required.
+    Systemlink Working?       ✅
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 None afaik
 
 ### Recommended Settings 🔧
-    framerate_limit = 120
-    (Caps the FPS to 60)
-
     use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes missing or broken audio)
+    xma_decoder = "new"
+    (Fixes missing or broken audio.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
