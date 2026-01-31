@@ -18,16 +18,16 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 It's `not worth playing this game on Xenia for now.`
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes music not playing in the background.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
 
-    use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes music not playing in the background.)
-
     clear_memory_page_state = true
     (fixes warped graphics ingame.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (fixes the broken lighting, yet to confirm.)
