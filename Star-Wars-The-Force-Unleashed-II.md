@@ -20,11 +20,11 @@ None afaik
     scribble_heap = true
     (Makes the game start.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
     render_target_path_d3d12 = "rov"
