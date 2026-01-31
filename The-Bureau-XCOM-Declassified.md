@@ -21,10 +21,10 @@ Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the save data image, could reduce performance but not thoroughly tested.)
 
     cl = "-nostartupmovies"
