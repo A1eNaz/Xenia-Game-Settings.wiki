@@ -27,5 +27,5 @@ no fixes even with new decoder.
     (Unlocks FPS.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Delays cutscenes from getting stuck but not entirely.)
