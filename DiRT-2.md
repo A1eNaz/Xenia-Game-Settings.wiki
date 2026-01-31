@@ -24,5 +24,5 @@ None afaik
     use_new_decoder = "master"
     (Stops the game from freezing on certain races)
 
-    readback_resolve = "fast"
+    readback_resolve = "full"
     (Fixes brightness and water reflections at the cost of performance.)
