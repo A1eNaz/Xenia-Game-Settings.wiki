@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Menu track skips a few seconds on pause menu.**<br>
 * **Stuttering on some sound effects (even when using XMA Audio Decoder).**<br>
 * **Doyle's portrait on the phone that Jack picks up on the first mission looks blue on a few camera angles.**<br>
-* **Water looks funny (see screenshot).**<br>
+* **Water looks funny.**<br>
 * **Flickering on some foliage LOD.**<br>
 * **Buggy engine sound can only be heard on the right sound channel.**<br>
 * **Results screen is full of artifacts.**<br>
