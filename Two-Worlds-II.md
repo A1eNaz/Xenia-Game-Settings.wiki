@@ -18,7 +18,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Either use [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton/releases) or disable it.
 
 ### Recommended Settings 🔧
-    readback_resolve = true
+    readback_resolve = "full"
     (fixes the broken graphics.)
 
     vsync = false
