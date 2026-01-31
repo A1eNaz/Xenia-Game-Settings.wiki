@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**you probably get a better time playing the Definitive Edition instead.**
+**you'll get a better time playing the Definitive Edition instead.**
 
 ### Recommended Settings 🔧
     clear_memory_page_state = true
