@@ -20,10 +20,6 @@ no fixes unfortunately.
 ### Recommended Settings 🔧
     clear_memory_page_state = true
     (Fixes warped graphics on characters)
-    
-    draw_resolution_scale_x = 2
-    draw_resolution_scale_y = 2
-    (Upscales the game to 1440p)
 
     framerate_limit = 0
     (Only required for Netplay when the game runs in slow motion)
