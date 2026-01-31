@@ -22,7 +22,7 @@ None afaik
     (Unlocks FPS.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
     clear_memory_page_state = true
