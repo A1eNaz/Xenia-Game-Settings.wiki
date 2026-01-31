@@ -26,7 +26,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     (Fixes audio delay.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
+    xma_decoder = "new"
     (Fixes music not playing in the background.)
 
     clear_memory_page_state = true
