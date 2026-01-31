@@ -14,11 +14,19 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **Graphics get corrupted over time.**<br>
+Restarting Xenia fixes it.<br>
+* **Game has corrupt text.**<br>
+`clear_memory_page_state = true` doesn't fix this issue, you have to keep `pressing F5` everytime.
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Prevents delay between dialogue.)
+
     readback_resolve = "full"
     (Stops the game from hanging during the intro.)
 
-    controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+    query_occlusion_sample_lower_threshold = 0
+    query_occlusion_sample_upper_threshold = 0
+    (Fixes lens flares. needs more testing)
