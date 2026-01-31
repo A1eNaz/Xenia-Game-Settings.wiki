@@ -17,4 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    none afaik
+    gpu_allow_invalid_fetch_constants = false
+    (Fixes the broken text in menus. Untested)
