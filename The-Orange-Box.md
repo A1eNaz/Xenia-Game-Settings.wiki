@@ -27,7 +27,7 @@ None afaik
     query_occlusion_sample_lower_threshold = -1
     (fixes bleeding lights from the wall)
 
-    readback_resolve = true
+    readback_resolve = "fast"
     (fixes broken text at the slight cost of performance)
 
     cl = "-dvd -game hl2"
