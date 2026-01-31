@@ -21,13 +21,13 @@ Either turn off post processing with `patches` or turn on `readback_resolve`<br>
 No fix for the new decoder yet, best workaround is to disable SFX and car SFX then re-enable after the race.
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes audio stuff for the most part but not fully.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = "new"
-    (Fixes audio stuff for the most part but not fully.)
 
     readback_resolve = "fast"
     (Fixes the bright bloom.)
