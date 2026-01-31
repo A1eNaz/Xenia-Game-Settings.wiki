@@ -25,7 +25,7 @@ no fixes for this atm, the crashing varies from minutes to hours.
     query_occlusion_sample_lower_threshold = -1
     (Fixes the lights shining through the walls.)
 
-    readback_resolve = true
+    readback_resolve = "full"
     (Fixes the missing textures.)
 
     protect_zero = false
