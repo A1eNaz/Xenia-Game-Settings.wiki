@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
     render_target_path_d3d12 = "rov"
