@@ -18,10 +18,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Using new decoder causes this issue.
 
 ### Recommended Settings 🔧
+    use_dedicated_xma_thread = false
+    xma_decoder = "new"
+    (Fixes missing or broken audio.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
-
-    use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes missing or broken audio.)
