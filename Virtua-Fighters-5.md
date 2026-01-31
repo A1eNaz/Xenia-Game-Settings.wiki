@@ -18,8 +18,8 @@ None afaik.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
-    (Fixes missing or broken audio)
+    xma_decoder = "new"
+    (Fixes missing or broken audio.)
 
     apu_max_queued_frames = 8
     (Stops the audio delay.)
