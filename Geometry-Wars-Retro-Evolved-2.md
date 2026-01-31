@@ -18,11 +18,11 @@ None afaik
 
 ### Recommended Settings 🔧
     apu_max_queued_frames = 8
-    (Stop audio delay)
+    (Stop audio delay.)
 
     use_dedicated_xma_thread = false
-    use_new_decoder = "new"
-    (Fixes missing or broken audio)
+    xma_decoder = "new"
+    (Fixes missing or broken audio.)
 
     internal_display_resolution = 16
-    (Renders the game at 1080p natively)
+    (Renders the game at 1080p.)
