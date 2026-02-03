@@ -17,7 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    readback_resolve = "fast"
+    readback_resolve = "full"
     (Fixes the brightness.)
 
     vsync = false
