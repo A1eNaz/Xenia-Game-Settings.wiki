@@ -20,3 +20,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 ### Recommended Settings 🔧
     ignore_offset_for_ranged_allocations = true
     (Stops the game from crashing.)
+
+    gpu = "vulkan"
+    (Fixes the vertex explosions that appears in D3D12.)
