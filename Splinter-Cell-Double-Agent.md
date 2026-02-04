@@ -23,3 +23,6 @@ None afaik
 
     protect_zero = false
     (Stops the game from crashing.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
