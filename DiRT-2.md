@@ -26,3 +26,6 @@ None afaik
 
     readback_resolve = "full"
     (Fixes brightness and water reflections at the cost of performance.)
+
+    readback_resolve = "none"
+    (Fixes the water textures but brightness and water reflections are broken.)
