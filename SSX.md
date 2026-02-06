@@ -22,4 +22,5 @@ None afaik
     (Fixes the textures at the cost of performance.)
 
     disassemble_functions = true
+    protect_zero = false
     (Stops the game from crashing.)
