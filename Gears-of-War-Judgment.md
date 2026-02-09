@@ -6,6 +6,7 @@
 [Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4D530A26%20-%20Gears%20of%20War%20Judgment.patch.toml)<br>
 [Title Update 4](https://github.com/xenia-canary/game-patches/blob/main/patches/4D530A26%20-%20Gears%20of%20War%20Judgment%20(TU4).patch.toml)<br><br>
 `PLUGINS/TOOLS`<br>
+[Ultrawide Support Patch](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Game%20FIles/GOW%20Judgment%20Ultrawide%20Support%20Patch.zip)<br>
 [Mouse & Keyboard](https://github.com/marinesciencedude/xenia-canary-mousehook/releases)
 
 # Local/Online Multiplayer 🎮
