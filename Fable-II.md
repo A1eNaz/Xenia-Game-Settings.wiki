@@ -25,8 +25,8 @@ Use the `patches` to fix it.
     clear_memory_page_state = true
     (Fixes warped graphics in game)
 
-    readback_resolve = "full"
-    (Fixes the texture morphing but the performance will be diminished.)
+    readback_resolve = "fast"
+    (Fixes the texture morphing at a slight cost of performance.)
 
     controller_hotkeys = true
     (to turn off RR once the textures are working properly.)
