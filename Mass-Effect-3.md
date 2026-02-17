@@ -21,10 +21,13 @@ None afaik
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
-    (Fixes missing or broken audio)
+    (Fixes missing or broken audio.)
+
+    readback_memexport = false
+    (Improves performance.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     gpu_allow_invalid_fetch_constants = true
     (Renders FMVs and Shepard's face.)
