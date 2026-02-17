@@ -23,4 +23,7 @@ Having Unlocked FPS causes this issue.
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    readback_memexport = false
+    (Improves performance.)
