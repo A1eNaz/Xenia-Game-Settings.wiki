@@ -25,6 +25,9 @@ Unless you `use NVIDIA Driver 522.25`, it is not recommended to play this game a
     vsync = false
     (Unlocks FPS.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     render_target_path_d3d12 = "rov"
     (Fixes the dark brightness but HORRIBLE shader compilation.)
 
