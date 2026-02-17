@@ -19,10 +19,13 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    readback_memexport = false
+    (Improves performance.)
 
     launch_module = "Yeti_Final_Xenon.xex"
-    (Launches the Single-Player)
+    (Launches the Single-Player.)
 
     launch_module = "GRAW2Xbox 360_Release.xex"
-    (Launches the Multiplayer)
+    (Launches the Multiplayer.)
