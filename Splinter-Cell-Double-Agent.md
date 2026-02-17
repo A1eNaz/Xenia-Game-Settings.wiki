@@ -21,6 +21,9 @@ None afaik
     xma_decoder = "new"
     (Fixes audio related crashes.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     protect_zero = false
     (Stops the game from crashing.)
 
