@@ -22,3 +22,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 ### Recommended Settings 🔧
     disassemble_functions = true
     (Delays boot but prevents the timing bug.)
+
+    readback_memexport = false
+    (Improves performance.)
