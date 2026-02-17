@@ -26,5 +26,8 @@ Use the `PATCHES.`
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     framerate_limit = 120
     (Caps the FPS to 60)
