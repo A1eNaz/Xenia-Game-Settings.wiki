@@ -24,3 +24,6 @@ disable `disable_context_promotion` or delete the `cache_host` folder.
 ### Recommended Settings 🔧
     disable_context_promotion = true
     (Fixes animations at the cost of performance.)
+
+    readback_memexport = false
+    (Improves performance.)
