@@ -28,5 +28,8 @@ Use the `PATCHES` to fix it.
     framerate_limit = 0
     (Unlocks FPS)
 
+    readback_memexport = false
+    (Improves performance.)
+
     apu_max_queued_frames = 8
     (Stops audio delay)
