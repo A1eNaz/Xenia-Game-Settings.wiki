@@ -22,5 +22,8 @@ None afaik.
     render_target_path_d3d12 = "rov"
     (Fixes the dark brightness of the game but performance could be terrible.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     cl = "-nostartupmovies"
     (Skips intro)
