@@ -19,11 +19,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 none afaik
 
 ### Recommended Settings 🔧
-    launch_module = "sp.xex"
-    (Launches the Single-Player)
+    readback_memexport = false
+    (Improves performance.)
 
     framerate_limit = 120
     (Caps the FPS to 60)
 
     readback_resolve = "fast"
     (Fixes colorful artifacts at the cost of performance.)
+
+    launch_module = "sp.xex"
+    (Launches the Single-Player)
