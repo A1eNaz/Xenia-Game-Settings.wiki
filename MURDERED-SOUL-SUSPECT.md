@@ -21,6 +21,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
+    readback_memexport = false
+    (Improves performance.)
+
     render_target_path_d3d12 = "rov"
     (Fixes the fog issues.)
 
