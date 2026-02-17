@@ -21,6 +21,9 @@ None afaik
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
