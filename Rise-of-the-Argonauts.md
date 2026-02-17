@@ -19,6 +19,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
  Use the `PATCHES` provided or the `display_resolution setting`.
 
 ### Recommended Settings 🔧
+    readback_memexport = false
+    (Improves performance.)
+
     internal_display_resolution = 5
     (Fixes the black shading.)
 
