@@ -22,5 +22,8 @@ no fixes unfortunately
     framerate_limit = 0
     (Unlocks FPS)
 
+    readback_memexport = false
+    (Improves performance.)
+
     clear_memory_page_state = true
     (Fixes broken textures.)
