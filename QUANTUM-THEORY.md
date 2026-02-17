@@ -19,3 +19,6 @@ None afaik
 ### Recommended Settings 🔧
     use_fuzzy_alpha_epsilon = true
     (Fixes the noise in game.)
+
+    readback_memexport = false
+    (Improves performance.)
