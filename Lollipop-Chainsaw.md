@@ -22,3 +22,6 @@ None afaik.
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
+
+    readback_memexport = false
+    (Improves performance.)
