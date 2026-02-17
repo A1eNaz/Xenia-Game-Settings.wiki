@@ -25,3 +25,6 @@ Use the `PATCHES` to fix it.
 
     protect_zero = false
     (Stops the game from crashing.)
+
+    readback_memexport = false
+    (Improves performance.)
