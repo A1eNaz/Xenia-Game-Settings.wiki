@@ -20,6 +20,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
+    readback_memexport = false
+    (Improves performance.)
+
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
