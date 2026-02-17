@@ -18,4 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    none afaik
+    readback_memexport = false
+    (Improves performance.)
