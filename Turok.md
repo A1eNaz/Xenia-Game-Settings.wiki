@@ -19,6 +19,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
+    readback_memexport = false
+    (Improves performance.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
