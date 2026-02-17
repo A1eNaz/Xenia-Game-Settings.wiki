@@ -23,3 +23,6 @@ even with the new decoder, game will crash either way on this emulator. :(
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
+
+    readback_memexport = false
+    (Improves performance.)
