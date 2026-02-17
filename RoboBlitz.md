@@ -19,3 +19,6 @@ None afaik
 ### Recommended Settings 🔧
     readback_resolve = "full"
     (Fixes brightness at the cost of performance.)
+
+    readback_memexport = false
+    (Improves performance.)
