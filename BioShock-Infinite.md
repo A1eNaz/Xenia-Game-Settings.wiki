@@ -23,3 +23,6 @@ Use the `PATCHES` to fix it.
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Stops the game softlocking.)
+
+    readback_memexport = false
+    (Improves performance.)
