@@ -21,7 +21,10 @@ no fix that i know of unfortunately.
 
 ### Recommended Settings 🔧
     apu_max_queued_frames = 8
-    (Stops the audio delay)
+    (Stops the audio delay.)
+
+    readback_memexport = false
+    (Improves performance.)
 
     render_target_path_d3d12 = "rov"
-    (Fixes broken character models)
+    (Fixes broken character models.)
