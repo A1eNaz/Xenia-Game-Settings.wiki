@@ -21,3 +21,6 @@ None afaik
 ### Recommended Settings 🔧
     gpu_allow_invalid_fetch_constants = true
     (Fixes clouds and slow-mo headshots.)
+
+    readback_memexport = false
+    (Improves performance.)
