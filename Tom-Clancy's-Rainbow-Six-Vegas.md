@@ -22,6 +22,9 @@ It's `not worth playing this game on Xenia for now.`
     xma_decoder = "new"
     (Fixes music not playing in the background.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS)
