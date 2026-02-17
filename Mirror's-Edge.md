@@ -19,4 +19,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
-    none afaik
+    readback_memexport = false
+    (Improves performance.)
