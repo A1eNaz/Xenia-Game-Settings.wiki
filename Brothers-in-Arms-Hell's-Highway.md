@@ -17,5 +17,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    readback_memexport = false
+    (Improves performance.)
+
     render_target_path_d3d12 = "rov"
     (Fixes the decals.)
