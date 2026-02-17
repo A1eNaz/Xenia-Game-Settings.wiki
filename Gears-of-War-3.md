@@ -27,6 +27,9 @@ Checkpoints may break in the game, `Restarting the chapter` seems to fix it.
     framerate_limit = 0
     (Unlocks FPS)
 
+    readback_memexport = false
+    (Improves performance.)
+
     protect_zero = false
     (Stops the game from freezing)
 
