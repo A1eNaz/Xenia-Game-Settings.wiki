@@ -25,6 +25,9 @@ Use the `patches` to fix it.
     xma_decoder = "new"
     (Fixes missing or broken audio)
 
+    readback_memexport = false
+    (Improves performance.)
+
     internal_display_resolution = 2-5
     (Fixes the black tiling)
 
