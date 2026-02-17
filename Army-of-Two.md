@@ -22,6 +22,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `PATCHES` provided.
 
 ### Recommended Settings 🔧
+    readback_memexport = false
+    (Improves performance.)
+
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
 
