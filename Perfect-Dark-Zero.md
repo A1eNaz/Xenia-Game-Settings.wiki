@@ -17,7 +17,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Choppy Audio.**<br>
+Pause the game for ~5 seconds.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
