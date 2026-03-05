@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-none afaik.
+* **Game isn't stable afaik.**
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
