@@ -3,7 +3,7 @@
 **Eleven years ago a horrific fire took Alice’s family from her and left her mind horrifically scarred. Afterwards she was confined to Rutledge Asylum, where she struggled to confront her demons by slipping further into her fantasy world of Wonderland. Now, after ten years, she has finally secured her release—yet she still bears the heavy psychological burden of that tragic event.**<br>
 # Tools 🔧<br>
 `PATCHES`<br>
-[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/45410916%20-%20Alice%20Madness%20Returns.patch.toml)<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/45410916%20-%20Alice%20Madness%20Returns.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
