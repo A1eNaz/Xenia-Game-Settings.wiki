@@ -2,7 +2,8 @@
 # Description 📄<br>
 **What begins as a simple rescue mission becomes the battleground of a new war as alien invaders swarm over a North Korean island chain. Armed with a powerful Nanosuit, become invisible to stalk enemy patrols, or boost your strength to lay waste to vehicles. An advanced AI controls your enemies, so play smart. One wrong move out here could be your last.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/45410968%20-%20Crysis.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
