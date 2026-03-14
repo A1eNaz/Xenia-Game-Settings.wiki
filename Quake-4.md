@@ -2,7 +2,9 @@
 # Description 📄<br>
 **In a desperate war for Earth’s survival, against an unrelenting alien enemy, the only way to defeat them is to become one of them. Armed with advanced weaponry and vehicles and aided by an elite squad of marines, you take the battle to the heart of the Strogg home planet and become Earth’s only hope for victory.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/415607D2%20-%20Quake%204.patch.toml)<br>
+[Germany Patch](https://github.com/xenia-canary/game-patches/blob/main/patches/415607D7%20-%20Quake%204%20(Germany).patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
