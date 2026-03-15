@@ -20,5 +20,8 @@ None afaik.
     readback_resolve = "full"
     (Fixes the broken HUD.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     framerate_limit = 120
     (Caps the FPS to 60.)
