@@ -24,5 +24,8 @@ Use the `PATCHES` to fix it.
     xma_decoder = "new"
     (Prevents softlocks.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     cl = "-nostartupmovies"
     (Skips intro videos.)
