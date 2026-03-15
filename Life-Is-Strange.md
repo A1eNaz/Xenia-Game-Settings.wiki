@@ -22,3 +22,6 @@ Use the `PATCHES` to fix it.
 ### Recommended Settings 🔧
     cl = "-nostartupmovies"
     (Skips intro videos.)
+
+    readback_memexport = false
+    (Improves performance.)
