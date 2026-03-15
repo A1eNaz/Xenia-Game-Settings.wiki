@@ -22,5 +22,8 @@ Use the `PATCHES` to fix it or change the `internal_display_resolution`.
     cl = "-nostartupmovies"
     (Skips intro videos.)
 
+    readback_memexport = false
+    (Improves performance.)
+
     internal_display_resolution = 5
     (Fixes the black tiling.)
