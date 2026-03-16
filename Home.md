@@ -550,7 +550,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/16a50d670cfa9afa1ebd0022240fb0f9/32/48x48.png) [WWE SmackDown vs. Raw 2008](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/WWE-SmackDown-vs.-Raw-2008)
 ## ![](https://cdn2.steamgriddb.com/icon/35f27037d233966a4a849da1e3123cb9/32/48x48.png) [WWE SmackDown vs. Raw 2009](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/WWE-SmackDown-vs.-Raw-2009)
 ## ![](https://cdn2.steamgriddb.com/icon/67967c07b2e94e8b169717ade98b5b2b/32/48x48.png) [X-MEN Destiny](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/X%E2%80%90Men-Destiny)
-## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Zeno%20Clash%20UE.png) [Zeno Clash UE](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Zeno-Clash-UE)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Zeno%20Clash.png) [Zeno Clash](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Zeno-Clash)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ZI%20EX%20NEO.png) [Zoids Infinity EX NEO](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Zoids-Infinity-EX-NEO)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Zoo%20Tycoon.png) [Zoo Tycoon](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Zoo-Tycoon)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/ZA%20NDA.png) [Zombie Apocalypse Never Die Alone](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Zombie-Apocalypse-Never-Die-Alone)
