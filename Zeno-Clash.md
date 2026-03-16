@@ -14,14 +14,17 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Stages set during dark are darker compared to real hardware.**<br>
+No fixes for it unfortunately.<br>
+* **Text bugs out and letters are mismatched or gone.**<br>
+Pressing `F5` and enabling `clear_memory_page_state` doesn't work.
 
 ### Recommended Settings 🔧
     break_on_unimplemented_instructions = false
     (Stops the game from crashing.)
 
     readback_resolve = "fast"
-    (Fixes the broken text at the cost of performance.)
+    (Renders the text.)
 
     scribble_heap = true
     (Makes the game start.)
