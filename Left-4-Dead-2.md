@@ -16,7 +16,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Stages set during dark are darker compared to real hardware.**<br>
+No fixes for it unfortunately.<br>
 
 ### Recommended Settings 🔧
     readback_resolve = "full"
