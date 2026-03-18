@@ -14,9 +14,14 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
+* **Flickering intro videos.**<br>
+press `F5` or enable `clear_memory_page_state`.<br>
 * **Gameplay graphics do not render.**<br>
 Only text and HUD is rendered, no settings will fix the ingame graphics.
 
 ### Recommended Settings 🔧
     readback_memexport = false
     (Improves performance.)
+
+    clear_memory_page_state = true
+    (Fixes the flickering intro videos.)
