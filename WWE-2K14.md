@@ -24,5 +24,8 @@ could be an issue with vulkan afaik.<br>
     ignore_offset_for_ranged_allocations = true
     (Prevents the game from crashing.)
 
+    readback_resolve = "fast"
+    (Fixes the wrestlers/managers outfits.)
+
     gpu_allow_invalid_fetch_constants = true
     (Fixes transparency effects.)
