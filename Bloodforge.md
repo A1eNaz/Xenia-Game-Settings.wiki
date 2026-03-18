@@ -20,4 +20,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Capping the FPS to 60FPS seems fine.
 
 ### Recommended Settings 🔧
-    None afaik.
+    readback_memexport = false
+    (Improves performance.)
