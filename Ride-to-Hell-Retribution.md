@@ -2,7 +2,8 @@
 # Description 📄<br>
 **It's time for revenge! Jake Conway has just returned home from Vietnam when his younger brother is brutally murdered by a rival biker gang called “The Devil’s Hand”. Set in the outlaw era of America's Sixties, Jake takes on anyone or anything standing in the way of his bloody revenge fest - on bike, on foot and on fire. Join the Retribution!**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/4B4D07E9%20-%20Ride%20to%20Hell%20Retribution.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
