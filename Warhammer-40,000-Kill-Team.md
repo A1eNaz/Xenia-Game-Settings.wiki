@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Join the fight in Warhammer 40,000 as an Elite Space Marine on a mission to assault an Ork Kroozer. Battle Orks and Tyranids, team up in 2-player co-op, and unlock the exclusive Power Sword for Warhammer 40,000: Space Marine!**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/58410B52%20-%20Warhammer%2040%2C000%20Kill%20Team.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ❌
