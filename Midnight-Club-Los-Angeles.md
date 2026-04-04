@@ -22,7 +22,7 @@ no fixes atm on Canary but fixed on [Edge](https://github.com/has207/xenia-edge/
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
-    (Fixes duplicating audio.)
+    (Fixes the radio's duplicating audio.)
 
     readback_resolve = "fast"
     (Fixes the broken vinyls at the cost of performance.)
