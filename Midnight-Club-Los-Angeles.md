@@ -27,8 +27,5 @@ no fixes atm on Canary but fixed on [Edge](https://github.com/has207/xenia-edge/
     readback_resolve = "fast"
     (Fixes the broken vinyls at the cost of performance.)
 
-    controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button when the vinyl works.)
-
     query_occlusion_sample_lower_threshold = -1
     (stops the lights rendering through the walls)
