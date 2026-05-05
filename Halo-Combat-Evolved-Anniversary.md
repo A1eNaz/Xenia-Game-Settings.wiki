@@ -21,3 +21,6 @@ No fixes for this atm, use the classic graphics instead.
 ### Recommended Settings 🔧
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
+
+    query_occlusion_querybatch_range = 256
+    (Fixes remastered graphics.)
