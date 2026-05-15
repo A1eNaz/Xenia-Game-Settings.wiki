@@ -28,6 +28,9 @@ No fixes for it unfortunately.<br>
     break_on_unimplemented_instructions = false
     (Stops the game from crashing.)
 
+    gamma_render_target_as_unorm16 = false
+    (fixes the brightness on D3D12.)
+
     query_occlusion_sample_lower_threshold = 0
     query_occlusion_sample_upper_threshold = 0
     (stops the lights rendering through the walls.)
