@@ -29,5 +29,8 @@ No fixes for it unfortunately.<br>
     cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
     (Removes motion blur and uncaps the menu FPS.)
 
+    gamma_render_target_as_unorm16 = false
+    (fixes the brightness on D3D12.)
+
     cl = "-novid"
     (Skips intro.)
