@@ -18,11 +18,11 @@ None afaik
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    use_new_decoder = true
+    xma_decoder = "new"
     (Fixes missing or broken audio.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
-    readback_resolve = true
-    (Fixes the gamma at the cost of performance.)
+    readback_resolve = "fast"
+    (Fixes the broken shadows and lighting.)
