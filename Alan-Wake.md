@@ -23,5 +23,5 @@ None afaik
     render_target_path_d3d12 = "rov"
     (Fixes blurriness when aiming/dodging.)
 
-    query_occlusion_sample_lower_threshold = 1
-    (Makes lens flares nearly invisible.)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
