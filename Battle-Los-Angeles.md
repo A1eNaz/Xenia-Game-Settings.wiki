@@ -23,5 +23,5 @@ None afaik.
     readback_resolve = "full"
     (Fixes the brightness at the cost of performance.)
 
-    query_occlusion_sample_lower_threshold = -1
-    (Removes the lens flares.)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
