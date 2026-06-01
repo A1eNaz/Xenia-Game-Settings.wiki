@@ -29,6 +29,9 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     readback_resolve = "full"
     (Fixes designs and thumbnails of cars at the cost of performance.)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button when the car thumbnails work.)
 
