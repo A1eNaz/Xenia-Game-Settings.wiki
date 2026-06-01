@@ -22,4 +22,7 @@ None afaik
     (Unlocks FPS.)
 
     render_target_path_d3d12 = "rov"
-    (Fixes the lighting)
+    (Fixes the lighting.)
+
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares and popping geometry.)
