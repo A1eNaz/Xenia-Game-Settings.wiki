@@ -28,6 +28,10 @@ Use the `PATCHES` to fix it.
     framerate_limit = 0
     (Unlocks FPS)
 
+    query_occlusion_querybatch_range = 256
+    occlusion_query = "fake"
+    (fixes unoccluded lens flares and flickering textures.)
+
     readback_memexport = false
     (Improves performance.)
 
