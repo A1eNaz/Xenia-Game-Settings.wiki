@@ -22,6 +22,9 @@ None afaik
     readback_memexport = false
     (Improves performance.)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     render_target_path_d3d12 = "rov"
     (Fixes the decals.)
 
@@ -30,6 +33,3 @@ None afaik
 
     framerate_limit = 120
     (Caps the FPS to 60.)
-
-    query_occlusion_sample_lower_threshold = 1
-    (Makes lens flares nearly invisible.)
