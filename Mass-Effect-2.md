@@ -22,13 +22,17 @@ Use the `patches` to fix it.
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
-    (Fixes missing or broken audio)
+    (Fixes missing or broken audio.)
 
     readback_memexport = false
     (Improves performance.)
 
+    occlusion_query_sample_count_saturation = 0.85
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
+
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     render_target_path_d3d12 = "rov"
-    (Fixes the 2D decals at the cost of performance)
+    (Fixes the 2D decals at the cost of performance.)
