@@ -23,6 +23,9 @@ Use the `PATCHES` to fix it.
     readback_memexport = false
     (Improves performance.)
 
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
+
     framerate_limit = 120
     (Caps the FPS to 60.)
 
