@@ -29,6 +29,5 @@ None afaik.
     cl = "-nostartupmovies"
     (Skips intro.)
 
-    query_occlusion_sample_upper_threshold = 80
-    query_occlusion_sample_upper_threshold = 100
-    (Fixes the missing textures.)
+    occlusion_query = "fake"
+    (Avoids rendering and stability issues.)
