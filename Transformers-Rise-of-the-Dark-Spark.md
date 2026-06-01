@@ -20,3 +20,6 @@ None afaik.
 ### Recommended Settings 🔧
     readback_memexport = false
     (Improves performance.)
+
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
