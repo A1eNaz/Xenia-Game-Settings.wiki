@@ -23,11 +23,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Press `F5` to fix it.
 
 ### Recommended Settings 🔧
-    query_occlusion_sample_lower_threshold = -1
-    (Stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
 
     readback_resolve = "full"
-    (Fixes the darker gamma at the cost of performance)
+    (Fixes the darker gamma at the cost of performance.)
 
     controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds.)
