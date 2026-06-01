@@ -24,7 +24,10 @@ None afaik.
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
 
     readback_memexport = false
     (Improves performance.)
