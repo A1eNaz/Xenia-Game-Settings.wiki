@@ -22,9 +22,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `patches` to fix it.
 
 ### Recommended Settings 🔧
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
-    (Stops the lights rendering through the walls.)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
 
     internal_display_resolution = 16
     (Renders the game at 1080p.)
