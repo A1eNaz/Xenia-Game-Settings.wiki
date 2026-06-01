@@ -29,5 +29,8 @@ Cap the FPS to 30 with RivaTuner.
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
+
     readback_memexport = false
     (Improves performance.)
