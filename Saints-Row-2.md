@@ -22,10 +22,10 @@ None afaik
 
 ### Recommended Settings 🔧
     apu_max_queued_frames = 8
-    (Stops the audio delay)
+    (Stops the audio delay.)
 
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
-    query_occlusion_sample_lower_threshold = -1
-    (Stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
