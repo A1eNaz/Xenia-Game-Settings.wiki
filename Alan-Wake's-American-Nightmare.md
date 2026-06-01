@@ -20,5 +20,5 @@ None afaik
     readback_resolve = "fast"
     (Fixes the textures.)
 
-    query_occlusion_sample_lower_threshold = 1
-    (gets rid of the annoying lens flare)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
