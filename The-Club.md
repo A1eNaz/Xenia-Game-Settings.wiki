@@ -21,5 +21,8 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
+
     protect_zero = false
     (Stops the game from crashing.)
