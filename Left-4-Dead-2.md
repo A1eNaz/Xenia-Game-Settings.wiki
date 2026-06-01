@@ -30,7 +30,11 @@ No fixes for it unfortunately.<br>
     (Removes motion blur and uncaps the menu FPS.)
 
     gamma_render_target_as_unorm16 = false
-    (fixes the brightness on D3D12.)
+    occlusion_query_sample_count_saturation = 0.7
+    (fixes the gamma and lighting accuracy.)
+
+    occlusion_query = "fast" or "strict"
+    (fixes lighting and unoccluded lens flares.)
 
     cl = "-novid"
     (Skips intro.)
