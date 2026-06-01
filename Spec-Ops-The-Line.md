@@ -28,8 +28,11 @@ Unless you `use NVIDIA Driver 522.25`, it is not recommended to play this game a
     readback_memexport = false
     (Improves performance.)
 
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
+
     render_target_path_d3d12 = "rov"
-    (Fixes the dark brightness but HORRIBLE shader compilation.)
+    (Fixes the dark brightness but horrible shader compilation.)
 
     cl = "-nostartupmovies"
     (Skips intros.)
