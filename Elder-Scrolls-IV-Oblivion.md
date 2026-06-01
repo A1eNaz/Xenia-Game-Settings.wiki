@@ -24,5 +24,8 @@ None afaik
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded sun flares.)
+
     readback_resolve = "full"
     (Fixes the save data image, could reduce performance but not thoroughly tested.)
