@@ -18,6 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Upscaling the game fixes it.
 
 ### Recommended Settings 🔧
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
-    (Removes the unoccluded lens flares.)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
