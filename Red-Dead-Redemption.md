@@ -32,8 +32,8 @@ RESET TO DEFAULT SETTINGS IN NVIDIA CONTROL PANEL.
     framerate_limit = 120
     (Caps the FPS to 60)
 
-    query_occlusion_sample_lower_threshold = -1
-    (Stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
 
     protect_zero = false
     (Stops the freezing on netplay builds.)
