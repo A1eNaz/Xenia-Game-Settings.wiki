@@ -19,11 +19,10 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Fixes the garbled text)
+    (Fixes the garbled text.)
 
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
-    (stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
 
     cl = "-novid"
-    (Skips intro)
+    (Skips intro.)
