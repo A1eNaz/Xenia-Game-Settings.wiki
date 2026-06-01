@@ -20,6 +20,9 @@ None afaik.
     cl = "+com_skipIntroVideo 1"
     (Skips intro videos.)
 
+    occlusion_query = "fake"
+    (Fixes hanging.)
+
     +g_fov X
     (Replace the X with a number(s) to change FOV.)
 
