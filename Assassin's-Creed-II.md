@@ -19,3 +19,6 @@ just play it on pc instead.
 ### Recommended Settings 🔧
     framerate_limit = 120
     (Caps the FPS to 60.)
+
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
