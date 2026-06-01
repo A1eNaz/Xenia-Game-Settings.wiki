@@ -24,5 +24,6 @@ Use the `PATCHES` to fix it.
     xma_decoder = "new"
     (Stops the game softlocking.)
 
+
     readback_memexport = false
     (Improves performance.)
