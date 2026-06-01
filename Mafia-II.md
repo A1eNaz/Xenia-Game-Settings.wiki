@@ -21,4 +21,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 no fixes atm.
 
 ### Recommended Settings 🔧
-    none afaik.
+    gpu = "vulkan"
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
