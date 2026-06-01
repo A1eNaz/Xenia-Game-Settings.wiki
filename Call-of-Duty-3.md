@@ -27,6 +27,9 @@ use the `PATCHES`.
     render_target_path_d3d12 = "rov"
     (Fixes the decals.)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     protect_zero = false
     (Stops the game from crashing.)
 
