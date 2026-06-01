@@ -20,6 +20,9 @@ None afaik.
     readback_resolve = "full"
     (Fixes broken graphics at the cost of performance.)
 
+    occlusion_query = "fake"
+    (Fixes the hanging.)
+
     cl = "+com_skipIntroVideo 1"
     (Skips intro.)
 
