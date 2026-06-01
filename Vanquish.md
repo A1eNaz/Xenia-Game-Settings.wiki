@@ -23,6 +23,5 @@ None afaik
     scribble_heap = true
     (Can be used as an alternative for performance but some of the graphics may not be accurate.)
 
-    query_occlusion_sample_lower_threshold = 1
-    query_occlusion_sample_upper_threshold = 1
-    (Makes the flares barely visible.)
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
