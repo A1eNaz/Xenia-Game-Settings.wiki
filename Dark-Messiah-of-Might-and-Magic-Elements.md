@@ -25,5 +25,5 @@ None afaik
     readback_resolve = "fast"
     (Fixes the garbled text)
 
-    query_occlusion_sample_lower_threshold = -1
-    (stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
