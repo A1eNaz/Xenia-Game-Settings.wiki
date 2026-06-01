@@ -25,13 +25,16 @@ Checkpoints may break in the game, `Restarting the chapter` seems to fix it.
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
 
     readback_memexport = false
     (Improves performance.)
 
     protect_zero = false
-    (Stops the game from freezing)
+    (Stops the game from freezing.)
 
     cl = "-NoStartupMovies"
-    (Skips intro)
+    (Skips intro.)
