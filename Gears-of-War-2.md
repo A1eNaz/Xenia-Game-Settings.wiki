@@ -26,7 +26,7 @@ Use the `PATCHES` to fix it.
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
@@ -35,4 +35,4 @@ Use the `PATCHES` to fix it.
     (Improves performance.)
 
     cl = "-NoStartupMovies"
-    (Skips intro)
+    (Skips intro.)
