@@ -30,5 +30,8 @@ None afaik
     readback_resolve = "full"
     (Fixes gamma.)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     mount_cache = false
     (Stops the failed boot screen.)
