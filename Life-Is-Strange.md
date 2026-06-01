@@ -20,6 +20,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     cl = "-nostartupmovies"
     (Skips intro videos.)
 
