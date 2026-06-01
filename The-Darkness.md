@@ -23,5 +23,5 @@ Use the `patches` to fix it.
     framerate_limit = 0
     (Unlocks FPS)
 
-    query_occlusion_sample_lower_threshold = -1
-    (Stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (Fixes the exposure.)
