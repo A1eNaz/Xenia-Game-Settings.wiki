@@ -29,6 +29,9 @@ None afaik
     framerate_limit = 120
     (Caps the FPS to 60.)
 
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
+
     gpu_allow_invalid_fetch_constants = true
     (Renders FMVs and Shepard's face.)
 
