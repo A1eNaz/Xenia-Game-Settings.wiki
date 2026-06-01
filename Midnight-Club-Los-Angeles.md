@@ -27,5 +27,5 @@ no fixes atm on Canary but fixed on [Edge](https://github.com/has207/xenia-edge/
     readback_resolve = "fast"
     (Fixes the broken vinyls at the cost of performance.)
 
-    query_occlusion_sample_lower_threshold = -1
-    (stops the lights rendering through the walls)
+    occlusion_query = "fast"
+    (fixes unoccluded lens flares.)
