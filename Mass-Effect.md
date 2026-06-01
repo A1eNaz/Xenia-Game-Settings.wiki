@@ -23,16 +23,19 @@ Use the `patches` to fix it.
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
-    (Fixes missing or broken audio)
+    (Fixes missing or broken audio.)
+
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
 
     readback_memexport = false
     (Improves performance.)
 
     internal_display_resolution = 2-5
-    (Fixes the black tiling)
+    (Fixes the black tiling.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     render_target_path_d3d12 = "rov"
-    (Fixes the 2D decals at the cost of performance)
+    (Fixes the 2D decals at the cost of performance.)
