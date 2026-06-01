@@ -23,5 +23,8 @@ None afaik.
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
+
     readback_memexport = false
     (Improves performance.)
