@@ -19,4 +19,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
-    None afaik.
+    occlusion_query = "strict"
+    (Fixes unoccluded lens flares.)
