@@ -29,8 +29,8 @@ No fixes for it unfortunately.<br>
     (Stops the game from crashing.)
 
     gamma_render_target_as_unorm16 = false
-    (fixes the brightness on D3D12.)
+    occlusion_query_sample_count_saturation = 0.7
+    (fixes the gamma and lighting accuracy.)
 
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
-    (stops the lights rendering through the walls.)
+    occlusion_query = "fast" or "strict"
+    (fixes lighting and unoccluded lens flares.)
