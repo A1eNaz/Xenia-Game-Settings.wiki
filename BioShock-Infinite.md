@@ -24,6 +24,8 @@ Use the `PATCHES` to fix it.
     xma_decoder = "new"
     (Stops the game softlocking.)
 
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
 
     readback_memexport = false
     (Improves performance.)
