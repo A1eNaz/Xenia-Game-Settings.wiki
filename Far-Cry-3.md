@@ -30,11 +30,8 @@ None afaik
     cl = "-skipintro"
     (Skips intro.)
 
-    query_occlusion_sample_lower_threshold = 80
-    query_occlusion_sample_upper_threshold = 200
-    (80 & 200 fixes the sunflare.)
-    (Both on 185/185 fixes tagging.)
-    (Both on 0/0 removes flares.)
+    occlusion_query = "fast" or "strict"
+    (fixes tagging/highlighting.)
 
     readback_resolve = "full"
     (Fixes the graphics at the cost of performance.)
