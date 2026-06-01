@@ -25,5 +25,8 @@ Set `mount_cache to false.`
     mount_cache = false
     (Game will be stuck in a black screen if it's set to true)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     protect_zero = false
     (Stops the crashing in the menu.)
