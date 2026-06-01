@@ -21,3 +21,6 @@ No fixes for these as of now.
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
     (Renders Titus' hair.)
+
+    occlusion_query = "fake"
+    (Fixes hanging.)
