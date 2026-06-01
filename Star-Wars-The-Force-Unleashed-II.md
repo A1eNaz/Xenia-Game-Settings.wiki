@@ -30,5 +30,5 @@ None afaik
     render_target_path_d3d12 = "rov"
     (Removes the dark tint at the bottom of the screen.)
 
-    query_occlusion_sample_lower_threshold = -1
-    (Stops rendering lens flares, requires further testing.)
+    occlusion_query = "fast"
+    (Fixes unoccluded lens flares on D3D12.)
