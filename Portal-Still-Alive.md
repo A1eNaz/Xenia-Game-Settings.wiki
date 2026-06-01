@@ -19,23 +19,22 @@ None afaik
 
 ### Recommended Settings 🔧
     cl = "-dvd -game portal"
-    (Boots the game)
+    (Boots the game.)
 
     cl = "-dvd -game portal +fps_max 0"
-    (Boots the game and unlocks the FPS)
+    (Boots the game and unlocks the FPS.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
     readback_resolve = "fast"
-    (Fixes the garbled text)
+    (Fixes the garbled text.)
 
     render_target_path_d3d12 = "rov"
-    (Fixes the lighting)
+    (Fixes the lighting.)
 
     break_on_unimplemented_instructions = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
-    (stops the lights rendering through the walls)
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
