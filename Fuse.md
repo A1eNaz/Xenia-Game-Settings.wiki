@@ -24,6 +24,9 @@ Restarting Xenia fixes it.<br>
     xma_decoder = "new"
     (Prevents delay between dialogue.)
 
+    occlusion_query = "fake"
+    (Fixes hanging.)
+
     readback_resolve = "full"
     (Stops the game from hanging during the intro.)
 
