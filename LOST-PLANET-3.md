@@ -19,10 +19,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
-
-    query_occlusion_sample_lower_threshold = -1
-    (Stops the lights rendering through the walls.)
+    (Unlocks FPS.)
