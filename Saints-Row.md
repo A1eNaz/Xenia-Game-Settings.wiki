@@ -23,10 +23,13 @@ None afaik
 
 ### Recommended Settings 🔧
     apu_max_queued_frames = 8
-    (Stops the audio delay)
+    (Stops the audio delay.)
+
+    occlusion_query = "fast" or "strict"
+    (Fixes unoccluded lens flares.)
 
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
     d3d12_submit_on_primary_buffer_end = false
-    (Fixes the blocky shadows if you ever get them)
+    (Fixes the blocky shadows if you ever get them.)
