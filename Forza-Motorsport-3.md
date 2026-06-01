@@ -22,8 +22,8 @@ None afaik
     mount_cache = true
     (Stops the game from crashing when starting a race.)
 
-    query_occlusion_sample_lower_threshold = -1
-    (stops the lights rendering through the walls.)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
 
     readback_resolve = "full"
     (Fixes road texture and thumbnails of cars.)
