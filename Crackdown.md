@@ -27,6 +27,9 @@ Even with new decoder, music isn't fixed.
     xma_decoder = "new"
     (Fixes missing or broken audio for the most part.)
 
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
+
     readback_resolve = "full"
     (Fixes the bright bloom at the cost of performance.)
 
