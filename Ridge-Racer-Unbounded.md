@@ -22,6 +22,5 @@ Either use RivaTuner to cap the FPS or play it on default FPS.
     framerate_limit = 0
     (Unlocks FPS.)
 
-    query_occlusion_sample_lower_threshold = 0
-    query_occlusion_sample_upper_threshold = 0
-    (Fixes the lighting.)
+    occlusion_query = "fast" or "strict"
+    (fixes unoccluded lens flares.)
