@@ -18,12 +18,16 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game is stuck in a black screen.**<br>
-Set `mount_cache to false.`
+* **In some cutscenes, the music volume behaves strangely.**<br>
+* **Flickering decals while the player is moving.**<br>
+no fixes for these issues atm.
 
 ### Recommended Settings 🔧
     mount_cache = false
     (Game will be stuck in a black screen if it's set to true)
+
+    readback_resolve = "full"
+    (fixes the brightness/gamma.)
 
     occlusion_query = "fast" or "strict"
     (fixes unoccluded lens flares.)
