@@ -25,6 +25,9 @@ having high fps breaks it, limiting fps to 30 fixes it
     readback_resolve = "full"
     (Fixes designs and thumbnails of cars at the cost of performance.)
 
+    occlusion_query = "strict"
+    (Fixes unoccluded lens flares.)
+
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button when the car thumbnails work.)
 
