@@ -22,6 +22,10 @@ No fixes for this atm, use the classic graphics instead.
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
 
+    gamma_render_target_as_unorm16 = false
+    readback_resolve = "full"
+    (Fixes the flashlight and excessive brightness/darkness.)
+
     query_occlusion_querybatch_range = 256
     occlusion_query = "fake"
     (Fixes flickering textures.)
