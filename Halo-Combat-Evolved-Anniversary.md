@@ -15,8 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Remastered graphics are broken.**<br>
-No fixes for this atm, use the classic graphics instead.
+none afaik.
 
 ### Recommended Settings 🔧
     clear_memory_page_state = true
