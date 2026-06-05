@@ -26,6 +26,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     readback_memexport = false
     (Improves performance.)
 
+    async_shader_compilation = false
+    (Should prevent object popping. Not tested thoroughly.)
+
     framerate_limit = 120
     (Caps the FPS to 60)
 
