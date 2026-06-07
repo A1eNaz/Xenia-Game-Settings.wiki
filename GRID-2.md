@@ -19,10 +19,10 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     readback_resolve = "full"
-    (Fixes the textures at the cost of performance)
+    (Render liveries properly.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
