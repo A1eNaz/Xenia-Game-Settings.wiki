@@ -15,12 +15,21 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* Shadows and particle effects are corrupted (similar to Bad Company 2)<br>
+* Some objects display abnormal brightness<br>
+* Some textured do not render at all<br>
+* Lens flares are unoccluded<br>
+Using `render_target_path_d3d12 = "rov"` and `occlusion_query = "strict"` seems to solve most of them. Still saw some flickering and brightness.<br>
+using ROV makes the performance bad with lots of stuttering.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
+
+    occlusion_query = "strict"
+    render_target_path_d3d12 = "rov"
+    (Read the known issues, using ROV makes the performance bad.)
 
     readback_memexport = false
     (Improves performance.)
