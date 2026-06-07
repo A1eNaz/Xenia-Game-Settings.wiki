@@ -14,8 +14,18 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **NPCs and enemies can get stuck while trying to move around at high frame rates.**<br>
+Stick to default FPS or cap it to 60FPS.
 
 ### Recommended Settings 🔧
     clear_memory_page_state = true
     (Fixes the warped graphics in game.)
+
+    gpu_allow_invalid_upload_range = true
+    (Fixes some textures not rendering.)
+
+    readback_resolve = "fast"
+    (Fixes some character's faces not rendering correctly.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
