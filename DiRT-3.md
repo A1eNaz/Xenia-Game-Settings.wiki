@@ -19,10 +19,13 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     clear_memory_page_state = true
     (Fixes warped graphics ingame.)
+
+    readback_resolve = "full"
+    (Fixes excessive brightness/darkness.)
 
     protect_zero = false
     (Stops the game from crashing.)
