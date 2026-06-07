@@ -19,4 +19,7 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    render_target_path_d3d12 = "rov"
+    (Fixes half of the main menu background taken up by a gray bar.)
