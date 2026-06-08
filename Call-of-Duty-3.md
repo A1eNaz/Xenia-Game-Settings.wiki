@@ -30,6 +30,9 @@ use the `PATCHES`.
     occlusion_query = "fast" or "strict"
     (fixes unoccluded lens flares.)
 
+    readback_resolve = "fast"
+    (Mostly fixes corona occlusion.)
+
     protect_zero = false
     (Stops the game from crashing.)
 
