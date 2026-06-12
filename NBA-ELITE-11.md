@@ -17,8 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes animations.)
-
     mount_cache = false
     (Passes black screen in startup.)
