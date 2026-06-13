@@ -15,12 +15,17 @@ Join the dark journey and experience overwhelming enemy encounters, diabolical h
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game crashes after a while.**<br>
-No fixes unfortunately.
+None afaik
 
 ### Recommended Settings 🔧
-    readback_resolve = "full"
-    (Fixes the gamma and missing character portrait.)
+    readback_resolve = "fast"
+    (Needed for save game and NPC summons portraits to render correctly.)
+
+    occlusion_query = "strict"
+    (Prevents flickering and stops scenery popping in and out of view.)
+
+    render_target_path_d3d12 = "rov"
+    (Fixes some walls near bonfires, walls in McDuff's room and some surfaces in No Man's Wharf when illuminated flicker but performance will drop.)
 
     use_dedicated_xma_thread = false
     xma_decoder = "new"
