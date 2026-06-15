@@ -20,3 +20,6 @@ None afaik.
     query_occlusion_sample_lower_threshold = 80
     query_occlusion_sample_upper_threshold = 100
     (Fixes missing textures.)
+
+    readback_resolve = "full"
+    (Fixes something.)
