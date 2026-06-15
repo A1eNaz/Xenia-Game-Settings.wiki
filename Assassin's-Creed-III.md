@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-just play it on pc instead.
+* **Has rendering issues with black bars horizontally across the screen.**<br>
+No fix for this issue.
 
 ### Recommended Settings 🔧
     launch_module = "scimitar_final.xex"
@@ -22,3 +23,6 @@ just play it on pc instead.
 
     framerate_limit = 120
     (Caps the FPS to 60.)
+
+    occlusion_query = "strict"
+    (Fixes lens flares but also prevents geometry flickering.)
