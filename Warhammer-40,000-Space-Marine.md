@@ -15,7 +15,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Custom Space Marine you play as in multiplayer has glitched textures.**<br>
-* **Potential audio issues in the campaign.**<br>
 No fixes for these as of now.
 
 ### Recommended Settings 🔧
