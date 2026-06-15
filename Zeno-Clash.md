@@ -14,8 +14,6 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Stages set during dark are darker compared to real hardware.**<br>
-No fixes for it unfortunately.<br>
 * **Text bugs out and letters are mismatched or gone.**<br>
 Pressing `F5` and enabling `clear_memory_page_state` doesn't work.
 
