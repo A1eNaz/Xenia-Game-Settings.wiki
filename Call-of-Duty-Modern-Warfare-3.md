@@ -15,8 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game crashes after a while.**<br>
-No fixes unfortunately.
+None afaik.
 
 ### Recommended Settings 🔧
     launch_module = "default.xex"
