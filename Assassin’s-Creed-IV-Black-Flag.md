@@ -20,5 +20,8 @@ just play it on pc instead.
     launch_module = "scimitar_final.xex"
     (launches the singleplayer.)
 
+    occlusion_query = "strict"
+    (Prevents unoccluded lens flares.)
+
     framerate_limit = 120
     (Caps the FPS to 60.)
