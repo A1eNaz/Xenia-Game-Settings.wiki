@@ -15,7 +15,7 @@
     Match with Others?        ✅
     Works on Public Servers?  ⚠️ Netplay Patch required.
     Local Servers Only?       ❌
-    Systemlink Working?       ⚠️ Servers required. (Netplay Patch required)
+    Systemlink Working?       🟠 Servers required. (Netplay Patch required)
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
