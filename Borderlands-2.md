@@ -16,12 +16,23 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Some shadows aren't fully occluded with RTV behind Bloodwing's corpse.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes the game softlocking when Claptrap speaks in the beginning.)
+
+    occlusion_query = "strict"
+    (Prevents characters flickering and renders scenery correctly.)
+
+    readback_memexport = true
+    (Fixes the pause menu text corrupting.)
+
+    render_target_path_d3d12 = "rov"
+    render_target_path_vulkan = "fsi"
+    (Fixes decals like the Hyperion logo flicker on some surfaces but severely impacts performance.)
 
     framerate_limit = 120
     (Caps the FPS to 60.)
