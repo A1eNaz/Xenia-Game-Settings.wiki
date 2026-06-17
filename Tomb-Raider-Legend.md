@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Broken lighting in some areas.**<br>
+No fixes afaik.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
