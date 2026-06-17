@@ -21,4 +21,4 @@ None afaik.
     (Caps the FPS to 60.)
 
     occlusion_query = "strict"
-    (Fixes lens flares but also prevents geometry flickering.)
+    (Fixes lens flares and prevents geometry flickering.)
