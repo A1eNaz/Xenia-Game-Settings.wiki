@@ -14,10 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **poor stability.**<br>
-* **lights are not occluded.**<br>
-* **flickering objects in specific areas, especially during winter.**<br>
-* **grid on glass objects.**<br>
+* **Setting `occlusion_query to strict` provides stutters and some of the objects appear later than they should be**<br>
 no fixes atm.
 
 ### Recommended Settings 🔧
