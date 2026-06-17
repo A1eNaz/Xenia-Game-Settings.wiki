@@ -14,11 +14,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-just play it on pc instead.
+* **Music occasionally stops abruptly, followed by some crackling.**<br>
+* **Even with `strict`, sun flare occlusion is spotty, will sometimes show through geometry.**<br>
+No fixes for these atm.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
     (Caps the FPS to 60.)
 
     occlusion_query = "strict"
-    (Fixes lens flares and prevents geometry flickering.)
+    (Fixes unoccluded lens flares and prevents geometry flickering.)
