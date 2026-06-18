@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-just play it on pc instead.
+None afaik.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
