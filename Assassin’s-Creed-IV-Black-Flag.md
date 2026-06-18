@@ -23,5 +23,8 @@ just play it on pc instead.
     occlusion_query = "strict"
     (Prevents unoccluded lens flares.)
 
+    readback_resolve = "fast"
+    (Fixes eye textures.)
+
     framerate_limit = 120
     (Caps the FPS to 60.)
