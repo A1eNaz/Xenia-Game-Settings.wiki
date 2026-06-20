@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`597 Games on the list.`**
+### **`600 Games on the list.`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/007%20Legends.png) [007 Legends](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/007-Legends)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
@@ -18,6 +18,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Aliens%20vs.%20Predator.png) [Aliens vs. Predator](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Aliens-vs.-Predator)
 ## ![](https://cdn2.steamgriddb.com/icon/8bb7e9b359214147c19df99f9271ade9/32/48x48.png) [Alpha Protocol](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Alpha-Protocol)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/AATS.png) [America's Army True Soldiers](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/America's-Army-True-Soldiers)
+## ![](https://cdn2.steamgriddb.com/icon/8cfedb72223f684bcf764f9b79078740/32/48x48.png) [Angry Birds Trilogy](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Angry-Birds-Trilogy)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Anna.png) [Anna Extended Edition](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Anna-Extended-Edition)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Apache%20AA.png) [Apache Air Assault](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Apache-Air-Assault)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Armored%20Core%204.png) [Armored Core 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Armored-Core-4)
@@ -304,6 +305,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/548bada0dbbcaf6d92cc76c5b773e7b9/32/48x48.png) [Mafia II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mafia-II)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Magna%20Carta%202.png) [Magna Carta 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Magna-Carta-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/MDP.png) [Magrunner Dark Pulse](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Magrunner-Dark-Pulse)
+## ![](https://cdn2.steamgriddb.com/icon/4c3e0be5aa927bc033e6a1dc469c9797/32/48x48.png) [Mark of the Ninja](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Mark-of-the-Ninja)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Marlow%20Briggs.png) [Marlow Briggs and the Mask of the Death](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Marlow-Briggs-and-the-Mask-of-the-Death)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Marvel%20Ultimate%20Alliance.png) [Marvel Ultimate Alliance](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Marvel-Ultimate-Alliance)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Marvel%20Ultimate%20Alliance%202.png) [Marvel Ultimate Alliance 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Marvel-Ultimate-Alliance-2)
@@ -405,6 +407,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/c24de509a2932ca70c2474f44802a76e/32/48x48.png) [Quake 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Quake-2)
 ## ![](https://cdn2.steamgriddb.com/icon/6670bc8dbbaa81dbf2ccc736bf9722d5/32/48x48.png) [Quake 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Quake-4)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/QUANTUM%20THEORY.png) [QUANTUM THEORY](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/QUANTUM-THEORY)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/R.I.P.D.%20The%20Game.png) [R.I.P.D. The Game](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/R.I.P.D.-The-Game)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/RAGE.png) [RAGE](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/RAGE)
 ## ![](https://cdn2.steamgriddb.com/icon/c151e57162f490550b743e688a9abe1e/32/48x48.png) [Rayman Legends](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-Legends)
 ## ![](https://cdn2.steamgriddb.com/icon/6c27f03d7e05fafe06f225bcbeb42d3a/32/48x48.png) [Rayman Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-Origins)
