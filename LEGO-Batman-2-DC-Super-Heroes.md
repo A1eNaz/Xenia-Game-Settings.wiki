@@ -20,3 +20,6 @@ Even when using new decoder, audio inevitably dies. (You can use a save to reach
 ### Recommended Settings 🔧
     readback_resolve = "full"
     (Fixes broken graphics at the cost of performance.)
+
+    readback_memexport = true
+    (Fixes GPU drawing corruption.)
