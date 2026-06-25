@@ -20,6 +20,7 @@ None afaik
     scribble_heap = true
     (Makes the game start.)
 
+    scribble_heap_value = 255
     readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
 
