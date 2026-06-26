@@ -18,14 +18,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Texture flickering in the lower portion of the screen.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
-    query_occlusion_sample_lower_threshold = -1
-    (Stops the lights rendering through the walls)
+    occlusion_query = "fast
+    (Fixes unoccluded lens flares.)
 
     disable_context_promotion = true
-    (Stops the game becoming Australian [Upside down models])
+    (Fixes the models flipped upside down.)
 
     readback_resolve = "full"
-    (Fixes the darker gamma at the cost of performance)
+    (Fixes the darker gamma at the cost of performance.)
