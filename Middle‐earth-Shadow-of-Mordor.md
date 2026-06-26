@@ -15,9 +15,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Sun flare occlusion is still spotty.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
+    occlusion_query = "fast-alt" or "strict"
+    (Fixes unoccluded lens flares)
+
     readback_resolve = "full"
     (Fixes the brightness of Forge Towers.)
 
