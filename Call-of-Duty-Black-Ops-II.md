@@ -16,6 +16,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 # Known issues ⚠️
 * **Flickering on character models which doesn't happen all the time.**<br>
 * **Music not playing anywhere but the main menu.**<br>
+* **Sights/Scopes attachments are bugged.**<br>
 No fixes atm.
 
 ### Recommended Settings 🔧
