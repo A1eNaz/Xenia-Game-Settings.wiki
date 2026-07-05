@@ -16,8 +16,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Stages set during dark are darker compared to real hardware.**<br>
-No fixes for it unfortunately.<br>
+None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "full"
@@ -28,10 +27,6 @@ No fixes for it unfortunately.<br>
 
     cl = "+mat_motion_blur_percent_of_screen_max 0 +fps_max 0"
     (Removes motion blur and uncaps the menu FPS.)
-
-    gamma_render_target_as_unorm16 = false
-    occlusion_query_sample_count_saturation = 0.7
-    (fixes the gamma and lighting accuracy.)
 
     occlusion_query = "fast" or "strict"
     (fixes lighting and unoccluded lens flares.)
