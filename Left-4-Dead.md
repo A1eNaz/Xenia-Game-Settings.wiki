@@ -15,8 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Stages set during dark are darker compared to real hardware.**<br>
-No fixes for it unfortunately.<br>
+None afaik
 
 ### Recommended Settings 🔧
     cl = "-dvd"
@@ -27,10 +26,6 @@ No fixes for it unfortunately.<br>
 
     break_on_unimplemented_instructions = false
     (Stops the game from crashing.)
-
-    gamma_render_target_as_unorm16 = false
-    occlusion_query_sample_count_saturation = 0.7
-    (fixes the gamma and lighting accuracy.)
 
     occlusion_query = "fast" or "strict"
     (fixes lighting and unoccluded lens flares.)
