@@ -26,7 +26,7 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS)
 
-    readback_resolve = "full"
+    readback_resolve = "fast"
     (Required for photos to render at the cost of performance.)
 
     controller_hotkeys = true
