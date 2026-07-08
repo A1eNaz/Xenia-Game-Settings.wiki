@@ -14,9 +14,6 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**it's not recommended to play this game on Xenia atm.**<br>
-* **Game is very dark.**<br>
-No fixes unfortunately.<br>
 * **Game is stuck when loading a save.**<br>
 Delete your save data from `53510819`.
 
