@@ -24,3 +24,6 @@ Delete your save data from `53510819`.
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
+
+    readback_resolve = "fast"
+    (Prevents blinding lights.)
