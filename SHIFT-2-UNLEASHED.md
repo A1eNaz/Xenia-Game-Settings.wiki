@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Graphics are missing.**<br>
-No fixes atm.
+None afaik.
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
