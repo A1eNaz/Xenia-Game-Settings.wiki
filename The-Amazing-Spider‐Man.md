@@ -14,8 +14,9 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Graphics are missing.**<br>
-Even with `readback_resolve`, graphics are still broken.
+* **Lens flares are unoccluded.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
-    none afaik.
+    render_target_path_d3d12 = "rov"
+    (Corrects lighting issues but ROV introduces excessive bloom and strange draw distance problems.)
