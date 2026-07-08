@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Graphics are missing.**<br>
-Even with `readback_resolve`, graphics are still broken.
+None afaik
 
 ### Recommended Settings 🔧
     none afaik.
