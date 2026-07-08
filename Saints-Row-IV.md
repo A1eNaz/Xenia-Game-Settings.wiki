@@ -14,17 +14,18 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game is very dark.**<br>
-Even with the recommended settings, it's still `not worth playing this game on Xenia for now.`
+* **Broken lighting and black screen in some areas.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
+    occlusion_query = "fast"
     readback_resolve = "full"
     render_target_path_d3d12 = "rov"
-    (Helps make the game more brighter)
+    (Fixes the lighting.)
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
