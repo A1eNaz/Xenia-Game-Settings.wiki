@@ -14,13 +14,9 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Flickering decals.**<br>
+`render_target_path_d3d12 = "rov"` could possibly fix this but untested atm.
 
 ### Recommended Settings 🔧
-
-    vsync = false
-    framerate_limit = 0
-    (Unlocks FPS)
-
-    render_target_path_d3d12 = "rov"
-    (Fixes the decals of some sort?)
+    framerate_limit = 120
+    (Caps the FPS to 60.)
