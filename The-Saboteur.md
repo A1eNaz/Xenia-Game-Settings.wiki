@@ -21,8 +21,5 @@ None afaik
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
-    depth_float24_convert_in_pixel_shader = true
-    (Fixes the dark areas.)
-
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
