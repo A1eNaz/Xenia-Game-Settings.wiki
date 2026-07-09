@@ -14,8 +14,17 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Graphics are missing.**<br>
-Even with `readback_resolve`, graphics are still broken.
+* **Spider sense also breaks at some viewing angles.**<br>
+* **The first Spiderman 2099 level the black screens get worse.**<br>
+* **Some graphics corruption in the main menu when the scene changes.**<br>
+* **In game graphics render but still there's still a random black screen.**<br>
+* **Corrupt graphics from some viewing angles, more common when climbing walls or close to them.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
-    none afaik.
+    gpu_allow_invalid_fetch_constants = false
+    (Prevents Kraven's first appearance crashing the game.)
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
