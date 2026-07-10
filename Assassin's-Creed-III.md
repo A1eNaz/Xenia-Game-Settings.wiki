@@ -21,8 +21,9 @@ No fix for this issue.
     launch_module = "scimitar_final.xex"
     (launches the singleplayer.)
 
-    framerate_limit = 120
-    (Caps the FPS to 60.)
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
 
     occlusion_query = "strict"
     (Fixes lens flares and prevents geometry flickering.)
