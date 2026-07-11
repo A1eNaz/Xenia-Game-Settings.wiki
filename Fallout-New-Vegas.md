@@ -14,12 +14,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Some distant geometry does not render properly.**<br>
+No fixes atm.<br>
+* **Warped graphics ingame.**<br>
+`clear_memory_page_state = true` doesn't fix this issue, you have to keep `pressing F5` everytime.
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
+    readback_resolve = "fast"
+    (Renders save file images.)
