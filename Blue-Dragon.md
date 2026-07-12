@@ -20,7 +20,4 @@ It's a rendering issue with xenia which means there are no fixes unfortunately.
 
 ### Recommended Settings 🔧
     clear_memory_page_state = true
-    (Fixes warped graphics in game)
-
-    apu_max_queued_frames = 8
-    (Fixes the audio delay.)
+    (Fixes warped graphics in game.)
