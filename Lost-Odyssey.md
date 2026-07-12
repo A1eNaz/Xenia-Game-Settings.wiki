@@ -17,12 +17,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game crashes on certain discs.**<br>
-no fix that i know of unfortunately.
+No fixes atm.
 
 ### Recommended Settings 🔧
-    apu_max_queued_frames = 8
-    (Stops the audio delay.)
-
     readback_memexport = false
     (Improves performance.)
 
