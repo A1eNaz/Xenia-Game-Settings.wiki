@@ -34,8 +34,5 @@ Use the `Netplay Build` and set `license_mask to -1.`
     clear_memory_page_state = true
     (Fixes warped graphics ingame.)
 
-    apu_max_queued_frames = 8
-    (Stops the audio delay.)
-
     readback_resolve = "full"
     (Fixes the textures.)
