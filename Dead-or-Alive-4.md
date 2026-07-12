@@ -22,9 +22,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 `Pressing F5` works, clear memory doesn't unfortunately.
 
 ### Recommended Settings 🔧
-    apu_max_queued_frames = 8
-    (Fixes audio delay.)
-
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes music not playing in the background.)
