@@ -22,9 +22,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    apu_max_queued_frames = 8
-    (Stops the audio delay.)
-
     occlusion_query = "fast" or "strict"
     (Fixes unoccluded lens flares.)
 
