@@ -21,13 +21,10 @@ Cap the game to `30FPS` in either `Xenia config` or `RivaTurner`.
 
 ### Recommended Settings 🔧
     gpu = "vulkan"
-    (Use this when the game crashes when using D3D12, Vegetation becomes blocky tho)
+    (Use this when the game crashes when using D3D12, Vegetation becomes blocky though.)
 
     render_target_path_vulkan = "fsi"
     (Fixes the pitch black areas at the cost of performance.)
-
-    apu_max_queued_frames = 8
-    (Stops the audio delay)
 
     mount_cache = true
     (Adds missing objects in the map.)
