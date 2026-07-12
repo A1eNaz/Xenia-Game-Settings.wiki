@@ -17,20 +17,17 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    apu_max_queued_frames = 8
-    (stops audio delay for MGS2)
-
     gpu_allow_invalid_fetch_constants = true
-    (fixes transparency effects)
+    (Fixes transparency effects.)
 
     launch_module = "MGS2.xex"
-    (Launches MGS2)
+    (Launches MGS2.)
 
     launch_module = "MGS3.xex"
-    (Launches MGS3)
+    (Launches MGS3.)
 
     readback_resolve = "full"
     (Required for photos to render at the cost of performance.)
 
     controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds.)
