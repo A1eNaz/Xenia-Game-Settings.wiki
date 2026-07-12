@@ -21,9 +21,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    apu_max_queued_frames = 8
-    (Stops the audio delay.)
-
     protect_zero = false
     (Stops the game from crashing.)
 
