@@ -33,15 +33,12 @@ This needs to be done only once per emulator run, but make sure to do it before 
     xma_decoder = "new"
     (Fixes missing or broken audio for a bit.)
 
-    apu_max_queued_frames = 4
-    (Stops the audio delay.)
-
     ⁨readback_memexport = false⁩
     readback_resolve = "none"
     (improves performance.)
 
     protect_zero = false
-    (Stops the game from crashing, only for Xenia Master)
+    (Stops the game from crashing, only for Xenia Master.)
 
     clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    (Fixes warped graphics in game.)
