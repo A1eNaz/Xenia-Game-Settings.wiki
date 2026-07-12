@@ -29,10 +29,7 @@ It's a rendering issue with NVIDIA which means there are no fixes unfortunately.
 
 ### Recommended Settings 🔧
     gpu = "vulkan"
-    (Stops the crashing for the most part)
-
-    apu_max_queued_frames = 8
-    (Stops the audio delay.)
+    (Stops the crashing for the most part.)
 
     d3d12_allow_variable_refresh_rate_and_tearing = false
     (Fixes the screen tearing, ONLY IF YOU ARE HAVING ISSUES WITH IT.)
