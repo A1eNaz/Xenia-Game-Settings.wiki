@@ -20,6 +20,3 @@ None afaik.
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
-
-    apu_max_queued_frames = 8
-    (Stops the audio delay.)
