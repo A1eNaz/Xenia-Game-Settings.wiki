@@ -28,8 +28,5 @@ no fixes even with new decoder.
     xma_decoder = "new"
     (Delays cutscenes from getting stuck but not entirely.)
 
-    readback_resolve = "fast"
-    (Required for photos to render at the cost of performance.)
-
-    controller_hotkeys = true
-    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
+    readback_resolve = "full"
+    (Required for photos to render.)
