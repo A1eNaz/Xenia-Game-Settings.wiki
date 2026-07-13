@@ -14,8 +14,6 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Cutscenes get stuck eventually and begin to loop.**<br>
-Decoder could help but not with longer cutscenes, no fixes atm.<br>
 * **Game says it saved, but files don’t appear.**<br>
 No fixes atm.
 * **Audio in cutscenes are distant.**<br>
@@ -29,3 +27,9 @@ no fixes even with new decoder.
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Delays cutscenes from getting stuck but not entirely.)
+
+    readback_resolve = "fast"
+    (Required for photos to render at the cost of performance.)
+
+    controller_hotkeys = true
+    (Turn off Readback_Resolve with A + Guide Button after a few seconds)
