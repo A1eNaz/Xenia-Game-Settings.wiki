@@ -14,18 +14,18 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game isn't stable afaik.**
+* **Game isn't stable.**
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
-    (Fixes missing or broken audio)
+    (Fixes missing audio for the most part but becomes glitchy then the game crashes eventually.)
 
     clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    (Fixes warped graphics in game.)
 
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
     query_occlusion_sample_lower_threshold = -1
-    (stops the lights rendering through the walls)
+    (Stops the lights rendering through the walls.)
