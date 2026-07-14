@@ -23,7 +23,7 @@ None afaik.
     occlusion_query = "strict"
     (Prevents unoccluded lens flares.)
 
-    readback_resolve = "fast"
+    readback_resolve = "full"
     (Fixes eye textures.)
 
     framerate_limit = 120
