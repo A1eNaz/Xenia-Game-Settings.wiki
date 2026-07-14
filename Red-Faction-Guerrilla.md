@@ -15,7 +15,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Lights are not occluded.**<br>
-no fixes i know of atm.
+* **Invisible Main Menu.**<br>
+* **Broken graphics.**<br>
+no fixes I know of atm.
 
 ### Recommended Settings 🔧
     vsync = false
