@@ -14,9 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Graphics are missing.**<br>
-Even with `readback_resolve` and `render_target_path_d3d12 = "rov"`, graphics are still broken.
+None afaik
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Renders some graphics but still missing.)
+    (Renders graphics.)
