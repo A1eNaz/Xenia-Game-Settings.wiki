@@ -21,4 +21,8 @@ None afaik
     (Improves performance.)
 
     render_target_path_d3d12 = "rov"
-    (Fixes the decals.)
+    (Fixes the flickering shadows at the cost of performance.)
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks FPS.)
