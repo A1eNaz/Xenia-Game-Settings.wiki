@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`607 Games on the list.`**
+### **`612 Games on the list.`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/007%20Legends.png) [007 Legends](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/007-Legends)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
@@ -197,6 +197,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/c0cccc24dd23ded67404f5e511c342b0.png) [Fast & Furious Showdown](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fast-&-Furious-Showdown)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Fatal%20Inertia.png) [Fatal Inertia](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Fatal-Inertia)
 ## ![](https://cdn2.steamgriddb.com/icon/3696cd0b907299b239100ea1d759d913/32/48x48.png) [F.E.A.R. 2 Project Origin](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/F.E.A.R.-2-Project-Origin)
+## ![](https://cdn2.steamgriddb.com/icon/e28676ca3c2c458265ae86ddb47eb4d3/32/48x48.png) [F.E.A.R. 3](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/F.E.A.R.-3)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2008.png) [FIFA 08](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-08)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2009.png) [FIFA 09](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-09)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/FIFA%2010.png) [FIFA 10](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/FIFA-10)
@@ -424,6 +425,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/10c3aef33ff9c5cabc26fb95279af764/32/48x48.png) [Red Faction Guerrilla](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Faction-Guerrilla)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Red%20Johnson.png) [Red Johnson's Chronicles ‐ One Against All](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Red-Johnson's-Chronicles-%E2%80%90-One-Against-All)
 ## ![](https://cdn2.steamgriddb.com/icon/a997e4d2ca4f1b1c8942ed9055fdbc09/32/48x48.png) [Resident Evil 5](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-5)
+## ![](https://cdn2.steamgriddb.com/icon/06964dce9addb1c5cb5d6e3d9838f733/32/48x48.png) [Resident Evil 6](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-6)
 ## ![](https://cdn2.steamgriddb.com/icon/f9465e1db614d85b99594c5978e29d8c/32/48x48.png) [Resident Evil Code Veronica X](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-Code-Veronica-X)
 ## ![](https://cdn2.steamgriddb.com/icon/7fbe7a8221c2e4270468a07cbfa77cf6/32/48x48.png) [Resident Evil Operation Raccoon City](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-Operation-Raccoon-City)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Ride%20to%20Hell%20Retribution.png) [Ride to Hell Retribution](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ride-to-Hell-Retribution)
@@ -505,6 +507,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/18491156799c51080e55a1cc72ac93fd/32/48x48.png) [TEKKEN 6](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/TEKKEN-6)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TTT2.png) [TEKKEN TAG TOURNAMENT 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/TEKKEN-TAG-TOURNAMENT-2)
 ## ![](https://cdn2.steamgriddb.com/icon/a631032a4ca53c968fd251959795ec39/32/48x48.png) [Tenchu Z](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tenchu-Z)
+## ![](https://cdn2.steamgriddb.com/icon/dd953ec3b549c2902d19bbbe88fa295a/32/48x48.png) [Terraria](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Terraria)
 ## ![](https://cdn2.steamgriddb.com/icon/7052dac9f266e7843faf319350765a98/32/48x48.png) [Test Drive Unlimited](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Test-Drive-Unlimited)
 ## ![](https://cdn2.steamgriddb.com/icon/cb6b4bc0dc8ccf45bdf94b13fe7da019/32/48x48.png) [Test Drive Unlimited 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Test-Drive-Unlimited-2)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Amazing%20Spider-Man.png) [The Amazing Spider‐Man](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Amazing-Spider%E2%80%90Man)
@@ -521,6 +524,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Escapists.png) [The Escapists](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Escapists)
 ## ![](https://cdn2.steamgriddb.com/icon/ea5a486c712a91e48443cd802642223d/32/48x48.png) [The Evil Within](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Evil-Within)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TE2.png) [The Expendables 2](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Expendables-2)
+## ![](https://cdn2.steamgriddb.com/icon/309e788d39ad52b4d43dd4001adecaad/32/48x48.png) [The Godfather II](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Godfather-II)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/The%20Hip%20Hop%20Dance%20Experience.png) [The Hip Hop Dance Experience](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Hip-Hop-Dance-Experience)
 ## ![](https://cdn2.steamgriddb.com/icon/f39ae9ff3a81f499230c4126e01f421b/8/48x48.png) [The Last Remnant](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Last-Remnant)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TLoK.png) [The Legend of Korra](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/The-Legend-of-Korra)
@@ -551,6 +555,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/73ead3de69a5f3dbe5e6010b87e68727/32/48x48.png) [Tomb Raider Anniversary](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tomb-Raider-Anniversary)
 ## ![](https://cdn2.steamgriddb.com/icon/9665de2e7418849f980048e2bf816d30/32/48x48.png) [Tomb Raider Legend](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tomb-Raider-Legend)
 ## ![](https://cdn2.steamgriddb.com/icon/46dab6007ab29cf3b43fa7a858b42589.png) [Tomb Raider Underworld](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tomb-Raider-Underworld)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Tony%20Hawk's%20American%20Wasteland.png) [Tony Hawk's American Wasteland](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tony-Hawk's-American-Wasteland)
 ## ![](https://cdn2.steamgriddb.com/icon/3c06891375b688d31554f6770fbce90a/32/48x48.png) [Tony Hawk's Project 8](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tony-Hawk's-Project-8)
 ## ![](https://cdn2.steamgriddb.com/icon/b16539e3ff2250a2bf164a92b030633c/32/48x48.png) [Tony Hawk's Proving Ground](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tony-Hawk's-Proving-Ground)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/TH%20PSHD.png) [Tony Hawk's Pro Skater HD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tony-Hawk's-Pro-Skater-HD)
