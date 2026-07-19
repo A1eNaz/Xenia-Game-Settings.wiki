@@ -18,4 +18,7 @@ none afaik.
 
 ### Recommended Settings 🔧
     internal_display_resolution = 16
-    (Renders the game at native 1080p)
+    (Renders the game at native 1080p.)
+
+    xma_decoder = "old"
+    (Fixes audio issues.)
