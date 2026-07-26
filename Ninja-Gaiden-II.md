@@ -18,6 +18,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
+* **There's no need to use the Chapter 12 crash fix patch unless your Xenia build is from early 2025 and older.**
 * **Audio breaks even with new decoder.**<br>
 Unfortunately, there are no fixes for this. For some people, it's a gamble whether it works or not.<br>
 * **Resolution scaling causes artifacts in chapter 1 & 3.**<br>
@@ -35,7 +36,13 @@ This needs to be done only once per emulator run, but make sure to do it before 
 
     ⁨readback_memexport = false⁩
     readback_resolve = "none"
-    (improves performance.)
+    (Improves performance.)
+
+    anisotropic_override = 5
+    (Better texture filtering and improves purple artifacts on rails in chapter 4.)
+
+    draw_resolution_scale_threshold = 320 (400 if you use the 720p patch.)
+    (Fixes striped res scaling artifacts on lamps and other light sources.)
 
     protect_zero = false
     (Stops the game from crashing, only for Xenia Master.)
