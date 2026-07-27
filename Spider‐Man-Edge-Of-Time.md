@@ -14,7 +14,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Bloom is currently broken and causes highlight clipping.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
-    none afaik.
+    render_target_path_d3d12 = "rov"
+    render_target_path_vulkan = "fsi"
+    (Needed for translucency rendering.)
