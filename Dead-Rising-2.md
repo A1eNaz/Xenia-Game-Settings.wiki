@@ -17,7 +17,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 * **Cutscenes get stuck eventually and begin to loop.**<br>
 Decoder could help but not with longer cutscenes, no fixes atm.<br>
 * **Audio in cutscenes are distant.**<br>
-no fixes even with new decoder.
+No fixes even with new decoder.<br>
+* **Face items don't appear.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     vsync = false
