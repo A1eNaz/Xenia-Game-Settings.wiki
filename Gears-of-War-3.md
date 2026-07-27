@@ -19,8 +19,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Checkpoint Issues.**<br>
-Checkpoints may break in the game, `Restarting the chapter` seems to fix it.
+None afaik
 
 ### Recommended Settings 🔧
     vsync = false
@@ -29,6 +28,9 @@ Checkpoints may break in the game, `Restarting the chapter` seems to fix it.
 
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
+
+    draw_resolution_scale_threshold = 360
+    (Fixes post-process artifacting when resolution scaling is used.)
 
     readback_memexport = false
     (Improves performance.)
