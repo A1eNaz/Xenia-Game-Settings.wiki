@@ -15,12 +15,15 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game crashes alot.**<br>
-Extract the game and `copy nativeXenon\ZZPack2 from the game's folder` into `Xenia's cache folder.`
+Extract the game and `copy nativeXenon\ZZPack2 from the game's folder` into `Xenia's cache folder` or set `mount_cache to false`
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
+
+    mount_cache = false
+    (Fixes crashing.)
 
     clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    (Fixes warped graphics in game.)
