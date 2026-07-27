@@ -15,7 +15,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Audio in cutscenes are distant.**<br>
-no fixes even with new decoder.
+No fixes even with new decoder.<br>
+* **Face items don't appear.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     vsync = false
