@@ -26,7 +26,8 @@ None afaik
     (fixes unoccluded lens flares.)
 
     readback_resolve = "full"
-    (Fixes road texture and thumbnails of cars.)
+    resolve_check_number_format = true
+    (Fixes road textures when used in combination. Fast readback can also be used to fix roads, but full readback is needed for car thumbnails.)
 
     use_dedicated_xma_thread = false
     xma_decoder = "new"
