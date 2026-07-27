@@ -29,5 +29,8 @@ None afaik.
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
 
+    draw_resolution_scale_threshold = 360
+    (Fixes post-process artifacting when resolution scaling is used.)
+
     readback_memexport = false
     (Improves performance.)
