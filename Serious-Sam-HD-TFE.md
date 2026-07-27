@@ -22,3 +22,6 @@ None afaik.
 
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button after going ingame)
+
+    protect_zero = false
+    (Stops the game from freezing when connecting to an online match.)
