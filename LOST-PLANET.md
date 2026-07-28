@@ -1,6 +1,6 @@
 <img align="right" width="267" height="400" src="https://cdn2.steamgriddb.com/grid/96574c046818c32e57a74ac3340b8286.png"><br>
 # Description 📄<br>
-**LOST PLANET has been enhanced with new maps and gameplay modes. Re-visit the great online action!**<br>
+**This Winter, Capcom brings you the epic SciFi action shooter LOST PLANET.**<br>
 # Tools 🔧<br>
 ⛔
 
