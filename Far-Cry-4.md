@@ -30,6 +30,9 @@ None afaik
     readback_resolve = "full"
     (Fixes the graphics at the cost of performance.)
 
+    gpu_allow_invalid_upload_range = true
+    (Fixes the character models.)
+
     scribble_heap = true
     (Can be used as an alternative for performance but some of the graphics aren't accurate.)
 
