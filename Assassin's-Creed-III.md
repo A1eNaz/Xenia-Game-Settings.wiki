@@ -16,8 +16,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 # Known issues ⚠️
 * **Objects can randomly flicker before correcting themselves after a short time.**<br>
 * **Some visual flickering may appear for a second before disappearing.**<br>
-* **Rarely, some lights can shine through walls.**<br>
-No fix for this issue.
+* **Some lights can shine through walls/environment.**<br>
+No fixes for these issues.
 
 ### Recommended Settings 🔧
     launch_module = "scimitar_final.xex"
