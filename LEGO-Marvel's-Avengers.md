@@ -18,4 +18,4 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_memexport = true
-    (Fixes GPU drawing corruption.)
+    (Fixes vertex explosions.)
