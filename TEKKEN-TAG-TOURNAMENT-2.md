@@ -14,13 +14,9 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game is unstable.**<br>
-don't bother playing this game on xenia atm.
+None afaik
 
 ### Recommended Settings 🔧
-    time_scalar = 4
-    (Makes the game start.)
-
     readback_resolve = "full"
     (Fixes the black clothing on characters but performance will be reduced.)
 
