@@ -25,7 +25,7 @@ no fixes atm on Canary but fixed on [Edge](https://github.com/has207/xenia-edge/
     (Fixes the radio's duplicating audio.)
 
     readback_resolve = "fast"
-    (Fixes the broken vinyls at the cost of performance.)
+    (Fixes the broken vinyls.)
 
     occlusion_query = "fast"
     (fixes unoccluded lens flares.)
