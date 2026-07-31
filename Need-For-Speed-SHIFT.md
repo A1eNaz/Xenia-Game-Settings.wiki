@@ -19,3 +19,6 @@ None afaik.
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
     (Renders the HUD.)
+
+    readback_resolve = "fast"
+    (Fixes the broken vinyls.)
