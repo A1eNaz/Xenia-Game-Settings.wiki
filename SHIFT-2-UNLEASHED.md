@@ -18,4 +18,7 @@ None afaik.
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
-    (Renders the HUD.)
+    (Fixes the square shadows underneath the cars at the cost of performance.)
+
+    readback_resolve = "fast"
+    (Fixes the custom liveries at the slight cost of performance.)
