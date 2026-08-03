@@ -15,8 +15,20 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Gameplay graphics do not render.**<br>
-Only text and HUD is rendered, no settings will fix the ingame graphics.
+Using the recommended settings work but setting `render_target_path_d3d12 to "rov"` reduces performance by a lot.
 
 ### Recommended Settings 🔧
-    readback_memexport = false
-    (Improves performance.)
+    render_target_path_d3d12 = "rov"
+    readback_memexport = true
+    readback_resolve = "fast"
+    (Renders graphics but performance will be reduced.)
+
+    protect_zero = false
+    break_on_unimplemented_instructions = false
+    (Prevents freezing.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
+
+    xma_decoder = "old"
+    (Fixes the menu music but unsure if it's stable throughout the whole game.)
