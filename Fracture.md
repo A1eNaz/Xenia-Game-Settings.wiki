@@ -17,5 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    render_target_path_d3d12 = "rov"
-    (Fixes the decals)
+    depth_bias_shader_offset = true
+    (Fixes the decals.)
