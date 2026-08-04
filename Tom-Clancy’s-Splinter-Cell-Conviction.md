@@ -15,7 +15,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Gameplay graphics do not render.**<br>
-Using the recommended settings work but setting `render_target_path_d3d12 to "rov"` reduces performance by a lot.
+Using the recommended settings work but setting `render_target_path_d3d12 to "rov"` reduces performance by a lot.<br>
+* **Intro videos are fast forwarded.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
