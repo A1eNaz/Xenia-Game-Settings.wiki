@@ -20,10 +20,8 @@ Using the recommended settings work but setting `render_target_path_d3d12 to "ro
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
     readback_memexport = true
-    readback_resolve = "fast"
     (Renders graphics but performance will be reduced.)
 
-    protect_zero = false
     break_on_unimplemented_instructions = false
     (Prevents freezing.)
 
