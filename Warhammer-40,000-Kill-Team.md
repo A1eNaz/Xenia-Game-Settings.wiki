@@ -21,5 +21,5 @@ None afaik
     license_mask = 1
     (Required for the game to reach the menu.)
 
-    render_target_path_d3d12 = "rov"
+    depth_bias_shader_offset = true
     (Fixes the decals.)
