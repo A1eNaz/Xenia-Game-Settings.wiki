@@ -35,5 +35,5 @@ None afaik
     gpu_allow_invalid_fetch_constants = true
     (Renders FMVs and Shepard's face.)
 
-    render_target_path_d3d12 = "rov"
-    (Fixes missing textures/decals at the cost of performance.)
+    depth_bias_shader_offset = true
+    (Fixes missing textures/decals.)
