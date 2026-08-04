@@ -19,11 +19,7 @@ None afaik
 ### Recommended Settings 🔧
     readback_memexport = true
     readback_resolve = "fast"
-    (Renders graphics.)
-
-    protect_zero = false
-    break_on_unimplemented_instructions = false
-    (Prevents freezing.)
+    (memexport renders graphics. resolve fixes the missing textures.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
