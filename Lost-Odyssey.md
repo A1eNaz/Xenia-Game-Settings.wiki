@@ -23,5 +23,5 @@ No fixes atm.
     readback_memexport = false
     (Improves performance.)
 
-    render_target_path_d3d12 = "rov"
+    depth_bias_shader_offset = true
     (Fixes broken character models.)
