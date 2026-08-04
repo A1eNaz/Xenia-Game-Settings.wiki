@@ -26,11 +26,10 @@ Use the `PATCHES` to fix it.
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
-    query_occlusion_querybatch_range = 256
-    occlusion_query = "fake"
-    (fixes unoccluded lens flares and flickering textures.)
+    depth_bias_shader_offset = true
+    (Fixes flickering decals.)
 
     readback_memexport = false
     (Improves performance.)
