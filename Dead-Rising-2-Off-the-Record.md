@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game says it saved, but files don’t appear.**<br>
-* **Face items don't appear.**<br>
+* **Face items randomly disappear.**<br>
 No fixes atm.
 * **Audio in cutscenes are distant.**<br>
 No fixes even with new decoder.
