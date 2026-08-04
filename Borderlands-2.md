@@ -30,9 +30,8 @@ No fixes atm.
     readback_memexport = true
     (Fixes the pause menu text corrupting.)
 
-    render_target_path_d3d12 = "rov"
-    render_target_path_vulkan = "fsi"
-    (Fixes decals like the Hyperion logo flicker on some surfaces but severely impacts performance.)
+    depth_bias_shader_offset = true
+    (Fixes decals like the Hyperion logo flicker on some surfaces.)
 
     framerate_limit = 120
     (Caps the FPS to 60.)
