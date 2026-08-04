@@ -19,18 +19,20 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **In some cutscenes, the music volume behaves strangely.**<br>
-* **Flickering decals while the player is moving.**<br>
-no fixes for these issues atm.
+no fixes atm.
 
 ### Recommended Settings 🔧
     mount_cache = false
     (Game will be stuck in a black screen if it's set to true)
 
     readback_resolve = "full"
-    (fixes the brightness/gamma.)
+    (Fixes the brightness/gamma.)
 
     occlusion_query = "fast" or "strict"
-    (fixes unoccluded lens flares.)
+    (Fixes unoccluded lens flares.)
+
+    depth_bias_shader_offset = true
+    (Fixes flickering decals.)
 
     protect_zero = false
     (Stops the crashing in the menu.)
