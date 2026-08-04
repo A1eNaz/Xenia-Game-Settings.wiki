@@ -20,8 +20,8 @@ Even with new decoder, audio still becomes glitchy then the game crashes eventua
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
-    xma_decoder = "new"
-    (Fixes missing audio for the most part.)
+    xma_decoder = "old"
+    (Prevents the game from crashing after a bit but music still disappears.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
