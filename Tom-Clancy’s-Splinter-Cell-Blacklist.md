@@ -14,9 +14,25 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Gameplay graphics do not render.**<br>
-Only text and HUD is rendered, no settings will fix the ingame graphics.
+None afaik
 
 ### Recommended Settings 🔧
-    readback_memexport = false
-    (Improves performance.)
+    readback_memexport = true
+    readback_resolve = "fast"
+    (Renders graphics.)
+
+    protect_zero = false
+    break_on_unimplemented_instructions = false
+    (Prevents freezing.)
+
+    clear_memory_page_state = true
+    (Fixes warped graphics in game.)
+
+    occlusion_query = "strict"
+    (Fixes lens flares.)
+
+    framerate_limit = 120
+    (Caps the FPS to 60.)
+
+    xma_decoder = "old"
+    (Fixes the menu music but unsure if it's stable throughout the whole game.)
