@@ -14,16 +14,12 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**it's not recommended to play this game on Xenia atm.**<br>
-**the game has CPU Timing issues when loading, Single thread affinity always loads the game.**<br>
+None afaik
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
-
-    render_target_path_d3d12 = "rov"
-    (Fixes the brightness but not entirely.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
