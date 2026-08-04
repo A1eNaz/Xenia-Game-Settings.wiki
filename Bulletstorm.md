@@ -25,7 +25,7 @@ None afaik
     occlusion_query = "fast" or "strict"
     (fixes unoccluded lens flares.)
 
-    render_target_path_d3d12 = "rov"
+    depth_bias_shader_offset = true
     (Fixes the decals.)
 
     clear_memory_page_state = true
