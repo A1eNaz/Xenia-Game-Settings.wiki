@@ -25,12 +25,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 # Known issues ⚠️
 * **`You Shall Not Give False Testimony, Except for Profit` mission loading for a while.**<br>
 Do the `Spare the Rod` mission first then `save and load your game from your pause menu` till the mission loads.<br>
-* **Graphics look like you are on LSD.**<br>
-RESET TO DEFAULT SETTINGS IN NVIDIA CONTROL PANEL.
+* **Rainbow graphics.**<br>
+Reset to default settings in NVIDIA Control Panel.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     occlusion_query = "fast" or "strict"
     (fixes unoccluded lens flares.)
