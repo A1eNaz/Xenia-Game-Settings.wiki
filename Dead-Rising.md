@@ -14,18 +14,16 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Graphics are broken.**<br>
-Even with `clear_memory_page_state = true`, It'll break either way.<br>
 * **Broken audio.**<br>
 Even when using new decoder, audio inevitably dies.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
-    (Fixes missing or broken audio)
+    (Fixes missing or broken audio.)
 
-    render_target_path_d3d12 = "rov"
-    (Fixes broken character models)
+    depth_bias_shader_offset = true
+    (Fixes broken character models.)
 
     clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    (Fixes warped graphics in game.)
