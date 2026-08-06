@@ -21,5 +21,8 @@ None afaik
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    readback_resolve = "fast"
+    (Renders photographs taken.)
+
     readback_memexport = false
     (Improves performance.)
