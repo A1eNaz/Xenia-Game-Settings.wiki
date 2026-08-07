@@ -22,3 +22,6 @@ None afaik.
 
     readback_resolve = "fast"
     (Fixes the custom liveries at the slight cost of performance.)
+
+    mount_cache = false
+    (Fixes the DLC not working.)
