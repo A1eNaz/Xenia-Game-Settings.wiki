@@ -30,4 +30,4 @@ No fix for the new decoder yet, best workaround is to disable SFX and car SFX th
     (Unlocks FPS.)
 
     readback_resolve = "fast"
-    (Fixes the bright bloom.)
+    (Fixes the overexposure but temporarily, setting it to "full" fixes it but it will be performance heavy.)
