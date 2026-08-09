@@ -20,6 +20,9 @@ None afaik.
     readback_resolve = "fast"
     (Fixes the bright bloom at the cost of performance.)
 
+    occlusion_query = "strict"
+    (Stops lights bleeding through walls.)
+
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
