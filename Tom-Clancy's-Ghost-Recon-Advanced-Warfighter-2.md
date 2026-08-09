@@ -24,6 +24,9 @@ None afaik
     readback_memexport = false
     (Improves performance.)
 
+    force_depth_clamp = true
+    (Fixes Z-Fighting.)
+
     launch_module = "Yeti_Final_Xenon.xex"
     (Launches the Single-Player.)
 
