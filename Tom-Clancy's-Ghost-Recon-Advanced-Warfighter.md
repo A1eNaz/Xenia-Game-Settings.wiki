@@ -20,6 +20,9 @@ None afaik
     readback_memexport = false
     (Improves performance.)
 
+    force_depth_clamp = true
+    (Fixes Z-Fighting.)
+
     Xenia Edge Settings:
     async_shader_compilation = false
     depth_float24_convert_in_pixel_shader = false
