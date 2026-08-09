@@ -17,9 +17,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    readback_resolve = "fast"
-    (Fixes the bright bloom at the cost of performance.)
-
     occlusion_query = "strict"
     (Stops lights bleeding through walls.)
 
