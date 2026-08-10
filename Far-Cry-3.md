@@ -27,8 +27,8 @@ None afaik
     clear_memory_page_state = true
     (Fixes the warped graphics.)
 
-    cl = "-skipintro"
-    (Skips intro.)
+    xma_decoder = "old"
+    (Fixes missing audio.)
 
     occlusion_query = "fast" or "strict"
     (fixes tagging/highlighting.)
@@ -40,4 +40,8 @@ None afaik
     (Fixes the character models.)
 
     scribble_heap = true
+    scribble_heap_value = 255
     (Can be used as an alternative for performance but some of the graphics aren't accurate.)
+
+    cl = "-skipintro"
+    (Skips intro.)
