@@ -31,4 +31,4 @@ No fixes atm.
     (Caps the FPS to 60.)
 
     xma_decoder = "old"
-    (Fixes the menu music but unsure if it's stable throughout the whole game.)
+    (Fixes missing audio.)
