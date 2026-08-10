@@ -15,7 +15,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Lights are not occluded.**<br>
-* **Invisible Main Menu.**<br>
 * **Broken graphics.**<br>
 no fixes I know of atm.
 
@@ -23,3 +22,6 @@ no fixes I know of atm.
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
+
+    occlusion_query = "strict"
+    (Fixes unoccluded lens flares.)
