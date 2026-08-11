@@ -34,14 +34,14 @@ None afaik
     (fixes tagging/highlighting.)
 
     readback_resolve = "full"
-    (Fixes the graphics at the cost of performance.)
-
-    gpu_allow_invalid_upload_range = true
-    (Fixes the character models.)
+    (Fixes majority of the graphics at the cost of performance. There's black flickering on the mountains.)
 
     scribble_heap = true
     scribble_heap_value = 255
     (Can be used as an alternative for performance but some of the graphics aren't accurate.)
+
+    gpu_allow_invalid_upload_range = true
+    (Fixes the character models.)
 
     cl = "-skipintro"
     (Skips intro.)
