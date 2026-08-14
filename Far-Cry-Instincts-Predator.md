@@ -15,8 +15,12 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Overexposure issue.**<br>
+Either set `readback_resolve to "full"` or enable the `Disable Bloom` patch.
 
 ### Recommended Settings 🔧
     occlusion_query = "fast" or "strict"
     (Fixes unoccluded lens flares.)
+
+    readback_resolve = "full"
+    (Fixes the overexposure.)
