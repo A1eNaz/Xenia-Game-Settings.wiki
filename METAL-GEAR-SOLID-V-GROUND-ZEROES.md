@@ -18,7 +18,13 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Fixes gamma.)
+    (Fixes excessive brightness on daytime levels.)
+
+    depth_bias_shader_offset = true
+    (Fixes flickering ground textures.)
+
+    gpu = "vulkan"
+    (Fixes occasional vertex explosions while on "Reflex Mode", explosions and Garbled textures.)
 
     framerate_limit = 120
     (Caps FPS to 60.)
