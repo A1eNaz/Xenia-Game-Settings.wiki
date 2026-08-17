@@ -2,7 +2,8 @@
 # Description 📄<br>
 **Burnout Revenge is a racing game in which your desire for destruction is as important as your ability to reach the finish line. The sequel to Burnout 3 adds some new features such as detailed car damage, crash combos, and a meter that rewards vengeance on the road.**<br>
 # Tools 🔧<br>
-⛔
+`PATCHES`<br>
+[Base Version](https://github.com/xenia-canary/game-patches/blob/main/patches/454107DC%20-%20Burnout%20Revenge.patch.toml)
 
 # Local/Online Multiplayer 🎮
     Split-Screen?             ✅
@@ -14,8 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Bright Bloom and obnoxious blur.**<br>
-Use this [PATCH](https://raw.githubusercontent.com/goldislead/game-patches/c31a23a10749cf28839ec63a8e6f3f94ac26c435/patches/454107DC%20-%20Burnout%20Revenge.patch.toml) as of now.
+* **Bright bloom and low resolution gaussian blur.**<br>
+Use the `PATCH` as of now.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
