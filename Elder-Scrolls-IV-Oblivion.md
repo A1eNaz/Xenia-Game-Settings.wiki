@@ -21,9 +21,6 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     occlusion_query = "fast" or "strict"
     (fixes unoccluded sun flares.)
 
