@@ -24,16 +24,13 @@ FPS higher than 90 causes this, it's recommended to play on 60 instead.
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
     readback_resolve = "full"
-    (Fixes the graphics and generates the save thumbnail at the cost of performance)
+    (Fixes the graphics and generates the save thumbnail at the cost of performance.)
 
     scribble_heap = true
-    (Fixes the graphics but it's slightly darker)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    (Fixes the graphics but it's slightly darker.)
