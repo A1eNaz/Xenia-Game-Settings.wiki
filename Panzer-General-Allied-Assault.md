@@ -19,6 +19,3 @@ None afaik.
 ### Recommended Settings 🔧
     readback_resolve = "full"
     (Fixes the textures at the cost of performance.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
