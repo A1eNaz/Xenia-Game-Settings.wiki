@@ -20,6 +20,3 @@ None afaik.
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
-
-    disable_context_promotion = true
-    (Fixes animations.)
