@@ -20,8 +20,5 @@ None afaik
     protect_zero = false
     (Stops the game from crashing.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     framerate_limit = 120
     (Caps the FPS to 120.)
