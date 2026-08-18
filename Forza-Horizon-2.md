@@ -16,7 +16,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Stuck in loading screen.**<br>
-having high fps breaks it, limiting fps to 30 fixes it
+having high FPS breaks it, limiting the FPS to 30 fixes it.
 
 ### Recommended Settings 🔧
     mount_cache = true
