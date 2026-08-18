@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **noisy foliage on Nvidia GPUs.**<br>
+* **Noisy foliage on NVIDIA GPUs.**<br>
 no fixes atm.
 
 ### Recommended Settings 🔧
