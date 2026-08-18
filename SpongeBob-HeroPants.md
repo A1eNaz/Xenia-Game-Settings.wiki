@@ -21,5 +21,5 @@ None afaik
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
 
-    render_target_path_d3d12 = "rov"
-    (Fixes the decals.)
+    depth_bias_shader_offset = true
+    (Fixes the 2D decals.)
