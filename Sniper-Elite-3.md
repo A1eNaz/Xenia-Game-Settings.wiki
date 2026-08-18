@@ -21,5 +21,5 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
+    render_target_path_d3d12 = "rov"
+    (Fixes lighting issues with the game.)
