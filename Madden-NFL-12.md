@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+None afaik
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes animations.)
+    None afaik
