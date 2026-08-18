@@ -19,12 +19,9 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **The dog and character model have black shading.**<br>
-Use the `patches` to fix it.
+Use the `PATCHES` to fix it.
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics in game)
-
     readback_resolve = "fast"
     (Fixes the texture morphing at a slight cost of performance.)
 
