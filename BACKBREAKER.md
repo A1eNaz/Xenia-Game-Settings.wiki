@@ -18,7 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Renders the field and spectators at the cost of performance.)
+    (Renders the field and spectators.)
 
     scribble_heap = true
     (Can be used as an alternative for performance but some of the graphics aren't accurate.)
