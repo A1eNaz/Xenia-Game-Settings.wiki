@@ -18,8 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 no fixes unfortunately.
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics on characters)
-
     framerate_limit = 0
-    (Only required for Netplay when the game runs in slow motion)
+    (Only required for Netplay when the game runs in slow motion.)
