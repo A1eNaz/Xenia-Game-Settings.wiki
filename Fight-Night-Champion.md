@@ -31,8 +31,5 @@ Use the `Netplay Build` and set `license_mask to -1.`
     framerate_limit = 0
     (Unlocks FPS with the patch.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics ingame.)
-
     readback_resolve = "full"
     (Fixes the textures.)
