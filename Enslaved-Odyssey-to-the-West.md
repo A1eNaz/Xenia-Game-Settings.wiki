@@ -17,13 +17,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game has horrible performance.**<br>
-it's not worth playing this game on Xenia for now. <br>
-* **Audio breaks when launching the game a second time.**<br>
-disable `disable_context_promotion` or delete the `cache_host` folder.
+it's not worth playing this game on Xenia for now.
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes animations at the cost of performance.)
-
     readback_memexport = false
     (Improves performance.)
