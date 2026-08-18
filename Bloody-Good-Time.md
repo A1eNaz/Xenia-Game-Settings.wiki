@@ -19,7 +19,7 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Fixes the broken text at the cost of performance.)
+    (Fixes the broken text.)
 
     break_on_unimplemented_instructions = false
     (Stops the game from crashing)
