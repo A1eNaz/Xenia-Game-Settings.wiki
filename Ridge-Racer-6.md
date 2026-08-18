@@ -18,8 +18,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     use_fuzzy_alpha_epsilon = true
     (Fixes the noise in game.)
