@@ -19,6 +19,3 @@ None afaik.
 ### Recommended Settings 🔧
     mount_cache = true
     (Stops the game from crashing.)
-
-    disable_context_promotion = true
-    (Fixes animations.)
