@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **EVerything is unlocked.**<br>
+Bug with the game itself, not the emulator.
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
