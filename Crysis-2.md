@@ -16,15 +16,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game is very dark.**<br>
-Even with the recommended settings, it's still `not worth playing this game on Xenia for now.`
+None afaik
 
 ### Recommended Settings 🔧
     gpu_allow_invalid_fetch_constants = true
     (Fixes transparency effects.)
-
-    readback_resolve = "full"
-    (Fixes the textures.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
