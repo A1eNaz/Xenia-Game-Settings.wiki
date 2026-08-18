@@ -25,5 +25,5 @@ None afaik
     readback_memexport = true
     (Fixes vertex explosions.)
 
-    readback_resolve = "full"
+    readback_resolve = "fast"
     (Fixes the brightness.)
