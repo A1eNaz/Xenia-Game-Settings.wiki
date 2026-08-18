@@ -14,12 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**it's not recommended to play this game on Xenia atm.**<br>
-* **LeBron James' intro at the beginning has broken coloring.**<br>
-No fixes unfortunately.<br>
-* **Audio breaks when launching the game a second time.**<br>
-disable `disable_context_promotion` or delete the `cache_host` folder.
+None afaik
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes broken character models.)
+    None afaik
