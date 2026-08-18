@@ -15,15 +15,12 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Story crashes after a while.**<br>
-no fixes unfortunately
+no fixes unfortunately.
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     readback_memexport = false
     (Improves performance.)
-
-    clear_memory_page_state = true
-    (Fixes broken textures.)
