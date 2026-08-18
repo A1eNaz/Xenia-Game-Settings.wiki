@@ -17,8 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     occlusion_query = "strict"
     (Fixes unoccluded lens flares.)
