@@ -22,8 +22,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     framerate_limit = 0
     (Unlocks FPS.)
 
-    disable_context_promotion = true
-    (Fixes animations.)
-
     readback_resolve = "fast"
-    (Fixes the stadiums daytime lighting but at the cost of performance.)
+    (Fixes the stadiums daytime lighting.)
