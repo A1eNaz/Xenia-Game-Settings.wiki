@@ -21,5 +21,5 @@ None afaik
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
-    render_target_path_d3d12 = "rov"
-    (Fixes the decals.)
+    depth_bias_shader_offset = true
+    (Fixes the 2D decals.)
