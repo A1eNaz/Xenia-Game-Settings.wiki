@@ -24,6 +24,3 @@ Extract the game and `copy nativeXenon\ZZPack2 from the game's folder` into `Xen
 
     mount_cache = false
     (Fixes crashing.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
