@@ -17,8 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    Copy ZoE1_ProjectFinal.xex to ZoE1's Folder and play it there
-    Copy ZoE2_ProjectFinal.xex to ZoE2's Folder and play it there
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game)
+    Copy ZoE1_ProjectFinal.xex to ZoE1's Folder and play it there.
+    Copy ZoE2_ProjectFinal.xex to ZoE2's Folder and play it there.
