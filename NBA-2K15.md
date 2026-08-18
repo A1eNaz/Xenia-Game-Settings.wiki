@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-**it's not recommended to play this game on Xenia atm.**
+None afaik
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes player models.)
+    None afaik
