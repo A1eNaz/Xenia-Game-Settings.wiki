@@ -27,10 +27,7 @@ It's `not worth playing this game on Xenia for now.`
 
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
-
-    clear_memory_page_state = true
-    (fixes warped graphics ingame.)
+    (Unlocks FPS.)
 
     readback_resolve = "full"
     (fixes the broken lighting, yet to confirm.)
