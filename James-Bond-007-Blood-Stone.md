@@ -18,10 +18,7 @@ None afaik
 
 ### Recommended Settings 🔧
     disassemble_functions = true
-    (Stops the game from crashing)
-
-    disable_context_promotion = true
-    (Fixes animations)
+    (Stops the game from crashing.)
 
     readback_resolve = "fast"
     (Fixes the bright bloom at the cost of performance.)
