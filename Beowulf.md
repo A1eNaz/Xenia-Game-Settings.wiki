@@ -20,6 +20,3 @@ None afaik.
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Prevents softlocking in cutscenes.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics ingame.)
