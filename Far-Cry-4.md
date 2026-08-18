@@ -19,22 +19,26 @@ None afaik
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
-    (Unlocks FPS)
+    (Unlocks FPS.)
 
     framerate_limit = 120
-    (Caps the FPS to 60)
+    (Caps the FPS to 60.)
 
-    clear_memory_page_state = true
-    (Fixes the warped graphics.)
+    xma_decoder = "old"
+    (Fixes missing audio.)
+
+    occlusion_query = "fast" or "strict"
+    (fixes tagging/highlighting.)
 
     readback_resolve = "full"
-    (Fixes the graphics at the cost of performance.)
+    (Fixes majority of the graphics at the cost of performance. There's black flickering on the mountains.)
+
+    scribble_heap = true
+    scribble_heap_value = 255
+    (Can be used as an alternative for performance but some of the graphics aren't accurate.)
 
     gpu_allow_invalid_upload_range = true
     (Fixes the character models.)
-
-    scribble_heap = true
-    (Can be used as an alternative for performance but some of the graphics aren't accurate.)
 
     cl = "-skipintro"
     (Skips intro.)
