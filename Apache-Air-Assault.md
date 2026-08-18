@@ -18,4 +18,4 @@ None afaik.
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Fixes the brightness and ground textures at the cost of performance.)
+    (Fixes the brightness and ground textures.)
