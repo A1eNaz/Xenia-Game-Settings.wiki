@@ -19,3 +19,6 @@ None afaik.
 ### Recommended Settings 🔧
     occlusion_query = "fast" or "strict"
     (Fixes the lighting.)
+
+    force_depth_clamp = true
+    (Fixes Butcher Bay's lighting.)
