@@ -25,8 +25,5 @@ No fixes atm.
     occlusion_query = "fast
     (Fixes unoccluded lens flares.)
 
-    disable_context_promotion = true
-    (Fixes the models flipped upside down.)
-
     readback_resolve = "full"
     (Fixes the darker gamma at the cost of performance.)
