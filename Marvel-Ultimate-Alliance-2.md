@@ -17,15 +17,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    use_dedicated_xma_thread = false
-    xma_decoder = "new"
-    (Fixes missing or broken audio)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game)
-
-    protect_zero = false
-    (Stops the game from crashing)
-
-    query_occlusion_sample_lower_threshold = -1
-    (stops the lights rendering through the walls)
+    None afaik
