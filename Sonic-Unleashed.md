@@ -33,6 +33,3 @@ It's a rendering issue with NVIDIA which means there are no fixes unfortunately.
 
     d3d12_allow_variable_refresh_rate_and_tearing = false
     (Fixes the screen tearing, ONLY IF YOU ARE HAVING ISSUES WITH IT.)
-
-    clear_memory_page_state = true
-    (Fixes the warped graphics in game.)
