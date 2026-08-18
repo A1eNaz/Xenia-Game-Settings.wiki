@@ -43,9 +43,3 @@ This needs to be done only once per emulator run, but make sure to do it before 
 
     draw_resolution_scale_threshold = 320 (400 if you use the 720p patch.)
     (Fixes striped res scaling artifacts on lamps and other light sources.)
-
-    protect_zero = false
-    (Stops the game from crashing, only for Xenia Master.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
