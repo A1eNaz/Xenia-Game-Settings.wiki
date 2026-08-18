@@ -22,7 +22,4 @@ Limit your FPS to 30.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
-    (Caps the FPS to 60)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
+    (Caps the FPS to 60.)
