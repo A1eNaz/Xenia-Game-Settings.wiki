@@ -23,9 +23,6 @@ Even with the recommended settings, it's still `not worth playing this game on X
     gpu_allow_invalid_fetch_constants = true
     (Fixes transparency effects.)
 
-    disable_context_promotion = true
-    (Fixes animations.)
-
     readback_resolve = "full"
     (Fixes the textures.)
 
