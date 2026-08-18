@@ -18,7 +18,4 @@ None afaik.
 
 ### Recommended Settings 🔧
     gpu_allow_invalid_fetch_constants = true
-    (Fixes transparency stuff)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
+    (Fixes transparency stuff.)
