@@ -17,9 +17,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     readback_resolve = "full"
     (Required for photos to render at the cost of performance.)
 
