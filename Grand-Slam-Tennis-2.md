@@ -15,9 +15,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 **it's not recommended to play this game on Xenia atm.**<br>
-* **Audio breaks when launching the game a second time.**<br>
-disable `disable_context_promotion` or delete the `cache_host` folder.
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes the animations.)
+    None afaik
