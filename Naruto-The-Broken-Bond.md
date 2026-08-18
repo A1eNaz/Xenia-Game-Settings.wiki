@@ -22,5 +22,4 @@ None afaik
     (Fixes missing or broken audio.)
 
     gpu_allow_invalid_upload_range = true
-    clear_memory_page_state = true
     (Fixes warped/missing graphical effects in game.)
