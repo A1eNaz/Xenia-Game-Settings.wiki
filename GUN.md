@@ -20,6 +20,3 @@ None afaik
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
