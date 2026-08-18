@@ -21,11 +21,5 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    disable_context_promotion = true
-    (Fixes animations.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     readback_resolve = "fast"
-    (Fixes the stadiums daytime lighting but at the cost of performance.)
+    (Fixes the stadiums daytime lighting.)
