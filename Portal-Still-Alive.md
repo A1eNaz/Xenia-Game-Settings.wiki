@@ -24,9 +24,6 @@ None afaik
     cl = "-dvd -game portal +fps_max 0"
     (Boots the game and unlocks the FPS.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     readback_resolve = "fast"
     (Fixes the garbled text.)
 
