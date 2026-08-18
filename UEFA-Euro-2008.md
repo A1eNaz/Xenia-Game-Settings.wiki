@@ -18,4 +18,4 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Fixes the stadiums daytime lighting but at the cost of performance.)
+    (Fixes the stadiums daytime lighting.)
