@@ -21,9 +21,6 @@ None afaik
     readback_resolve = "fast"
     (memexport renders graphics. resolve fixes the missing textures.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     occlusion_query = "strict"
     (Fixes lens flares.)
 
