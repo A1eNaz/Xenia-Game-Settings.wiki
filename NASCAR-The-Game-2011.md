@@ -22,6 +22,3 @@ None afaik
 
     readback_resolve = "full"
     (Renders the car livery.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
