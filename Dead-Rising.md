@@ -24,6 +24,3 @@ Even when using new decoder, audio inevitably dies.
 
     depth_bias_shader_offset = true
     (Fixes broken character models.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
