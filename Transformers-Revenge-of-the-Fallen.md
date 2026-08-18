@@ -21,8 +21,5 @@ None afaik
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     readback_resolve = "fast"
     (Fixes the broken shadows and lighting.)
