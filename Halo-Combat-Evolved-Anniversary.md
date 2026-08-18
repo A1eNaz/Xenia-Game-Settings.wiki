@@ -18,9 +18,6 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 none afaik.
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     gamma_render_target_as_unorm16 = false
     readback_resolve = "full"
     (Fixes the flashlight and excessive brightness/darkness.)
