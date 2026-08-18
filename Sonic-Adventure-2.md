@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+None afaik
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes the warped graphics in game.)
+    None afaik
