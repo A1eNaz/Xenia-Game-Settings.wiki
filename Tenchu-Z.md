@@ -15,18 +15,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **White Noise on characters.**<br>
-Set `use_fuzzy_alpha_epsilon to true`
+* **White noise on characters.**<br>
+Set `use_fuzzy_alpha_epsilon to true`.
 
 ### Recommended Settings 🔧
     protect_zero = false
-    (Stops the game from crashing)
+    (Stops the game from crashing.)
 
     scribble_heap = true
-    (Fixes something of some sort maybe?)
+    (Fixes something of some sort?)
 
     use_fuzzy_alpha_epsilon = true
     (Fixes the noise in game.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics in game)
