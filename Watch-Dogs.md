@@ -14,15 +14,12 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **random freezes when loading to gameplay.**<br>
-* **dark vertical lines covering whole screen.**<br>
-* **sun flare is not occluded.**<br>
-no fixes atm.
+* **Random freezes when loading to gameplay.**<br>
+* **Dark vertical lines covering whole screen.**<br>
+* **Sun flare is not occluded.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
