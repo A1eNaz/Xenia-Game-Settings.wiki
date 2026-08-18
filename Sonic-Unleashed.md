@@ -32,4 +32,4 @@ It's a rendering issue with NVIDIA which means there are no fixes unfortunately.
     (Stops the crashing for the most part.)
 
     d3d12_allow_variable_refresh_rate_and_tearing = false
-    (Fixes the screen tearing, ONLY IF YOU ARE HAVING ISSUES WITH IT.)
+    (Fixes the screen tearing, Only if you are having issues with it.)
