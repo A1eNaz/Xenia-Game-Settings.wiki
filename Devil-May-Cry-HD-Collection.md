@@ -18,5 +18,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 Press `F5` to clear the remaining artifacts.
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes the warped graphics for DMC1.)
+    None afaik
