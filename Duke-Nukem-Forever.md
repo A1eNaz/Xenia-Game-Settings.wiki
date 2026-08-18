@@ -20,3 +20,6 @@ No fixes atm.
 ### Recommended Settings 🔧
     readback_memexport = false
     (Improves performance.)
+
+    occlusion_query = "strict"
+    (Prevents some objects from flickering.)
