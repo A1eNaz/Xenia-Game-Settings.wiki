@@ -17,5 +17,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 **it's not recommended to play this game on Xenia atm.**
 
 ### Recommended Settings 🔧
-    disable_context_promotion = true
-    (Fixes the broken animations.)
+    None afaik
