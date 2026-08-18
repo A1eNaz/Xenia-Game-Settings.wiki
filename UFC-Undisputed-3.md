@@ -20,6 +20,3 @@ None afaik
 ### Recommended Settings 🔧
     readback_resolve = "full"
     (Fixes CAF textures afaik.)
-
-    clear_memory_page_state = true
-    (Fixes warped graphics ingame.)
