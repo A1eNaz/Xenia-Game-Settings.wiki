@@ -39,9 +39,6 @@ Cap the FPS to 30/60, Press F5 and do not upscale the resolution.
     xma_decoder = "new"
     (Fixes audio stuff.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics in game.)
-
     framerate_limit = 120
     (Caps the FPS to 60.)
 
