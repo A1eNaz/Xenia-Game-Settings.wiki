@@ -25,9 +25,6 @@ Use the `PATCHES` provided.
     readback_memexport = false
     (Improves performance.)
 
-    clear_memory_page_state = true
-    (Fixes the warped graphics in game.)
-
     query_occlusion_sample_lower_threshold = 1
     (Fixes the lights shining through the walls.)
 
