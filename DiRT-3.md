@@ -21,9 +21,6 @@ None afaik
     framerate_limit = 0
     (Unlocks FPS.)
 
-    clear_memory_page_state = true
-    (Fixes warped graphics ingame.)
-
     readback_resolve = "full"
     (Fixes excessive brightness/darkness.)
 
