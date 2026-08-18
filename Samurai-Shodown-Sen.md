@@ -14,9 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **the vegetation looks more blocky than a 1x1 lego piece.**<br>
-TURN OFF use_fuzzy_alpha_epsilon
+None afaik
 
 ### Recommended Settings 🔧
     use_fuzzy_alpha_epsilon = false
-    READ THE Known issues
+    (Fixes vegetation issues.)
