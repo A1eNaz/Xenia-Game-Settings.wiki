@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Softlocking before the hod boss fight, the elevator doesn't trigger.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     occlusion_query = "strict"
