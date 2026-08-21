@@ -25,7 +25,7 @@ Bug with the game itself, not the emulator.
     (Fixes flickering ground textures.)
 
     gpu = "vulkan"
-    (Fixes occasional vertex explosions while on "Reflex Mode", explosions and Garbled textures.)
+    (Fixes occasional vertex explosions while on "Reflex Mode", explosions and garbled textures.)
 
     framerate_limit = 120
     (Caps FPS to 60.)
