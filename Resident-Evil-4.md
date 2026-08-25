@@ -19,5 +19,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 No fixes atm.
 
 ### Recommended Settings 🔧
+    ignore_thread_affinities = false
+    (Reaches gameplay.)
+
+    delay_via_maybeyield = true
+    (Improves performance.)
+
+    protect_zero = false
+    (Prevents freezing when skipping cutscenes.)
+
     render_target_path = "rov"
     (Fixes texture issues and Z-Fighting.)
