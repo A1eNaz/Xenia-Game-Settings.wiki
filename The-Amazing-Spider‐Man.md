@@ -20,3 +20,6 @@ No fixes atm.
 ### Recommended Settings 🔧
     render_target_path_d3d12 = "rov"
     (Corrects lighting issues but ROV introduces excessive bloom and strange draw distance problems.)
+
+    readback_resolve = "full"
+    (Renders photographs correctly.)
