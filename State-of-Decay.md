@@ -17,9 +17,8 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
-    query_occlusion_sample_lower_threshold = 80
-    query_occlusion_sample_upper_threshold = 100
+    occlusion_query_querybatch_range = 32
     (Fixes missing textures.)
 
     readback_resolve = "full"
-    (Fixes something.)
+    (Fixes most of the flickering textures.)
