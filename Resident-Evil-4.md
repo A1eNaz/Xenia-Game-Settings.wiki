@@ -15,7 +15,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Random crashing.**<br>
-* **Audio crackling.**<br>
+* **Audio crackling when using ROV.**<br>
 No fixes atm.
 
 ### Recommended Settings 🔧
