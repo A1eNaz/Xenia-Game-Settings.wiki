@@ -25,3 +25,7 @@ None afaik.
 
     mount_cache = false
     (Fixes the DLC not working.)
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks the FPS.)
