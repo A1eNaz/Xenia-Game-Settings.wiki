@@ -14,11 +14,19 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-just play it on pc instead.
+* **Heavy pixellation during a cutscene but things return to normal after it ends.**<br>
+* **A couple of times loading into gameplay, the terrain and collision doesn't load correctly causing characters and the ship to fall through the map.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     launch_module = "scimitar_final.xex"
     (launches the singleplayer.)
+
+    occlusion_query = "strict"
+    (Fixes lens flares and prevents geometry flickering.)
+
+    readback_resolve = "full"
+    (Fixes lighting in Abstergo offices and might be needed in other areas but performance will be heavy.)
 
     framerate_limit = 120
     (Caps the FPS to 60.)
