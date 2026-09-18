@@ -15,14 +15,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Occasionally a few textures wouldn't load and would default to black.**<br>
+Rebooting xenia fixes it.
 
 ### Recommended Settings 🔧
-    readback_resolve = "fast"
-    (Fixes the garbled text.)
+    gamma_render_target_as_unorm16 = false
+    (Corrects gamma but GLaDOS's particle effects become corrupted.)
 
-    occlusion_query = "fast" or "strict"
-    (Fixes unoccluded lens flares.)
+    readback_resolve = "full"
+    (Fixes missing text.)
 
     cl = "-novid"
     (Skips intro.)
