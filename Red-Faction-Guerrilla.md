@@ -14,7 +14,6 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Lights are not occluded.**<br>
 * **Broken graphics.**<br>
 no fixes I know of atm.
 
