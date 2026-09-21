@@ -23,5 +23,5 @@ no fixes I know of atm.
     framerate_limit = 0
     (Unlocks FPS.)
 
-    occlusion_query = "strict"
+    occlusion_query = "fast"
     (Fixes unoccluded lens flares.)
