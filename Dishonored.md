@@ -29,5 +29,5 @@ None afaik.
     cl = "-nostartupmovies"
     (Skips intro.)
 
-    occlusion_query = "fake"
+    occlusion_query = "fast"
     (Avoids rendering and stability issues.)
