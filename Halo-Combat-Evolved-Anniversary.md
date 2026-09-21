@@ -22,6 +22,5 @@ none afaik.
     readback_resolve = "full"
     (Fixes the flashlight and excessive brightness/darkness.)
 
-    query_occlusion_querybatch_range = 256
-    occlusion_query = "fake"
+    occlusion_query = "fast"
     (Fixes flickering textures.)
