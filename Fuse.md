@@ -24,7 +24,7 @@ Restarting Xenia fixes it.<br>
     xma_decoder = "new"
     (Prevents delay between dialogue.)
 
-    occlusion_query = "fake"
+    occlusion_query = "fast"
     (Fixes hanging.)
 
     readback_resolve = "full"
