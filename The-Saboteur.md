@@ -14,9 +14,20 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **A few lens flares are unoccluded.**<br>
+No fix even with `occlusion_query = "strict"` or full_counters.<br>
+* **Start menu is randomly glitched sometimes and doesn't render properly.**<br>
+* **Late game missions suffer from bad frame timing with a lot of action on screen.**<br>
+No fix atm.
 
 ### Recommended Settings 🔧
+    readback_resolve = "fast"
+    (Fixes excessive brightness.)
+
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
+
+    vsync = false
+    framerate_limit = 0
+    (Unlocks the FPS.)
