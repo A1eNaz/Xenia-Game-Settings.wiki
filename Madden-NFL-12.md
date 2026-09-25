@@ -17,4 +17,5 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    None afaik
+    readback_resolve = "fast"
+    (renders players on the sideline properly.)
