@@ -20,3 +20,6 @@ No fixes unfortunately.
 ### Recommended Settings 🔧
     mount_cache = true
     (Stops the game from crashing.)
+
+    readback_resolve = "fast"
+    (renders players on the sideline properly.)
