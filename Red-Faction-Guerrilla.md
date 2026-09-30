@@ -14,13 +14,18 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Broken graphics.**<br>
-no fixes I know of atm.
+None afaik.
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
 
-    occlusion_query = "fast"
-    (Fixes unoccluded lens flares.)
+    mulsc_round_toward_zero = true
+    (Fixes vertex explosions.)
+
+    draw_resolution_scale_threshold = 320
+    (Fixes distorted flares but causes some flickering in D3D12, seems good in Vulkan.)
+
+    occlusion_query = "strict"
+    (Fixes flickering geometry and unoccluded lens flares.)
