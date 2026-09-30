@@ -14,14 +14,18 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues⚠️
-None afaik.
+* **Vertex explosions after the buggy was made up.**<br>
+Pressing F5 fixes it, `clear_memory_page_state = true` should also prevent this too but not tested thoroughly.
 
 ### Recommended Settings 🔧
-    readback_resolve = "full"
-    (Fixes broken graphics at the cost of performance.)
+    readback_resolve = "fast"
+    (Fixes the broken graphics.)
 
-    occlusion_query = "fake"
-    (Fixes the hanging.)
+    gpu_allow_invalid_upload_range = true
+    (Fixes missing HUD elements, objects and enemies in some areas.)
+
+    occlusion_query = "strict"
+    (Fixes the textures flickering in and out constantly.)
 
     cl = "+com_skipIntroVideo 1"
     (Skips intro.)
