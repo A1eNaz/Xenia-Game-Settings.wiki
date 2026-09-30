@@ -23,6 +23,9 @@ Use the `PATCHES` to fix it.
     readback_memexport = false
     (Improves performance.)
 
+    occlusion_query = "fast"
+    (Prevents unoccluded lens flares.)
+
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
