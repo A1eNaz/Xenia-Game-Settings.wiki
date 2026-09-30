@@ -20,6 +20,9 @@ None afaik.
     readback_resolve = "full"
     (Fixes the textures during the menu.)
 
+    occlusion_query = "strict"
+    (Fixes unoccluded lens flares.)
+
     controller_hotkeys = true
     (Turn off Readback_Resolve with A + Guide Button after going ingame)
 
