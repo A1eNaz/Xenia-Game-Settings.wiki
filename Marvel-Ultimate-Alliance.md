@@ -14,14 +14,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game isn't stable.**<br>
-* **Glitchy audio.**<br>
-Even with new decoder, audio still becomes glitchy then the game crashes eventually.
+* **Game randomly crashes.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "old"
-    (Prevents the game from crashing after a bit but music still disappears.)
+    (Prevents the game from crashing after a bit.)
 
     clear_memory_page_state = true
     (Fixes warped graphics in game.)
