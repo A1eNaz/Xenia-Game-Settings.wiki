@@ -21,4 +21,4 @@ None afaik
     (Caps the FPS to 60.)
 
     readback_resolve = "full"
-    (Fixes the player uniforms.)
+    (Fixes the player uniforms and corrupted text.)
