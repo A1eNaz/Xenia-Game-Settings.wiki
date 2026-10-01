@@ -14,11 +14,12 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Game hangs occasionally when creating a profile and loading into a game.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
     (Caps the FPS to 60.)
 
     readback_resolve = "full"
-    (Fixes the player uniforms.)
+    (Fixes the player uniforms and corrupted text.)
