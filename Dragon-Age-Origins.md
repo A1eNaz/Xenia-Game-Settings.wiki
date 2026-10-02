@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Graphical issues.**<br>
+Nothing in the config fixes the problems but saving, quitting xenia and reloading again seems to resolve it.
 
 ### Recommended Settings 🔧
     vsync = false
