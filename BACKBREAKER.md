@@ -8,9 +8,9 @@
     Split-Screen?             ✅
     Connects Online?          ✅
     Match with Others?        ✅
-    Works on Public Servers?  🟠 tested locally.
+    Works on Public Servers?  🟠 Tested locally.
     Local Servers Only?       ❌
-    Systemlink Working?       ⚠️ servers required.
+    Systemlink Working?       ⚠️ Servers required.
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
@@ -18,7 +18,8 @@ None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
-    (Renders the field and spectators.)
+    force_depth_clamp = true
+    (Fixes the rendering issues.)
 
     scribble_heap = true
     (Can be used as an alternative for performance but some of the graphics aren't accurate.)
