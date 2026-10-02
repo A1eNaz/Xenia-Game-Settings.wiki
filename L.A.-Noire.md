@@ -17,5 +17,4 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    gpu = "vulkan"
-    (Fixes missing player torso.)
+    None afaik
