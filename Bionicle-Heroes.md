@@ -15,8 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Something obstructing the screen.**<br>
-no fixes for this atm.
+None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "full"
