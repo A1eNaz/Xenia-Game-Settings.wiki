@@ -14,10 +14,10 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Dogs can experience vertex explosions, while cats and Sims may have glitchy textures.**<br>
-* **Sometimes the family portrait is missing at least one Sim though this may be a game bug.**<br>
-* **Sim icons don't render correctly.**<br>
-Readback does not fix any of these issues, It's recommended to play this on PC instead.
+* **Crashing issues.**<br>
+It's recommended to play this on PC instead.
 
 ### Recommended Settings 🔧
-    None afaik
+    readback_resolve = "full"
+    readback_memexport = true
+    (Fixes Sims characters pictures, corrupted textures and vertex explosions.)
