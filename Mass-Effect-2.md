@@ -27,6 +27,9 @@ Use the `PATCHES` to fix it.
     readback_memexport = false
     (Improves performance.)
 
+    window_offset_in_edram = false
+    (Fixes the MSAA tiling issues.)
+
     occlusion_query_sample_count_saturation = 0.85
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
