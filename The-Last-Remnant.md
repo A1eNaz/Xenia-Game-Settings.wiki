@@ -16,7 +16,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Black Shading issues.**<br>
-Use the `PATCHES` provided.<br>
+Use the `PATCHES` provided or check the recommended settings.<br>
 * **UI/Menus too fast.**<br>
 Having Unlocked FPS causes this issue.
 
@@ -24,6 +24,10 @@ Having Unlocked FPS causes this issue.
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
 
     readback_memexport = false
     (Improves performance.)
