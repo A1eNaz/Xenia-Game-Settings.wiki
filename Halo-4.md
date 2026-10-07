@@ -18,12 +18,14 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Texture flickering in the lower portion of the screen.**<br>
-No fixes atm.
+None afaik
 
 ### Recommended Settings 🔧
     occlusion_query = "fast
     (Fixes unoccluded lens flares.)
+
+    window_offset_in_edram = true
+    (Fixes flickering shapes around the bottom of the screen.)
 
     readback_resolve = "full"
     (Fixes the darker gamma at the cost of performance.)
