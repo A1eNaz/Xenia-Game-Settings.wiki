@@ -15,13 +15,17 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Black Shading issue.**<br>
-Use the `PATCHES` to fix it.
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     framerate_limit = 0
     vsync = false
     (Unlocks FPS.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
 
     protect_zero = false
     (Stops the game from crashing.)
