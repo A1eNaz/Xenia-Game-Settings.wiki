@@ -14,8 +14,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **Black Shading issues.**<br>
+Check the recommended settings.
+* **Flickering textures when jumping off the airplane.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     readback_memexport = false
     (Improves performance.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
