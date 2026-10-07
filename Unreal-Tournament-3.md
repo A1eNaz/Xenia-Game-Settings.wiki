@@ -15,8 +15,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     readback_memexport = false
     (Improves performance.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
