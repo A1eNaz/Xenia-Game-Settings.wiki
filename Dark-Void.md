@@ -17,13 +17,17 @@ Dark Void’s unique combination of jet-pack powered dog-fighting and ground-bas
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Black Shading issue.**<br>
- Use the `PATCHES` provided.
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Prevents corrupted audio for a little longer before failing.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
 
     readback_memexport = false
     (Improves performance.)
