@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Warped graphics don't disappear with `clear_memory`.**<br>
-Press `F5` to clear the remaining artifacts.
+None afaik
 
 ### Recommended Settings 🔧
     None afaik
