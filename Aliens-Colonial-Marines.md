@@ -21,6 +21,9 @@ None afaik
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    window_offset_in_edram = true
+    (Fixes flickering and other depth bugs on the bottom half of the screen.)
+
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
