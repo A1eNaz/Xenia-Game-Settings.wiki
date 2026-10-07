@@ -21,7 +21,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    occlusion_query = "fast
+    occlusion_query = "fast"
     (Fixes unoccluded lens flares.)
 
     window_offset_in_edram = true
