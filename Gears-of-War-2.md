@@ -20,8 +20,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
 
 # Known issues ⚠️
-* **Black Shading issue.**<br>
-Use the `PATCHES` to fix it.
+* **Black Shading issues.**<br>
+Check the recommended settings.
 
 ### Recommended Settings 🔧
     vsync = false
@@ -30,6 +30,10 @@ Use the `PATCHES` to fix it.
 
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
 
     readback_memexport = false
     (Improves performance.)
