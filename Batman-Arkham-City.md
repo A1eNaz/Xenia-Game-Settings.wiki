@@ -18,13 +18,20 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Lights bleeding through the walls.**<br>
-Use the `PATCHES.`
+* **Black Shading issues.**<br>
+Check the recommended settings.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
+
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
+
+    async_shader_compilation = false
+    (Fixes rendering issues.)
 
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
