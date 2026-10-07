@@ -19,7 +19,3 @@ None afaik
 ### Recommended Settings 🔧
     disable_context_promotion = true
     (Workaround for AVX-512 hanging in the legal screens, not tested thoroughly so it could present issues.)
-
-    gpu = "vulkan"
-    render_target_path_vulkan = "fsi"
-    (Fixes the pitch black areas at the cost of performance.)
