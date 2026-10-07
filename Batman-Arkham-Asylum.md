@@ -15,8 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Black Shading issue.**<br>
- Use the `PATCHES` provided.
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
@@ -26,14 +26,15 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     readback_memexport = false
     (Improves performance.)
 
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
+
     async_shader_compilation = false
-    (Should prevent object popping. Not tested thoroughly.)
+    (Fixes rendering issues.)
+
+    occlusion_query = "strict"
+    (fixes unoccluded lens flares.)
 
     framerate_limit = 120
     (Caps the FPS to 60)
-
-    internal_display_resolution = 4
-    (Fixes the black tiling.)
-
-    disable_context_promotion = true
-    (Workaround for AVX-512 hanging in the legal screens, not tested thoroughly so it could present issues.)
