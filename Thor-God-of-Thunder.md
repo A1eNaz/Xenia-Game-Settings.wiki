@@ -15,8 +15,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Black tiling from broken MSAA.**<br>
-Use the `PATCHES` to fix it or change the `internal_display_resolution`.
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     cl = "-nostartupmovies"
@@ -25,5 +25,6 @@ Use the `PATCHES` to fix it or change the `internal_display_resolution`.
     readback_memexport = false
     (Improves performance.)
 
-    internal_display_resolution = 5
-    (Fixes the black tiling.)
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
