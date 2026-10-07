@@ -16,7 +16,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Black Shading issues.**<br>
-Check the recommended settings.
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     depth_bias_shader_offset = true
