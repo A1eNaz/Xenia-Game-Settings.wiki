@@ -1,5 +1,5 @@
 # PRESS CTRL+F AND SEARCH FOR YOUR GAME.
-### **`625 Games on the list.`**
+### **`631 Games on the list.`**
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/007%20Legends.png) [007 Legends](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/007-Legends)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2006%20FIFA%20World%20Cup.png) [2006 FIFA World Cup](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2006-FIFA-World-Cup)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/2010%20FIFA%20World%20Cup%20South%20Africa.png) [2010 FIFA World Cup South Africa](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/2010-FIFA-World-Cup-South-Africa)
@@ -147,6 +147,8 @@
 ## ![](https://cdn2.steamgriddb.com/icon/212ad7bb06e34ce8eff54540c30efdff/32/48x48.png) [Dead Rising 2 Case West](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Rising-2-Case-West)
 ## ![](https://cdn2.steamgriddb.com/icon/736af97802ac911f1b7f454489821925/32/48x48.png) [Dead Rising 2 Case Zero](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Rising-2-Case-Zero)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DR2%20OTR.png) [Dead Rising 2 Off the Record](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Dead-Rising-2-Off-the-Record)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DEF%20JAM%20ICON.png) [DEF JAM ICON](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DEF-JAM-ICON)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/DEF%20JAM%20RAPSTAR.png) [DEF JAM RAPSTAR](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/DEF-JAM-RAPSTAR)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Defense%20Technica.png) [Defense Technica](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Defense-Technica)
 ## ![](https://cdn2.steamgriddb.com/icon/e0ddc27e24c6e49ace5a5dcef6c784eb/32/48x48.png) [Devil May Cry HD Collection](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Devil%20May%20Cry%20HD%20Collection)
 ## ![](https://cdn2.steamgriddb.com/icon/171001879b5cdac674b6e4910784ade9/32/48x48.png) [Devil May Cry 4](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Devil-May-Cry-4)
@@ -425,6 +427,7 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/QUANTUM%20THEORY.png) [QUANTUM THEORY](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/QUANTUM-THEORY)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/R.I.P.D.%20The%20Game.png) [R.I.P.D. The Game](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/R.I.P.D.-The-Game)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/RAGE.png) [RAGE](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/RAGE)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Rayman%203%20HD.png) [Rayman 3 HD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-3-HD)
 ## ![](https://cdn2.steamgriddb.com/icon/c151e57162f490550b743e688a9abe1e/32/48x48.png) [Rayman Legends](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-Legends)
 ## ![](https://cdn2.steamgriddb.com/icon/6c27f03d7e05fafe06f225bcbeb42d3a/32/48x48.png) [Rayman Origins](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Rayman-Origins)
 ## ![](https://cdn2.steamgriddb.com/icon/710eec06bc39ec7c6bd28ddf5f3a5668/32/48x48.png) [Real Steel](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/REAL-STEEL)
@@ -437,6 +440,7 @@
 ## ![](https://cdn2.steamgriddb.com/icon/06964dce9addb1c5cb5d6e3d9838f733/32/48x48.png) [Resident Evil 6](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-6)
 ## ![](https://cdn2.steamgriddb.com/icon/f9465e1db614d85b99594c5978e29d8c/32/48x48.png) [Resident Evil Code Veronica X](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-Code-Veronica-X)
 ## ![](https://cdn2.steamgriddb.com/icon/7fbe7a8221c2e4270468a07cbfa77cf6/32/48x48.png) [Resident Evil Operation Raccoon City](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Resident-Evil-Operation-Raccoon-City)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/RIDE.png) [RIDE](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/RIDE)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Ride%20to%20Hell%20Retribution.png) [Ride to Hell Retribution](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ride-to-Hell-Retribution)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/RR6.png) [Ridge Racer 6](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ridge-Racer-6)
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/RRU.png) [Ridge Racer Unbounded](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Ridge-Racer-Unbounded)
@@ -580,6 +584,8 @@
 ## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Transformers%20Rise%20of%20the%20Dark%20Spark.png) [Transformers Rise of the Dark Spark](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Transformers-Rise-of-the-Dark-Spark)
 ## ![](https://cdn2.steamgriddb.com/icon/16a8dbbbdbb3056273cbf39955c6f7b0/32/48x48.png) [Transformers The Game](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Transformers-The-Game)
 ## ![](https://cdn2.steamgriddb.com/icon/92ce73519d6ef5260d6786d767e5181c/32/48x48.png) [Transformers War for Cybertron](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Transformers-War-for-Cybertron)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Trials%20Evolution.png) [Trials Evolution](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Trials-Evolution)
+## ![](https://raw.githubusercontent.com/A1eNaz/Xenia-Game-Settings/refs/heads/main/Pics/Icons/Trials%20Fusion.png) [Trials Fusion](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Trials-Fusion)
 ## ![](https://cdn2.steamgriddb.com/icon/0383bd4aa37e8dd109be3864bc703eda/32/48x48.png) [Trials HD](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Trials-HD)
 ## ![](https://cdn2.steamgriddb.com/icon/04e85c80a49b7b5a54537facf38a28b8/32/48x48.png) [Tron Evolution](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tron%20Evolution)
 ## ![](https://cdn2.steamgriddb.com/icon/dc08c39e669ed03db179f83b5df6ef3d/32/48x48.png) [Tropico 5](https://github.com/A1eNaz/Xenia-Game-Settings/wiki/Tropico-5)
