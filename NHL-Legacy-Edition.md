@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Softlocking when trying to save in "Create a Pro".**<br>
+No fix atm.
 
 ### Recommended Settings 🔧
     framerate_limit = 120
