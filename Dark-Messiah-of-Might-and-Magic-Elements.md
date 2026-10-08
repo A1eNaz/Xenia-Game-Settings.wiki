@@ -15,7 +15,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game hangs on a black screen when trying to load into gameplay sometimes.**
+* **Game hangs on a black screen when trying to load into gameplay sometimes.**<br>
 No fixes atm.
 
 ### Recommended Settings 🔧
