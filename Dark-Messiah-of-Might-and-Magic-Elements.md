@@ -24,7 +24,7 @@ No fixes atm.
     (Unlocks FPS.)
 
     readback_resolve = "full"
-    (Fixes the brightness.)
+    (Fixes the brightness and text.)
 
     occlusion_query = "fast" or "strict"
     (fixes unoccluded lens flares.)
