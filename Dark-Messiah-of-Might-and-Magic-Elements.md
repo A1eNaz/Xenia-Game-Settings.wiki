@@ -16,16 +16,15 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Game hangs on a black screen when trying to load into gameplay sometimes.**
-* **Broken shadows.**<br>
-No fixes afaik.
+No fixes atm.
 
 ### Recommended Settings 🔧
     vsync = false
     framerate_limit = 0
     (Unlocks FPS.)
 
-    readback_resolve = "fast"
-    (Fixes the garbled text)
+    readback_resolve = "full"
+    (Fixes the brightness.)
 
     occlusion_query = "fast" or "strict"
     (fixes unoccluded lens flares.)
