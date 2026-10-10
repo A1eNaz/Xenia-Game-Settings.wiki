@@ -14,8 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **No sounds.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
-    clear_memory_page_state = true
-    (Fixes the corrupted movies and corrupted menus.)
+    None afaik
