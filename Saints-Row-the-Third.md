@@ -21,6 +21,9 @@ No fixes atm.
     protect_zero = false
     (Stops the game from crashing.)
 
+    mulsc_round_toward_zero = true
+    (Fixes vertex explosions.)
+
     occlusion_query = "fast"
     readback_resolve = "full"
     render_target_path_d3d12 = "rov"
