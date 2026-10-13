@@ -17,6 +17,7 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Bullet traces render through every kind of object.**<br>
+No fixes atm.<br>
 * **Mid mission checkpoints are not reliable, loading into them through the "Resume Game" option in the main menu might result in infinite loading.**<br>
 No fixes atm, best option is to play the whole chapter through.<br>
 * **Occasional popping geometry when loading into a new level.**<br>
