@@ -17,22 +17,23 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Characters have odd black shading on them.**<br>
-Use the `PATCHES` to fix it.
+* **Black Shading issues.**<br>
+Use the `PATCHES` provided or check the recommended settings.
 
 ### Recommended Settings 🔧
     use_dedicated_xma_thread = false
     xma_decoder = "new"
     (Fixes missing or broken audio.)
 
+    window_offset_in_edram = false
+    xenos_sample_positions = true
+    (Fixes the MSAA tiling issues.)
+
     occlusion_query = "strict"
     (fixes unoccluded lens flares.)
 
     readback_memexport = false
     (Improves performance.)
-
-    internal_display_resolution = 2-5
-    (Fixes the black tiling.)
 
     framerate_limit = 120
     (Caps the FPS to 60.)
