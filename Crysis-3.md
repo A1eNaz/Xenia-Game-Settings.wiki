@@ -16,14 +16,15 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Mid mission checkpoints are not reliable, loading into them through the "Resume Game" option in the main menu might result in infinite loading.**<br>
+No fixes atm, best option is to play the whole chapter through.
 
 ### Recommended Settings 🔧
     gpu_allow_invalid_fetch_constants = true
     (Fixes transparency effects.)
 
     readback_memexport = true
-    (Fixes vertex explosions.)
+    (Fixes vertex explosions and garbled text.)
 
     readback_resolve = "fast"
-    (Fixes the brightness.)
+    (Fixes the brightness. Full fixes screen flicker but performance will be reduced heavily.)
