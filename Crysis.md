@@ -15,7 +15,13 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Mid mission checkpoints are not reliable, loading into them through the "Resume Game" option in the main menu might result in infinite loading.**<br>
+No fixes atm, best option is to play the whole chapter through.<br>
+* **Level geometry will erratically pop in and out when loading the next chapter via gameplay progression.**<br>
+Return to the menu and load the aforementioned chapter.<br>
+* **Some levels experience excessive bloom and/or brightness.**<br>
+* **In-game music will sometimes cut off abruptly.**<br>
+No fixes atm.
 
 ### Recommended Settings 🔧
     gpu_allow_invalid_fetch_constants = true
