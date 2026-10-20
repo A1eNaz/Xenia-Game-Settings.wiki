@@ -20,3 +20,6 @@ None afaik
     occlusion_query_viz = true
     readback_resolve = "full"
     (Improves graphics but still has issues.)
+
+    texture_point_snap = true
+    (Fixes visible texture seams on walls and other surfaces.)
