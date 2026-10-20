@@ -17,14 +17,17 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik.
 
 ### Recommended Settings 🔧
+    occlusion_query = "strict"
+    (Fixes flickering geometry.)
+
+    readback_resolve = "fast"
+    (Renders the textures.)
+
+    texture_point_snap = true
+    (Fixes visible texture seams on walls and other surfaces.)
+
     cl = "+com_skipIntroVideo 1"
     (Skips intro videos.)
 
-    occlusion_query = "fake"
-    (Fixes hanging.)
-
-    +g_fov X
+    cl = "+g_fov X"
     (Replace the X with a number(s) to change FOV.)
-
-    readback_resolve = "full"
-    (Renders the textures, could reduce performance but not thoroughly tested.)
