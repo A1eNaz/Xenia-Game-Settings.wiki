@@ -14,8 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues⚠️
-* **Vertex explosions after the buggy was made up.**<br>
-Pressing F5 fixes it, `clear_memory_page_state = true` should also prevent this too but not tested thoroughly.
+None afaik
 
 ### Recommended Settings 🔧
     readback_resolve = "fast"
@@ -26,6 +25,9 @@ Pressing F5 fixes it, `clear_memory_page_state = true` should also prevent this 
 
     occlusion_query = "strict"
     (Fixes the textures flickering in and out constantly.)
+
+    texture_point_snap = true
+    (Fixes visible texture seams on walls and other surfaces.)
 
     cl = "+com_skipIntroVideo 1"
     (Skips intro.)
