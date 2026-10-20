@@ -21,5 +21,8 @@ Using 1 thread on modern CPUs loads the menu then all thread affinity can be res
     readback_resolve = "fast"
     (Fixes brightness at the cost of performance.)
 
+    occlusion_query_viz = true
+    (For properly occluding lens flares.)
+
     draw_resolution_scale_threshold = 512
     (Fixes gaussian blur artifacting when resolution scaling is used.)
