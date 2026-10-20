@@ -17,5 +17,11 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
-    occlusion_query = "fake"
-    (Fixes the hanging.)
+    occlusion_query = "strict"
+    (Fixes flickering geometry.)
+
+    readback_resolve = "fast"
+    (Fixes some missing textures.)
+
+    texture_point_snap = true
+    (Fixes visible texture seams on walls and other surfaces.)
