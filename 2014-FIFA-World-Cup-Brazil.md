@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik
+* **Grass doesn't render on first boot.**<br>
+Restart the emulator to fix it.
 
 ### Recommended Settings 🔧
     vsync = false
