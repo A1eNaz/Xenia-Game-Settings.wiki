@@ -14,7 +14,8 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-None afaik.
+* **Occasionally when loading a new level, character model textures will not render.**<br>
+Reloading a checkpoint or restarting the emulator fixes it.
 
 ### Recommended Settings 🔧
     occlusion_query = "strict"
