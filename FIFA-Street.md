@@ -22,4 +22,4 @@ None afaik
     (Unlocks FPS.)
 
     readback_resolve = "full"
-    (Fixes the textures at the cost of performance.)
+    (Fixes player and scenery textures.)
