@@ -15,9 +15,10 @@ https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
 * **Crashing issues.**<br>
-It's recommended to play this on PC instead.
+The crashing is random and can happen whenever.
 
 ### Recommended Settings 🔧
+    async_shader_compilation = false
     readback_resolve = "full"
     readback_memexport = true
     (Fixes Sims characters pictures, corrupted textures and vertex explosions.)
