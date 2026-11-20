@@ -17,8 +17,14 @@ https://github.com/AdrianCassar/xenia-canary/wiki
 None afaik
 
 ### Recommended Settings 🔧
+    force_depth_clamp = true
+    (Fixes the corrupt graphics caused when entering tunnels, triggering speed cameras and colliding with walls or vehicles.)
+
+    gpu = "vulkan"
+    (Prevents crashing on AMD GPUs with the graphics device lost error.)
+
     readback_memexport = true
     (Required to go ingame.)
 
-    readback_resolve = "full"
-    (Fixes the textures.)
+    readback_resolve = "fast"
+    (Fixes the game's lighting.)
