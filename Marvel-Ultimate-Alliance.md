@@ -14,7 +14,7 @@
 https://github.com/AdrianCassar/xenia-canary/wiki
     
 # Known issues ⚠️
-* **Game randomly crashes.**<br>
+* **Game randomly crashes when loading to new areas.**<br>
 No fixes atm.
 
 ### Recommended Settings 🔧
